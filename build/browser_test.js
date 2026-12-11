@@ -1,7 +1,7 @@
 // Opens the beta in a real Chrome on GitHub, starts a game, draws a play and
 // reports what the YouTube player did. Run by .github/workflows/test-beta.yml.
 const { chromium } = require("playwright");
-const url = process.argv[2] || "https://zachzc3.github.io/namethatplay/beta.html";
+const url = process.argv[2] || "https://zachzc3.github.io/namethatplay/";
 (async () => {
   const browser = await chromium.launch({ channel: "chrome", headless: true, args: ["--autoplay-policy=no-user-gesture-required"] });
   const page = await browser.newPage({ viewport: { width: 1280, height: 900 } });

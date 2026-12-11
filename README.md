@@ -74,11 +74,10 @@ say whether a public video is age-restricted or region-blocked, so those show as
 Locally: `python build/check_videos.py`, `python build/suggest_swaps.py` (needs
 `pip install yt-dlp`), `python build/apply_swaps.py`.
 
-## Moving the beta to the live page (later)
+## Live page
 
-1. Copy `beta.html` over `index.html`, change its manifest link to
-   `./manifest.webmanifest` and its title to "Name That Play", and add the
-   `icons` block from `manifest-beta.webmanifest` to `manifest.webmanifest`.
-2. In `sw.js`: bump `CACHE` to `namethatplay-v2` and add the three icons to `SHELL`.
-   Register the service worker from the page as index.html does today.
-3. Keep `?p=` reading as it is, so shared links keep working.
+Since Dec 11, 2026 the redesign is the live page (`index.html`). The old page
+is kept at `classic.html`, linked from the footer, and `beta.html` stays as a
+place to try changes before copying them to `index.html`. When you change
+`index.html`, bump `CACHE` in `sw.js` so phones pick up the new page.
+Shared `?p=` links work on the live page as before.

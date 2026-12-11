@@ -1,8 +1,8 @@
 /* Name that Play service worker - page + data work with no signal (the clips still need a connection).
  * Bump CACHE when you change index.html / manifest so clients refresh.
  */
-const CACHE = "namethatplay-v1";
-const SHELL = ["./", "./index.html", "./manifest.webmanifest"];
+const CACHE = "namethatplay-v2";
+const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/apple-touch-icon.png"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));

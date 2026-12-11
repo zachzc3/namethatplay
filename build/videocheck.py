@@ -41,7 +41,7 @@ EMBED_CLIENT = {"clientName": "WEB_EMBEDDED_PLAYER", "clientVersion": "1.2024120
                 "hl": "en"}
 EMBED_CLIENT_ID = "56"
 # The page the videos are embedded on. Some owners only allow certain sites.
-EMBED_URL = "https://zachzc3.github.io/namethatplay/beta.html"
+EMBED_URL = "https://zachzc3.github.io/namethatplay/"
 
 REASONS = {
     "ok": "plays on the page",
