@@ -102,6 +102,10 @@
   .seg button, .chip{padding:7px 12px;font-size:13px;border-radius:999px;color:var(--muted);background:var(--bg)}
   .seg button.active, .chip.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
   .chip small{opacity:.7;font-weight:500;margin-left:4px}
+  .chip.out{background:#7a2e2e;border-color:#c0504d;color:#fff;text-decoration:line-through}
+  .modeseg{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;align-self:flex-start}
+  .modeseg button{border:0;border-radius:0;padding:7px 12px;font-size:12px;font-weight:700;background:transparent;color:var(--muted)}
+  .modeseg button.active{background:var(--ink);color:var(--bg)}
   label.tog{display:flex;align-items:center;gap:10px;font-size:.92rem}
   label.tog input{width:18px;height:18px;accent-color:var(--accent);flex:none}
   details.deck{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:0 14px}
@@ -230,8 +234,10 @@
   var draft = null, judge = null;
   var cur = null, revealed = false, note = "", rolling = false;
   var dead = recall("dead", {});     // clips that refused to play on this phone: { id: yt }
-  // free play deck (the old screen); filters shared with the live page (ntp_sel / ntp_opt)
-  var sel = Object.assign({ sport:[], dec:[], fame:[] }, recall("sel", {}));
+  var BROKEN = {};                   // clips the weekly check found blocked: { id: yt } (build/video-report.json)
+  // free play deck (the old screen). sportMode: "only" = just the picked sports, "out" = leave them out
+  function blankSel(){ return { sport:[], sportMode:"only", dec:[], fame:[] }; }
+  var sel = Object.assign(blankSel(), recall("bsel", recall("sel", {})));
   var opt = Object.assign({ shield:true, hint:false, playable:true }, recall("opt", {}));
   var deck = [], pos = -1;
 
@@ -246,7 +252,7 @@
   function ytUrl(p){ return "https://www.youtube.com/watch?v=" + encodeURIComponent(p.yt) + (p.start ? "&t=" + p.start + "s" : ""); }
   function stars(n){ var s = ""; for(var i=1;i<=5;i++) s += i <= n ? "★" : "☆"; return s; }
   function decadeOf(p){ return Math.floor(p.year / 10) * 10; }
-  function playable(id){ var p = DATA.plays[id]; return p && p.embed !== false && dead[id] !== p.yt; }
+  function playable(id){ var p = DATA.plays[id]; return p && p.embed !== false && dead[id] !== p.yt && BROKEN[id] !== p.yt; }
   function avatar(p, size){
     size = size || 44;
     return '<span class="avatar" style="width:' + size + 'px;height:' + size + 'px;font-size:' + Math.round(size*.55) + 'px;background:' + p.color + '">' + p.icon + '</span>';
@@ -277,7 +283,7 @@
   };
   function loadClip(p){
     $("ytmsg").classList.add("off");
-    if(p.embed === false || dead[p.id] === p.yt){ showNoEmbed(); return; }
+    if(p.embed === false || dead[p.id] === p.yt || BROKEN[p.id] === p.yt){ showNoEmbed(); return; }
     if(!apiReady){ pending = p; return; }
     try{ player.loadVideoById({ videoId:p.yt, startSeconds:p.start || 0 }); }catch(e){ showNoEmbed(); }
   }
@@ -314,7 +320,10 @@
   // ------------------------------------------------------------ the deck (filters)
   function inFilter(p, s){
     s = s || sel;
-    if(s.sport.length && s.sport.indexOf(p.sport) < 0) return false;
+    if(s.sport.length){
+      var picked = s.sport.indexOf(p.sport) >= 0;
+      if(s.sportMode === "out" ? picked : !picked) return false;
+    }
     if(s.dec.length && s.dec.indexOf(decadeOf(p)) < 0) return false;
     if(s.fame.length && s.fame.indexOf(p.fame) < 0) return false;
     return true;
@@ -336,8 +345,16 @@
     }
     var sports = Object.keys(cs).sort(function(a,b){ return cs[b] - cs[a]; });
     var decs = Object.keys(cd).map(Number).sort();
-    return '<div class="fld"><span class="lbl">Sport</span><div class="chips">' +
-        sports.map(function(x){ return chip(x, cs[x], s.sport.indexOf(x) >= 0, "sport", x); }).join("") + '</div></div>' +
+    var out = s.sportMode === "out";
+    var sportNote = !s.sport.length ? "Every sport is in. Tap sports to pick." :
+      (out ? "Leaving out " + s.sport.length + (s.sport.length === 1 ? " sport" : " sports") : "Only " + s.sport.join(", "));
+    return '<div class="fld"><span class="lbl">Sports</span>' +
+        '<div class="modeseg"><button data-' + prefix + 'smode="only" class="' + (out ? "" : "active") + '">Only these</button>' +
+        '<button data-' + prefix + 'smode="out" class="' + (out ? "active" : "") + '">Leave these out</button></div>' +
+        '<div class="chips">' + sports.map(function(x){
+          var on = s.sport.indexOf(x) >= 0;
+          return chip(x, cs[x], on && !out, "sport", x).replace('class="chip"', 'class="chip' + (on && out ? " out" : "") + '"');
+        }).join("") + '</div><div class="small">' + esc(sportNote) + '</div></div>' +
       '<div class="fld"><span class="lbl">Decade</span><div class="chips">' +
         decs.map(function(d){ return chip(d + "s", cd[d], s.dec.indexOf(d) >= 0, "dec", d); }).join("") + '</div></div>' +
       '<div class="fld"><span class="lbl">Fame (how well known)</span><div class="chips">' +
@@ -345,9 +362,10 @@
   }
   function toggle(arr, v){ var i = arr.indexOf(v); if(i >= 0) arr.splice(i,1); else arr.push(v); }
   function chipClick(t, prefix, s){
-    var c = t.closest(".chip"); if(!c) return false;
+    var c = t.closest(".chip, .modeseg button"); if(!c) return false;
     var d = c.dataset;
     if(d[prefix + "sport"] !== undefined) toggle(s.sport, d[prefix + "sport"]);
+    else if(d[prefix + "smode"] !== undefined) s.sportMode = d[prefix + "smode"];
     else if(d[prefix + "dec"] !== undefined) toggle(s.dec, +d[prefix + "dec"]);
     else if(d[prefix + "fame"] !== undefined) toggle(s.fame, +d[prefix + "fame"]);
     else return false;
@@ -367,7 +385,7 @@
       draft = { mode:game.mode, target:game.target, sel:JSON.parse(JSON.stringify(game.sel)), playable:game.playable,
                 players:game.players.map(function(p){ return { id:p.id, name:p.name, color:p.color, icon:p.icon }; }) };
     }else{
-      draft = { mode:"timeline", target:10, sel:{ sport:[], dec:[], fame:[] }, playable:true, players:[] };
+      draft = { mode:"timeline", target:10, sel:blankSel(), playable:true, players:[] };
       draft.players.push(newPlayer(0, []));
       draft.players.push(newPlayer(1, [draft.players[0].color]));
     }
@@ -515,9 +533,9 @@
     $("moderow").innerHTML = '<div class="titlewrap">' + logoHtml("mid") + '<div class="pill">New game</div></div>';
     var d = draft, h = [], n = matching(d.sel, d.playable).length;
     h.push('<div class="fld"><label>Points to win</label>' + seg("target", [5,8,10,15,20].map(function(x){ return { v:x, t:"" + x }; }), d.target) + '</div>');
-    h.push('<details class="deck"' + (d.sel.sport.length || d.sel.dec.length || d.sel.fame.length ? " open" : "") + '><summary><span>Deck</span><span class="cnt">' + n + ' plays</span></summary><div class="inner">' +
+    h.push('<details class="deck" open><summary><span>Sports and deck</span><span class="cnt">' + n + ' plays</span></summary><div class="inner">' +
       deckHtml(d.sel, d.playable, "g") +
-      '<label class="tog"><input type="checkbox" id="setPlayable"' + (d.playable ? " checked" : "") + '> Only clips that play here (skips ones that open YouTube)</label>' +
+      '<label class="tog"><input type="checkbox" id="setPlayable"' + (d.playable ? " checked" : "") + '> Leave out broken clips (' + brokenCount() + ' that only open on YouTube)</label>' +
       '</div></details>');
     h.push('<div class="fld"><label>Players</label>');
     d.players.forEach(function(p, i){
@@ -637,7 +655,7 @@
     }
     h.push('<details class="deck" id="freedeck"' + (freeDeckOpen ? " open" : "") + '><summary><span>Deck &amp; settings</span><span class="cnt">' + n + ' plays</span></summary><div class="inner">' +
       deckHtml(sel, opt.playable, "f") +
-      '<label class="tog"><input type="checkbox" data-opt="playable"' + (opt.playable ? " checked" : "") + '> Only clips that play here</label>' +
+      '<label class="tog"><input type="checkbox" data-opt="playable"' + (opt.playable ? " checked" : "") + '> Leave out broken clips (' + brokenCount() + ' that only open on YouTube)</label>' +
       '<label class="tog"><input type="checkbox" data-opt="shield"' + (opt.shield ? " checked" : "") + '> Cover the video\'s title bar until you flip</label>' +
       '<label class="tog"><input type="checkbox" data-opt="hint"' + (opt.hint ? " checked" : "") + '> Show the sport as a hint on the front</label>' +
       '<div class="row2"><button data-a="clearsel">Clear filters</button><button data-a="reshuffle">Reshuffle deck</button></div></div></details>');
@@ -645,7 +663,8 @@
     btns.innerHTML = h.join("");
   }
   var freeDeckOpen = false;
-  function freeFiltersChanged(){ store("sel", sel); clearCard(); buildDeck(false); render(); }
+  function freeFiltersChanged(){ store("bsel", sel); clearCard(); buildDeck(false); render(); }
+  function brokenCount(){ return Object.keys(DATA.plays).filter(function(id){ return !playable(id); }).length; }
 
   // ------------------------------------------------------------ sheets
   function closeSheet(){ $("sheet").innerHTML = ""; $("sheet").onclick = null; }
@@ -746,7 +765,7 @@
       case "draw": drawForGame(); break;
       case "next": go(1); break;
       case "prev": go(-1); break;
-      case "clearsel": sel = { sport:[], dec:[], fame:[] }; freeFiltersChanged(); break;
+      case "clearsel": sel = blankSel(); freeFiltersChanged(); break;
       case "reshuffle": freeFiltersChanged(); break;
       case "addplayer":
         readDraftNames();
@@ -779,8 +798,13 @@
   // ------------------------------------------------------------ start
   // ?p=<card id> opens that play in free play (same links as the live page);
   // otherwise resume a saved game, or open the home page.
-  fetch("./plays.json", { cache:"no-cache" })
-    .then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
+  var BLOCKED = { removed:1, embed_off:1, age:1, region:1, unplayable:1 };
+  var report = fetch("./build/video-report.json", { cache:"no-cache" })
+    .then(function(r){ return r.ok ? r.json() : null; })
+    .then(function(j){ ((j && j.results) || []).forEach(function(x){ if(BLOCKED[x.status]) BROKEN[x.id] = x.yt; }); })
+    .catch(function(){});
+  Promise.all([fetch("./plays.json", { cache:"no-cache" }), report])
+    .then(function(a){ var r = a[0]; if(!r.ok) throw new Error(r.status); return r.json(); })
     .then(function(j){
       DATA = j;
       var total = Object.keys(j.plays).length, ok = Object.keys(j.plays).filter(playable).length;
