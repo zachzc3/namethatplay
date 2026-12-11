@@ -22,14 +22,15 @@ const isNew = (page) => page.evaluate(() => typeof window.ntpDebug === "function
   const page = await ctx.newPage();
   const url = "http://localhost:8123/namethatplay/";
   await page.goto(url); await page.waitForTimeout(3000);
-  await page.reload(); await page.waitForTimeout(2000);
+  await page.goto(url); await page.waitForTimeout(2000);
   console.log("old site: new page?", await isNew(page), "controlled?", await page.evaluate(() => !!navigator.serviceWorker.controller));
   root = newDir;   // publish the new version
   for (let i = 1; i <= 3; i++) {
-    await page.reload().catch(() => {}); await page.waitForTimeout(4000);
+    await page.goto(url, { timeout: 20000 }).catch((e) => console.log("  load: " + e.message.split("\n")[0]));
+    await page.waitForTimeout(4000);
     console.log("normal reload " + i + ": new page?", await isNew(page).catch(e => "err " + e.message));
   }
-  const p2 = await ctx.newPage(); await p2.goto(url); await p2.waitForTimeout(2000);
+  const p2 = await ctx.newPage(); await p2.goto(url, { timeout: 20000 }).catch(() => {}); await p2.waitForTimeout(2000);
   console.log("fresh tab: new page?", await isNew(p2));
   await browser.close(); server.close();
 })();

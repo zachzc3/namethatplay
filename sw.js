@@ -34,7 +34,9 @@ self.addEventListener("activate", (e) => {
 });
 
 function networkFirst(req) {
-  return fetch(req, { cache: "no-cache" })
+  // a page load's own request can't be copied with new options, so ask by its address
+  const fresh = new Request(req.url, { cache: "no-cache", credentials: "same-origin" });
+  return fetch(fresh)
     .then((res) => {
       if (res.ok) { const copy = res.clone(); caches.open(CACHE).then((c) => c.put(req, copy)); }
       return res;
