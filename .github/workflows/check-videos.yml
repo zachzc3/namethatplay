@@ -1,0 +1,88 @@
+name: Check play videos
+
+# Tests every play's clip (plays.json) for whether it plays on the page:
+# removed or private, embedding turned off by the owner, age-restricted, or
+# blocked in the US. Writes build/video-report.md (readable) and
+# build/video-report.json, and shows the report on the run's summary page.
+#
+# With "suggest" on, it also looks for another upload of the same play for each
+# blocked clip (and each one marked "embed": false) and writes proposals to
+# build/video-swaps.csv. Nothing in plays.json changes here; approve swaps and
+# run "Apply video swaps".
+#
+# Run by hand: Actions tab > Check play videos > Run workflow. Also runs weekly.
+on:
+  workflow_dispatch:
+    inputs:
+      suggest:
+        description: "Also suggest replacement videos for blocked clips"
+        type: boolean
+        default: true
+      country:
+        description: "Country to check from (two letters)"
+        required: false
+        default: "US"
+      limit:
+        description: "Only check this many clips (0 = all)"
+        required: false
+        default: "0"
+  schedule:
+    - cron: "0 15 * * 4"   # Thursdays 15:00 UTC
+
+permissions:
+  contents: write
+
+concurrency:
+  group: namethatplay-data
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Check every clip
+        env:
+          COUNTRY: ${{ github.event.inputs.country || 'US' }}
+          LIMIT: ${{ github.event.inputs.limit || '0' }}
+        run: |
+          set +e
+          python build/check_videos.py --country "$COUNTRY" --limit "$LIMIT"
+          code=$?
+          [ -f build/video-report.md ] && cat build/video-report.md >> "$GITHUB_STEP_SUMMARY"
+          exit $code
+      - name: Save the report
+        if: ${{ success() }}
+        run: |
+          git config user.name "namethatplay-bot"
+          git config user.email "actions@github.com"
+          git add build/video-report.json build/video-report.md
+          git diff --cached --quiet && exit 0
+          git commit -m "Video check report"
+          for i in 1 2 3; do git pull --rebase --quiet && git push && exit 0; sleep 5; done
+          exit 1
+      - name: Suggest replacement videos
+        if: ${{ success() && (github.event_name == 'schedule' || github.event.inputs.suggest == 'true') }}
+        run: |
+          python -m pip install --quiet yt-dlp
+          # stops after 35 minutes and saves what it found; the next run carries on
+          python build/suggest_swaps.py --max-minutes 35
+          if [ -s build/video-swaps.csv ]; then
+            echo "" >> "$GITHUB_STEP_SUMMARY"
+            echo "Proposed swaps: build/video-swaps.csv (check each video, set new_start if the play is deep in it, put yes in the apply column, then run Apply video swaps)." >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Save the proposed swaps
+        if: ${{ success() || failure() }}
+        run: |
+          [ -f build/video-swaps.csv ] || exit 0
+          git config user.name "namethatplay-bot"
+          git config user.email "actions@github.com"
+          git add build/video-swaps.csv
+          git diff --cached --quiet && exit 0
+          git commit -m "Proposed video swaps"
+          for i in 1 2 3; do git pull --rebase --quiet && git push && exit 0; sleep 5; done
+          exit 1

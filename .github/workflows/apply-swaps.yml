@@ -1,0 +1,51 @@
+name: Apply video swaps
+
+# Applies the replacement videos in build/video-swaps.csv. By default only rows
+# with "yes" in the apply column (edit the file on GitHub with the pencil icon).
+# Each new video is re-checked first. Only the video id, start second and embed
+# flag change; card id, year, date and title stay the same, and the card guard
+# runs before commit. Put the new ids in your spreadsheet too.
+on:
+  workflow_dispatch:
+    inputs:
+      which:
+        description: "Which swaps to apply"
+        type: choice
+        options:
+          - rows marked yes
+          - every proposal
+        default: rows marked yes
+
+permissions:
+  contents: write
+
+concurrency:
+  group: namethatplay-data
+  cancel-in-progress: false
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Apply swaps
+        env:
+          WHICH: ${{ github.event.inputs.which }}
+        run: |
+          if [ "$WHICH" = "every proposal" ]; then python build/apply_swaps.py --all; else python build/apply_swaps.py; fi
+      - name: Check the card ids
+        run: python build/check_deck.py
+      - name: Commit
+        run: |
+          git config user.name "namethatplay-bot"
+          git config user.email "actions@github.com"
+          git add plays.json build/video-swaps.csv
+          git diff --cached --quiet && exit 0
+          git commit -m "Swap in replacement videos"
+          for i in 1 2 3; do git pull --rebase --quiet && git push && exit 0; sleep 5; done
+          exit 1
