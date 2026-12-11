@@ -8,11 +8,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 20
       - run: npm install --no-save playwright@1
       - run: node build/browser_test.js
+      - name: Old page moves to the new one on a normal reload
+        run: |
+          git worktree add /tmp/old c7967a1
+          node build/sw_upgrade_test.js /tmp/old "$PWD"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
