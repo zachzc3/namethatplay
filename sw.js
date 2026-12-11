@@ -22,15 +22,18 @@ self.addEventListener("install", (e) => {
 
 self.addEventListener("activate", (e) => {
   let upgraded = false;
-  e.waitUntil(
-    caches.keys()
-      .then((keys) => { const old = keys.filter((k) => k !== CACHE); upgraded = old.length > 0;
-                        return Promise.all(old.map((k) => caches.delete(k))); })
-      .then(() => self.clients.claim())
-      // coming from an older version: a tab still showing the old page reloads once onto the new one
-      .then(() => upgraded ? self.clients.matchAll({ type: "window" }) : [])
-      .then((tabs) => Promise.all(tabs.map((t) => t.navigate(t.url).catch(() => {}))))
-  );
+  const done = caches.keys()
+    .then((keys) => { const old = keys.filter((k) => k !== CACHE); upgraded = old.length > 0;
+                      return Promise.all(old.map((k) => caches.delete(k))); })
+    .then(() => self.clients.claim());
+  e.waitUntil(done);
+  // coming from an older version: a tab still showing the old page reloads once onto
+  // the new one. This runs after activation, since a page load waits for it to finish.
+  done.then(() => {
+    if (!upgraded) return;
+    setTimeout(() => self.clients.matchAll({ type: "window" })
+      .then((tabs) => tabs.forEach((t) => t.navigate(t.url).catch(() => {}))), 100);
+  });
 });
 
 function networkFirst(req) {
