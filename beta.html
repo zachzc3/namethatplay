@@ -1,0 +1,798 @@
+<!doctype html>
+<html lang="en" class="noytbox">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f1115">
+<link rel="manifest" href="./manifest-beta.webmanifest">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Name That Play">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Name That Play (beta)</title>
+<script>
+  /* light / dark: follows the phone unless a choice is saved (ntp_theme) */
+  (function(){
+    var mq = window.matchMedia ? matchMedia("(prefers-color-scheme: light)") : null;
+    function apply(){
+      var pick = null; try{ pick = localStorage.getItem("ntp_theme"); }catch(e){}
+      var t = (pick === "light" || pick === "dark") ? pick : (mq && mq.matches ? "light" : "dark");
+      document.documentElement.setAttribute("data-theme", t);
+      var m = document.querySelector('meta[name="theme-color"]');
+      if(m) m.setAttribute("content", t === "light" ? "#f6f4f0" : "#0f1115");
+    }
+    window.NtpTheme = { apply: apply,
+      set: function(v){ try{ if(v === "auto") localStorage.removeItem("ntp_theme"); else localStorage.setItem("ntp_theme", v); }catch(e){} apply(); } };
+    if(mq){ if(mq.addEventListener) mq.addEventListener("change", apply); else if(mq.addListener) mq.addListener(apply); }
+    apply();
+  })();
+</script>
+<style>
+  :root{ --bg:#0f1115; --panel:#1a1d24; --line:#2b2f38; --ink:#f0f1f4; --muted:#9aa1ae; --accent:#f2b134;
+         --accent-text:#f2b134; --accent-ink:#1d1403; --field:#12141a; --card:#15171d; --chip:#2a2e38;
+         --ring:transparent; color-scheme:dark; }
+  :root[data-theme=light]{ --bg:#f6f4f0; --panel:#ffffff; --line:#ddd8cf; --ink:#16181d; --muted:#5b6270;
+         --accent-text:#94600a; --field:#f4f2ee; --card:#fbfaf8; --chip:#ece7df; --ring:rgba(0,0,0,.2); color-scheme:light; }
+  *{box-sizing:border-box}
+  html,body{margin:0;min-height:100%}
+  body{
+    background:var(--bg);color:var(--ink);
+    font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    display:flex;flex-direction:column;min-height:100dvh;
+    padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
+  }
+  .off{display:none !important}
+
+  /* the clip: a real on-screen box (mobile Safari needs that), parked off-screen until a play is up */
+  :root{ --vw:min(94vw,560px); }
+  #ytbox{position:fixed;left:50%;top:calc(env(safe-area-inset-top) + 52px);transform:translateX(-50%);
+         width:var(--vw);aspect-ratio:16/9;border-radius:14px;overflow:hidden;z-index:1;background:#000;border:1px solid var(--line)}
+  #ytbox iframe, #ytbox #yt{position:absolute;inset:0;width:100%;height:100%;border:0}
+  #ytshield{position:absolute;left:0;right:0;top:0;height:13%;min-height:30px;background:#000;z-index:2;
+            display:flex;align-items:center;justify-content:center;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#555}
+  #ytmsg{position:absolute;inset:0;z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:center;
+         gap:10px;padding:18px;text-align:center;background:var(--panel);color:var(--muted);font-size:.95rem}
+  #ytmsg b{color:var(--ink);font-size:1.05rem}
+  .noytbox #ytbox{left:-200vw;transform:none}
+  main{flex:1;display:flex;flex-direction:column;justify-content:center;gap:16px;
+       width:100%;max-width:560px;margin:0 auto;padding:calc(var(--vw) * 9 / 16 + 70px) 18px 20px}
+  .noytbox main{padding-top:64px}
+
+  .pill{align-self:center;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .moderow{display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap}
+  .stage{background:var(--panel);border:1px solid var(--line);border-radius:20px;
+         padding:22px 18px;text-align:center;min-height:150px;
+         display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px}
+  .stage.form{text-align:left;align-items:stretch;padding:20px 16px;gap:16px;min-height:0}
+  .stage .q{font-size:clamp(3rem,16vw,4.4rem);font-weight:850;line-height:1;color:var(--accent-text)}
+  .stage .big{font-size:clamp(2.8rem,15vw,4.4rem);font-weight:850;letter-spacing:-.02em;line-height:1}
+  .stage .date{font-size:1.05rem;font-weight:650}
+  .stage .answer{font-size:1.2rem;font-weight:700;line-height:1.25;margin-top:2px}
+  .sub{color:var(--muted);font-size:.95rem}
+  .note{color:var(--accent-text);font-size:.9rem}
+  .small{font-size:.8rem;color:var(--muted)}
+  .badge{display:inline-block;padding:4px 12px;border-radius:999px;background:var(--accent);color:var(--accent-ink);
+         font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+  .stars{color:var(--accent-text);letter-spacing:.15em;font-size:.95rem}
+  /* the answer flips in */
+  .flipin{animation:flipin .45s cubic-bezier(.3,.7,.2,1)}
+  @keyframes flipin{from{transform:perspective(900px) rotateY(-90deg);opacity:.2}to{transform:none;opacity:1}}
+  @media (prefers-reduced-motion: reduce){ .flipin{animation:none} }
+
+  .btns{display:grid;gap:10px}
+  button, a.btn{font:inherit;font-weight:650;border:1px solid var(--line);background:var(--panel);
+         color:var(--ink);border-radius:14px;padding:15px;cursor:pointer;-webkit-tap-highlight-color:transparent;
+         display:block;text-align:center;text-decoration:none}
+  button:active, a.btn:active{transform:translateY(1px)}
+  button:disabled{opacity:.4;cursor:default}
+  button.primary, a.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:800}
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+  .row3 button, .row3 a.btn{padding:15px 6px;white-space:nowrap}
+  .linkbtn{background:none;border:0;color:var(--muted);text-decoration:underline;padding:6px;font-weight:600;font-size:14px}
+  .newgame{padding:8px 12px;font-size:12px;border-radius:999px;color:var(--muted)}
+  footer{color:var(--muted);font-size:12px;text-align:center;padding:12px}
+  .betatag{color:var(--accent-text);font-weight:700}
+
+  /* forms: setup and deck */
+  .fld{display:flex;flex-direction:column;gap:7px}
+  .fld > label, .lbl{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .seg, .chips{display:flex;flex-wrap:wrap;gap:6px}
+  .seg button, .chip{padding:7px 12px;font-size:13px;border-radius:999px;color:var(--muted);background:var(--bg)}
+  .seg button.active, .chip.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+  .chip small{opacity:.7;font-weight:500;margin-left:4px}
+  label.tog{display:flex;align-items:center;gap:10px;font-size:.92rem}
+  label.tog input{width:18px;height:18px;accent-color:var(--accent);flex:none}
+  details.deck{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:0 14px}
+  details.deck summary{cursor:pointer;padding:13px 0;font-weight:650;list-style:none;display:flex;justify-content:space-between;gap:10px}
+  details.deck summary::-webkit-details-marker{display:none}
+  details.deck .cnt{color:var(--muted);font-weight:500;font-variant-numeric:tabular-nums}
+  details.deck .inner{display:flex;flex-direction:column;gap:14px;padding-bottom:14px}
+
+  /* players */
+  .pcard{border:1px solid var(--line);border-radius:16px;padding:12px;display:flex;flex-direction:column;gap:10px;background:var(--card)}
+  .pcard .top{display:flex;gap:8px;align-items:center}
+  .pcard input{flex:1;min-width:0;font:inherit;background:var(--field);border:1px solid var(--line);color:var(--ink);border-radius:12px;padding:10px}
+  .pcard .rm{padding:8px 12px;font-size:13px;color:var(--muted)}
+  .avatar{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:24px;flex:none}
+  .swatches,.icons{display:flex;flex-wrap:wrap;gap:6px}
+  .swatches button{width:30px;height:30px;padding:0;border-radius:50%;border:2px solid transparent}
+  .swatches button.active{border-color:var(--ink)}
+  .icons button{width:38px;height:38px;padding:0;font-size:20px;border-radius:10px}
+  .icons button.active{border-color:var(--ink);background:var(--chip)}
+  .turnbanner{border-radius:20px;padding:22px 16px;text-align:center;color:#111;display:flex;flex-direction:column;gap:4px;align-items:center}
+  .turnbanner .ticon{font-size:56px;line-height:1}
+  .turnbanner .tname{font-size:1.8rem;font-weight:800;line-height:1.1}
+  .turnbanner .tsub{font-size:.95rem;font-weight:600;opacity:.75}
+  .minibar{display:flex;align-items:center;gap:8px;justify-content:center;font-weight:700}
+  .minibar .dot{width:26px;height:26px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:15px}
+  .board{display:flex;gap:8px;overflow-x:auto;padding:2px 0 4px;-webkit-overflow-scrolling:touch}
+  .board button{flex:none;display:flex;align-items:center;gap:8px;padding:8px 12px 8px 8px;border-radius:999px;font-size:13px;text-align:left}
+  .board button.now{border-color:var(--ink)}
+  .board .sc{color:var(--muted);font-weight:600}
+  .judge{display:grid;gap:8px}
+  .judge .lbl{text-align:center}
+  .judge button.on{background:#2f6f3a;border-color:#4fae5e;color:#fff}
+  .judge .steal button.on{background:#7a3b8c;border-color:#b06bd0;color:#fff}
+  .avatar,.minibar .dot,.turnbanner,.swatches button{box-shadow:inset 0 0 0 1px var(--ring)}
+  .winner{font-size:2.2rem;font-weight:800;line-height:1.1}
+  .modecard{display:flex;gap:12px;align-items:center;text-align:left;padding:14px}
+  .modecard .micon{font-size:30px;flex:none}
+  .modecard .mname{display:block;font-weight:800;font-size:1.1rem}
+  .modecard .mdesc{display:block;color:var(--muted);font-size:.9rem;font-weight:500}
+  .homerow{justify-content:flex-start}
+
+  /* top bar: home, the small title, light / dark */
+  #topbar{position:fixed;left:0;right:0;top:0;z-index:5;background:var(--bg);
+          padding:env(safe-area-inset-top) 14px 0;height:calc(env(safe-area-inset-top) + 46px);
+          display:flex;align-items:center;justify-content:space-between}
+  #topbar .tbleft{display:flex;align-items:center;gap:10px}
+  #topbar .brand{display:inline-flex;align-items:center;gap:6px;color:var(--muted);font-weight:700}
+  #homebtn{width:38px;height:36px;padding:0;border-radius:999px;font-size:18px;display:flex;align-items:center;justify-content:center}
+  #themebtn{display:inline-flex;gap:2px;padding:3px;border-radius:999px;background:var(--panel);border:1px solid var(--line)}
+  #themebtn span{width:32px;height:28px;border-radius:999px;display:flex;align-items:center;justify-content:center;font-size:16px;opacity:.45}
+  :root[data-theme=light] #themebtn span[data-t=light],
+  :root[data-theme=dark] #themebtn span[data-t=dark]{background:var(--chip);opacity:1}
+
+  /* ---- Name That Play title: the A in PLAY is a triangle that turns into a
+     play button while a clip runs, with a timeline of years under it. All CSS. */
+  .logo{display:flex;flex-direction:column;align-items:center;line-height:.92;user-select:none}
+  .logo .lw{font-weight:900;letter-spacing:-.01em;color:var(--ink);white-space:nowrap}
+  .logo .lw.top{font-size:.52em;letter-spacing:.16em;color:var(--muted);margin-bottom:.08em}
+  .logo .lw.play{color:var(--accent-text);letter-spacing:.02em}
+  .tri{display:inline-block;width:.78em;height:.74em;margin:0 .02em;vertical-align:-.02em;background:var(--accent);
+       clip-path:polygon(50% 0,100% 100%,0 100%);transition:transform .35s cubic-bezier(.3,.7,.2,1);position:relative}
+  html.rolling .tri{transform:rotate(90deg) scale(.9);animation:pulse 1.1s ease-in-out infinite}
+  @keyframes pulse{50%{filter:brightness(1.35)}}
+  @media (prefers-reduced-motion: reduce){ html.rolling .tri{animation:none} }
+  .logo .tl{position:relative;width:100%;max-width:15em;height:14px;margin-top:.55em}
+  .logo .tl:before{content:"";position:absolute;left:0;right:0;top:6px;height:2px;border-radius:2px;background:var(--line)}
+  .logo .tl i{position:absolute;top:2px;width:10px;height:10px;margin-left:-5px;border-radius:50%;background:var(--panel);border:2px solid var(--muted)}
+  .logo .tl i.on{background:var(--accent);border-color:var(--accent);transform:scale(1.25)}
+  .logo .tl span{position:absolute;top:16px;transform:translateX(-50%);font-size:10px;font-weight:700;letter-spacing:.06em;color:var(--muted)}
+  .logo .tag{margin-top:1.6em;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:700}
+  .logo.big{font-size:clamp(3rem,18vw,4.6rem);padding:4px 0 6px}
+  .logo.big .tl, .logo.big .tag{font-size:16px}
+  .logo.big .tag{font-size:12px}
+  .logo.mid{font-size:clamp(2rem,11vw,2.8rem)}
+  .logo.mid .tl{font-size:12px}
+  .logo.mini{display:inline-flex;flex-direction:row;align-items:baseline;gap:.35em;font-size:15px}
+  .logo.mini .lw.top{font-size:1em;letter-spacing:.06em;margin:0;color:var(--ink)}
+  .titlewrap{display:flex;flex-direction:column;align-items:center;gap:10px;width:100%}
+  .sheet{position:fixed;inset:0;z-index:40;background:rgba(0,0,0,.6);display:flex;align-items:flex-end;justify-content:center}
+  .sheet .inner{background:var(--panel);border:1px solid var(--line);border-radius:20px 20px 0 0;width:100%;max-width:560px;
+                padding:20px 20px calc(env(safe-area-inset-bottom) + 20px);display:flex;flex-direction:column;gap:12px}
+  .stepper{display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .stepper .v{font-size:1.6rem;font-weight:800;min-width:2ch;text-align:center}
+  .stepper button{padding:10px 18px}
+</style>
+</head>
+<body>
+<div id="topbar"><span class="tbleft"><button id="homebtn" aria-label="Home">&#127968;</button><span class="brand" aria-label="Name That Play beta"><span class="logo mini"><span class="lw top">NAME THAT</span><span class="lw play">PL<span class="tri"></span>Y</span></span><span class="betatag">β</span></span></span><button id="themebtn" aria-label="Switch light or dark"><span data-t="light">&#9728;&#65039;</span><span data-t="dark">&#127769;</span></button></div>
+<div id="ytbox"><div id="yt"></div><div id="ytshield" class="off">title hidden</div><div id="ytmsg" class="off"></div></div>
+
+<main>
+  <div class="moderow" id="moderow"></div>
+  <div class="stage" id="stage"></div>
+  <div class="btns" id="btns"></div>
+</main>
+<div id="sheet"></div>
+<footer><span class="betatag">BETA</span> · <span id="status">loading&hellip;</span></footer>
+
+<script src="https://www.youtube.com/iframe_api"></script>
+<script>
+/* Name That Play (BETA)
+ *  - Home: game modes, Resume game, Free play.
+ *  - Game: setup (players, colors, icons, deck, points to win), then turn by
+ *    turn: whose turn, draw a play, watch, flip, score. Saved on the phone
+ *    (ntp_game) so a reload resumes where it was.
+ *  - Free play: the old one-screen deck with filters, no players or scores.
+ *  Links with ?p=<card id> open that play in free play, as on the live page. */
+(function(){
+  "use strict";
+  var COLORS = ["#f2b134","#3fa7e0","#6cc24a","#c86bd9","#e0623f","#e04f7a","#2fc4b2","#f0f1f4"];
+  var ICONS  = ["🏈","🏀","⚾","⚽","🏒","🎾","⛳","🥊","🏇","🏎️","🏅","🏆"];
+  // Chips: one for the exact year, one for naming who or which game. 7 chips trade
+  // for a point; another player can pay 3 chips to steal a play you got wrong.
+  // Points = plays placed right on your timeline.
+  var MODES = [
+    { key:"timeline", name:"Timeline", icon:"📅", desc:"Watch the play, then place it on your timeline. First to the target wins." }
+  ];
+  var CHIPS_PER_POINT = 7, STEAL_COST = 3, MAX_PLAYERS = 8;
+  var DAYS = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+  var MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var DEAD_CODES = { 2:1, 5:1, 100:1, 101:1, 150:1 };
+
+  var DATA = null, player = null, apiReady = false, pending = null;
+  var view = "home";                 // home | setup | game | free
+  var game = recall("game", null);   // the game in progress, if any
+  var draft = null, judge = null;
+  var cur = null, revealed = false, note = "", rolling = false;
+  var dead = recall("dead", {});     // clips that refused to play on this phone: { id: yt }
+  // free play deck (the old screen); filters shared with the live page (ntp_sel / ntp_opt)
+  var sel = Object.assign({ sport:[], dec:[], fame:[] }, recall("sel", {}));
+  var opt = Object.assign({ shield:true, hint:false, playable:true }, recall("opt", {}));
+  var deck = [], pos = -1;
+
+  function $(id){ return document.getElementById(id); }
+  function esc(s){ return ("" + (s == null ? "" : s)).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+  function store(k, v){ try{ localStorage.setItem("ntp_" + k, JSON.stringify(v)); }catch(e){} }
+  function recall(k, d){ try{ var v = localStorage.getItem("ntp_" + k); return v === null ? d : JSON.parse(v); }catch(e){ return d; } }
+  function prettyDate(iso){
+    var p = String(iso).split("-"), d = new Date(+p[0], +p[1]-1, +p[2]);
+    return DAYS[d.getDay()] + ", " + MONTHS[d.getMonth()] + " " + d.getDate() + ", " + d.getFullYear();
+  }
+  function ytUrl(p){ return "https://www.youtube.com/watch?v=" + encodeURIComponent(p.yt) + (p.start ? "&t=" + p.start + "s" : ""); }
+  function stars(n){ var s = ""; for(var i=1;i<=5;i++) s += i <= n ? "★" : "☆"; return s; }
+  function decadeOf(p){ return Math.floor(p.year / 10) * 10; }
+  function playable(id){ var p = DATA.plays[id]; return p && p.embed !== false && dead[id] !== p.yt; }
+  function avatar(p, size){
+    size = size || 44;
+    return '<span class="avatar" style="width:' + size + 'px;height:' + size + 'px;font-size:' + Math.round(size*.55) + 'px;background:' + p.color + '">' + p.icon + '</span>';
+  }
+  function shuffle(a){
+    for(var i=a.length-1;i>0;i--){ var j = Math.floor(Math.random()*(i+1)); var t = a[i]; a[i] = a[j]; a[j] = t; }
+    return a;
+  }
+
+  // ------------------------------------------------------------ YouTube
+  window.onYouTubeIframeAPIReady = function(){
+    player = new YT.Player("yt", {
+      width:"100%", height:"100%",
+      playerVars:{ playsinline:1, rel:0, modestbranding:1, fs:1 },
+      events:{
+        onReady:function(){ apiReady = true; if(pending){ var p = pending; pending = null; loadClip(p); } },
+        onStateChange:function(e){
+          rolling = e.data === YT.PlayerState.PLAYING;
+          document.documentElement.classList.toggle("rolling", rolling);
+        },
+        onError:function(e){
+          if(!cur) return;
+          if(DEAD_CODES[e && e.data]){ dead[cur.id] = cur.yt; store("dead", dead); }
+          showNoEmbed();
+        }
+      }
+    });
+  };
+  function loadClip(p){
+    $("ytmsg").classList.add("off");
+    if(p.embed === false || dead[p.id] === p.yt){ showNoEmbed(); return; }
+    if(!apiReady){ pending = p; return; }
+    try{ player.loadVideoById({ videoId:p.yt, startSeconds:p.start || 0 }); }catch(e){ showNoEmbed(); }
+  }
+  function stopClip(){
+    pending = null; rolling = false;
+    document.documentElement.classList.remove("rolling");
+    try{ if(player && player.pauseVideo) player.pauseVideo(); }catch(e){}
+  }
+  function showNoEmbed(){
+    stopClip();
+    var m = $("ytmsg");
+    m.innerHTML = "<b>This clip can't play inside the page</b><span>Watch it on YouTube, or draw a different play.</span>" +
+      '<a class="btn primary" target="_blank" rel="noopener" style="padding:11px 18px" href="' + ytUrl(cur) + '">Open on YouTube &#8599;</a>';
+    m.classList.remove("off");
+    updateShield();
+  }
+  function updateShield(){
+    var on = !!cur && !revealed && opt.shield && $("ytmsg").classList.contains("off");
+    $("ytshield").classList.toggle("off", !on);
+    document.documentElement.classList.toggle("noytbox", !cur);
+  }
+  function setCard(id){
+    var p = DATA.plays[id];
+    if(!p){ alert("No play " + id + " in this deck"); return false; }
+    cur = Object.assign({ id:id }, p);
+    revealed = false; note = "";
+    judge = { year:false, exact:false, named:false, steal:null };
+    history.replaceState(null, "", location.pathname);
+    loadClip(cur);
+    return true;
+  }
+  function clearCard(){ stopClip(); cur = null; revealed = false; note = ""; judge = null; $("ytmsg").classList.add("off"); }
+
+  // ------------------------------------------------------------ the deck (filters)
+  function inFilter(p, s){
+    s = s || sel;
+    if(s.sport.length && s.sport.indexOf(p.sport) < 0) return false;
+    if(s.dec.length && s.dec.indexOf(decadeOf(p)) < 0) return false;
+    if(s.fame.length && s.fame.indexOf(p.fame) < 0) return false;
+    return true;
+  }
+  function matching(s, onlyPlayable){
+    return Object.keys(DATA.plays).filter(function(id){
+      return inFilter(DATA.plays[id], s) && (!onlyPlayable || playable(id));
+    });
+  }
+  function deckHtml(s, onlyPlayable, prefix){
+    var cs = {}, cd = {}, cf = {};
+    Object.keys(DATA.plays).forEach(function(id){
+      var p = DATA.plays[id];
+      if(onlyPlayable && !playable(id)) return;
+      cs[p.sport] = (cs[p.sport]||0) + 1; cd[decadeOf(p)] = (cd[decadeOf(p)]||0) + 1; cf[p.fame] = (cf[p.fame]||0) + 1;
+    });
+    function chip(label, count, on, attr, val){
+      return '<button class="chip' + (on ? " on" : "") + '" data-' + prefix + attr + '="' + esc(val) + '">' + esc(label) + '<small>' + (count || 0) + '</small></button>';
+    }
+    var sports = Object.keys(cs).sort(function(a,b){ return cs[b] - cs[a]; });
+    var decs = Object.keys(cd).map(Number).sort();
+    return '<div class="fld"><span class="lbl">Sport</span><div class="chips">' +
+        sports.map(function(x){ return chip(x, cs[x], s.sport.indexOf(x) >= 0, "sport", x); }).join("") + '</div></div>' +
+      '<div class="fld"><span class="lbl">Decade</span><div class="chips">' +
+        decs.map(function(d){ return chip(d + "s", cd[d], s.dec.indexOf(d) >= 0, "dec", d); }).join("") + '</div></div>' +
+      '<div class="fld"><span class="lbl">Fame (how well known)</span><div class="chips">' +
+        [5,4,3,2,1].filter(function(n){ return cf[n]; }).map(function(n){ return chip(stars(n), cf[n], s.fame.indexOf(n) >= 0, "fame", n); }).join("") + '</div></div>';
+  }
+  function toggle(arr, v){ var i = arr.indexOf(v); if(i >= 0) arr.splice(i,1); else arr.push(v); }
+  function chipClick(t, prefix, s){
+    var c = t.closest(".chip"); if(!c) return false;
+    var d = c.dataset;
+    if(d[prefix + "sport"] !== undefined) toggle(s.sport, d[prefix + "sport"]);
+    else if(d[prefix + "dec"] !== undefined) toggle(s.dec, +d[prefix + "dec"]);
+    else if(d[prefix + "fame"] !== undefined) toggle(s.fame, +d[prefix + "fame"]);
+    else return false;
+    return true;
+  }
+
+  // ------------------------------------------------------------ game
+  function newPlayer(i, taken){
+    var color = COLORS.filter(function(c){ return taken.indexOf(c) === -1; })[0] || COLORS[i % COLORS.length];
+    return { id:"u" + Date.now().toString(36) + i, name:"", color:color, icon:ICONS[i % ICONS.length] };
+  }
+  function currentPlayer(){ return view === "game" && game && !game.over ? game.players[game.turn] : null; }
+  function saveGame(){ store("game", game); }
+  function startSetup(fromGame){
+    clearCard();
+    if(fromGame && game){
+      draft = { mode:game.mode, target:game.target, sel:JSON.parse(JSON.stringify(game.sel)), playable:game.playable,
+                players:game.players.map(function(p){ return { id:p.id, name:p.name, color:p.color, icon:p.icon }; }) };
+    }else{
+      draft = { mode:"timeline", target:10, sel:{ sport:[], dec:[], fame:[] }, playable:true, players:[] };
+      draft.players.push(newPlayer(0, []));
+      draft.players.push(newPlayer(1, [draft.players[0].color]));
+    }
+    view = "setup"; render();
+  }
+  function readDraftNames(){
+    if(!draft) return;
+    var inputs = document.querySelectorAll("input[data-pname]");
+    for(var i=0;i<inputs.length;i++){ var p = draft.players[+inputs[i].dataset.pname]; if(p) p.name = inputs[i].value; }
+  }
+  function startGame(){
+    readDraftNames();
+    if(!matching(draft.sel, draft.playable).length){ alert("No plays match that deck. Clear a filter or two."); return; }
+    var keep = game && !game.over && draft.players.every(function(d){ return game.players.some(function(g){ return g.id === d.id; }); });
+    var players = draft.players.map(function(p, i){
+      var old = keep ? game.players.filter(function(g){ return g.id === p.id; })[0] : null;
+      return { id:p.id, name:(p.name || "").trim() || ("Player " + (i + 1)), color:p.color, icon:p.icon,
+               points:old ? old.points : 0, chips:old ? old.chips : 0, turns:old ? old.turns : 0 };
+    });
+    if(keep){   // changed settings mid-game: same scores, same used plays
+      game.players = players; game.target = draft.target; game.sel = draft.sel; game.playable = draft.playable;
+      game.turn = Math.min(game.turn, players.length - 1);
+    }else{
+      game = { started:Date.now(), mode:draft.mode, target:draft.target, sel:draft.sel, playable:draft.playable,
+               players:players, turn:0, round:1, over:false, winner:null, used:[], log:[] };
+    }
+    saveGame(); view = "game"; draft = null; clearCard(); render();
+  }
+  function drawForGame(){
+    var pool = matching(game.sel, game.playable);
+    var fresh = pool.filter(function(id){ return game.used.indexOf(id) < 0 && (!cur || id !== cur.id); });
+    if(!fresh.length){ game.used = []; fresh = pool.filter(function(id){ return !cur || id !== cur.id; }); note = "Every play in this deck has come up, so they're back in the pile."; }
+    if(!fresh.length) fresh = pool;
+    var id = fresh[Math.floor(Math.random() * fresh.length)];
+    var n = note;
+    game.used.push(id); saveGame();
+    setCard(id); note = n; render();
+  }
+  function applyChipTrade(p){ while(p.chips >= CHIPS_PER_POINT){ p.chips -= CHIPS_PER_POINT; p.points += 1; } }
+  function bump(p, field, d){ p[field] = Math.max(0, (p[field] || 0) + d); }
+  function endTurn(){
+    var p = currentPlayer();
+    if(cur && judge){
+      if(judge.steal){
+        var thief = game.players.filter(function(x){ return x.id === judge.steal; })[0];
+        if(thief){ bump(thief, "chips", -STEAL_COST); bump(thief, "points", 1); }
+      }else if(judge.year) bump(p, "points", 1);
+      if(judge.exact) bump(p, "chips", 1);
+      if(judge.named) bump(p, "chips", 1);
+      game.log.push({ at:Date.now(), player:p.id, play:cur.id, year:!!judge.year, exact:!!judge.exact, named:!!judge.named, stolenBy:judge.steal || null });
+      if(game.log.length > 300) game.log = game.log.slice(-300);
+    }
+    game.players.forEach(applyChipTrade);
+    p.turns += 1;
+    clearCard();
+    var best = winnerIfAny();
+    if(best){ game.over = true; game.winner = best.id; saveGame(); render(); return; }
+    game.turn = (game.turn + 1) % game.players.length;
+    if(game.turn === 0) game.round += 1;
+    saveGame(); render();
+  }
+  function winnerIfAny(){
+    var best = null;
+    game.players.forEach(function(p){ if(p.points >= game.target && (!best || p.points > best.points)) best = p; });
+    return best;
+  }
+  function rematch(){
+    game.players.forEach(function(p){ p.points = 0; p.chips = 0; p.turns = 0; });
+    game.turn = 0; game.round = 1; game.over = false; game.winner = null; game.log = []; game.used = []; game.started = Date.now();
+    saveGame(); view = "game"; clearCard(); render();
+  }
+  function endGame(){
+    if(!confirm("End this game? Scores will be cleared.")) return;
+    game = null; store("game", null); goHome();
+  }
+
+  // ------------------------------------------------------------ the title
+  function logoHtml(size, tagline){
+    var years = [1970, 1985, 2000, 2015, 2026], on = 2;
+    var tl = '<div class="tl">' + years.map(function(y, i){
+      var left = 4 + i * 23;
+      return '<i class="' + (i === on ? "on" : "") + '" style="left:' + left + '%"></i>' + (size === "big" ? '<span style="left:' + left + '%">' + y + '</span>' : "");
+    }).join("") + '</div>';
+    return '<div class="logo ' + size + '" role="img" aria-label="Name That Play">' +
+      '<div class="lw top">NAME THAT</div><div class="lw play">PL<span class="tri"></span>Y</div>' + tl +
+      (tagline ? '<div class="tag">' + esc(tagline) + '</div>' : "") + '</div>';
+  }
+
+  // ------------------------------------------------------------ render
+  function render(){
+    updateShield();
+    var stage = $("stage");
+    stage.classList.toggle("form", view === "setup" || view === "home");
+    if(!DATA){ return; }
+    if(view === "home") return renderHome();
+    if(view === "setup") return renderSetup();
+    if(view === "game" && game) return game.over ? renderWinner() : renderGame();
+    return renderFree();
+  }
+  function cardFront(p){
+    var h = [];
+    if(note) h.push('<div class="note">' + esc(note) + '</div>');
+    h.push('<div class="q">?</div><div class="sub">When did this happen?</div>');
+    if(opt.hint) h.push('<span class="badge">' + esc(p.sport) + '</span>');
+    return h.join("");
+  }
+  function cardBack(p){
+    return '<div class="flipin" style="display:flex;flex-direction:column;align-items:center;gap:8px">' +
+      (note ? '<div class="note">' + esc(note) + '</div>' : '') +
+      '<span class="badge">' + esc(p.sport) + '</span>' +
+      '<div class="big">' + p.year + '</div>' +
+      '<div class="date">' + esc(prettyDate(p.date)) + '</div>' +
+      '<div class="answer">' + esc(p.title) + '</div>' +
+      '<div class="stars" title="how well known">' + stars(p.fame) + '</div>' +
+      (p.check ? '<div class="small">Date not fully confirmed yet.</div>' : '') +
+      '<div class="small">' + p.id + '</div></div>';
+  }
+  function goHome(){ clearCard(); draft = null; view = "home"; closeSheet(); render(); }
+  function renderHome(){
+    $("moderow").innerHTML = '<div class="titlewrap">' + logoHtml("big", "Watch it. Date it. Rank it.") + '</div>';
+    var h = [], live = game && !game.over;
+    if(live){
+      h.push('<div class="fld"><label>Game in progress</label>' +
+        '<div class="sub">Round ' + game.round + ' · first to ' + game.target + '</div>' +
+        game.players.map(function(p){
+          return '<div class="minibar homerow"><span class="dot" style="background:' + p.color + '">' + p.icon + '</span>' + esc(p.name) + ' · ' + p.points + ' pt · ' + p.chips + ' chips</div>';
+        }).join("") +
+        '<button class="primary" data-a="resume">Resume game</button></div>');
+    }
+    h.push('<div class="fld"><label>' + (live ? "Or start a new game" : "New game") + '</label>' +
+      MODES.map(function(m){
+        return '<button class="modecard" data-newmode="' + m.key + '"><span class="micon">' + m.icon + '</span>' +
+               '<span><span class="mname">' + esc(m.name) + '</span><span class="mdesc">' + esc(m.desc) + '</span></span></button>';
+      }).join("") +
+      (live ? '<div class="sub">The game in progress stays saved until you press Go on a new one.</div>' : "") + '</div>');
+    $("stage").innerHTML = h.join("");
+    $("btns").innerHTML = '<button class="linkbtn" data-a="freeplay">Free play: just watch plays, no scores</button>';
+  }
+  function seg(name, items, current){
+    return '<div class="seg">' + items.map(function(it){
+      return '<button data-set="' + name + '" data-v="' + it.v + '" class="' + (String(it.v) === String(current) ? "active" : "") + '">' + it.t + '</button>';
+    }).join("") + '</div>';
+  }
+  function renderSetup(){
+    $("moderow").innerHTML = '<div class="titlewrap">' + logoHtml("mid") + '<div class="pill">New game</div></div>';
+    var d = draft, h = [], n = matching(d.sel, d.playable).length;
+    h.push('<div class="fld"><label>Points to win</label>' + seg("target", [5,8,10,15,20].map(function(x){ return { v:x, t:"" + x }; }), d.target) + '</div>');
+    h.push('<details class="deck"' + (d.sel.sport.length || d.sel.dec.length || d.sel.fame.length ? " open" : "") + '><summary><span>Deck</span><span class="cnt">' + n + ' plays</span></summary><div class="inner">' +
+      deckHtml(d.sel, d.playable, "g") +
+      '<label class="tog"><input type="checkbox" id="setPlayable"' + (d.playable ? " checked" : "") + '> Only clips that play here (skips ones that open YouTube)</label>' +
+      '</div></details>');
+    h.push('<div class="fld"><label>Players</label>');
+    d.players.forEach(function(p, i){
+      var taken = d.players.filter(function(o){ return o !== p; }).map(function(o){ return o.color; });
+      h.push('<div class="pcard"><div class="top">' + avatar(p) +
+        '<input data-pname="' + i + '" maxlength="16" autocomplete="off" placeholder="Player ' + (i + 1) + '" value="' + esc(p.name) + '">' +
+        (d.players.length > 1 ? '<button class="rm" data-rm="' + i + '">Remove</button>' : '') + '</div>' +
+        '<div class="swatches">' + COLORS.map(function(c){
+          var used = taken.indexOf(c) !== -1;
+          return '<button aria-label="color" data-color="' + i + '" data-v="' + c + '" class="' + (p.color === c ? "active" : "") + '" style="background:' + c + (used ? ';opacity:.25' : '') + '"></button>';
+        }).join("") + '</div>' +
+        '<div class="icons">' + ICONS.map(function(ic){
+          return '<button data-icon="' + i + '" data-v="' + ic + '" class="' + (p.icon === ic ? "active" : "") + '">' + ic + '</button>';
+        }).join("") + '</div></div>');
+    });
+    h.push('</div>');
+    $("stage").innerHTML = h.join("");
+    var b = [];
+    if(d.players.length < MAX_PLAYERS) b.push('<button data-a="addplayer">+ Add player</button>');
+    b.push('<button class="primary" data-a="go"' + (n ? "" : " disabled") + '>Go</button>');
+    b.push('<button class="linkbtn" data-a="freeplay">Skip setup and just watch plays</button>');
+    if(game && !game.over) b.push('<button class="linkbtn" data-a="backtogame">Back to the game in progress</button>');
+    $("btns").innerHTML = b.join("");
+  }
+  function boardHtml(){
+    return '<div class="board">' + game.players.map(function(p, i){
+      return '<button data-edit="' + i + '" class="' + (i === game.turn ? "now" : "") + '">' + avatar(p, 28) +
+             '<span><b>' + esc(p.name) + '</b><br><span class="sc">' + p.points + ' pt · ' + p.chips + ' chips</span></span></button>';
+    }).join("") + '</div>';
+  }
+  function renderGame(){
+    var p = currentPlayer();
+    $("moderow").innerHTML = '<div class="pill">Round ' + game.round + ' · first to ' + game.target + '</div>' +
+      '<button class="newgame" data-a="menu">Menu</button>';
+    var stage = $("stage"), btns = $("btns");
+    if(!cur){
+      stage.innerHTML = '<div class="turnbanner" style="background:' + p.color + ';width:100%"><div class="ticon">' + p.icon + '</div>' +
+        '<div class="tname">' + esc(p.name) + "'s turn</div>" +
+        '<div class="tsub">Watch the play, then place it on your timeline</div></div>';
+      btns.innerHTML = '<button class="primary" data-a="draw">&#127922; Draw a play</button>' + boardHtml() +
+        '<button class="linkbtn" data-a="skipturn">Skip ' + esc(p.name) + "'s turn</button>";
+      return;
+    }
+    var bar = '<div class="minibar"><span class="dot" style="background:' + p.color + '">' + p.icon + '</span>' + esc(p.name) + '</div>';
+    stage.innerHTML = bar + (revealed ? cardBack(cur) : cardFront(cur));
+    var h = [];
+    if(!revealed){
+      h.push('<button class="primary" data-a="flip">Flip card</button>');
+      h.push('<div class="row3"><button data-a="replay">Replay</button><button data-a="draw">Different play</button>' +
+             '<a class="btn" href="' + ytUrl(cur) + '" target="_blank" rel="noopener">YouTube &#8599;</a></div>');
+    }else{
+      h.push(judgeHtml(p));
+      h.push('<button class="primary" data-a="endturn">' + nextLabel() + '</button>');
+      h.push('<div class="row2"><button data-a="replay">Replay</button><a class="btn" href="' + ytUrl(cur) + '" target="_blank" rel="noopener">YouTube &#8599;</a></div>');
+    }
+    h.push(boardHtml());
+    btns.innerHTML = h.join("");
+  }
+  function nextLabel(){
+    if(game.players.length === 1) return "Score it and next play →";
+    var n = game.players[(game.turn + 1) % game.players.length];
+    return "Score it · " + esc(n.name) + "'s turn next →";
+  }
+  function judgeHtml(p){
+    var j = judge, h = ['<div class="judge"><div class="lbl">What did ' + esc(p.name) + ' get?</div>'];
+    h.push('<button data-j="year" class="' + (j.year ? "on" : "") + '"' + (j.steal ? " disabled" : "") + '>' + (j.year ? "✓ " : "") + 'Placed it right on the timeline · +1 point</button>');
+    h.push('<div class="row2"><button data-j="exact" class="' + (j.exact ? "on" : "") + '">' + (j.exact ? "✓ " : "") + 'Exact year · +1 chip</button>' +
+           '<button data-j="named" class="' + (j.named ? "on" : "") + '">' + (j.named ? "✓ " : "") + 'Named the play · +1 chip</button></div>');
+    var others = game.players.filter(function(o){ return o.id !== p.id && o.chips >= STEAL_COST; });
+    if(others.length){
+      h.push('<div class="lbl">Stolen? (' + STEAL_COST + ' chips, they take the point)</div><div class="steal seg">' +
+        others.map(function(o){ return '<button data-steal="' + o.id + '" class="' + (j.steal === o.id ? "on" : "") + '">' + o.icon + ' ' + esc(o.name) + '</button>'; }).join("") + '</div>');
+    }
+    h.push('<div class="small" style="text-align:center">' + CHIPS_PER_POINT + ' chips turn into a point at the end of the turn. "Named the play" means who made it or which game it was.</div></div>');
+    return h.join("");
+  }
+  function renderWinner(){
+    var w = game.players.filter(function(p){ return p.id === game.winner; })[0] || game.players[0];
+    $("moderow").innerHTML = '<div class="titlewrap">' + logoHtml("mid") + '<div class="pill">Game over</div></div>';
+    var sorted = game.players.slice().sort(function(a, b){ return b.points - a.points || b.chips - a.chips; });
+    $("stage").innerHTML = '<div class="turnbanner" style="background:' + w.color + ';width:100%"><div class="ticon">🏆</div>' +
+      '<div class="winner">' + esc(w.name) + ' wins!</div><div class="tsub">' + w.points + ' points in ' + game.round + ' rounds</div></div>' +
+      sorted.map(function(p, i){
+        return '<div class="minibar">' + (i + 1) + '. <span class="dot" style="background:' + p.color + '">' + p.icon + '</span>' + esc(p.name) + ' · ' + p.points + ' pt · ' + p.chips + ' chips</div>';
+      }).join("");
+    $("btns").innerHTML = '<button class="primary" data-a="rematch">Rematch, same players</button><button data-a="setup">New game setup</button>';
+  }
+
+  // ---- free play: the old screen (one deck, filters, flip, back / next)
+  function buildDeck(keepCurrent){
+    deck = shuffle(matching(sel, opt.playable));
+    if(keepCurrent && cur){
+      var i = deck.indexOf(cur.id);
+      if(i > 0){ deck.splice(i, 1); deck.unshift(cur.id); }
+      pos = i >= 0 ? 0 : -1;
+    }else pos = -1;
+  }
+  function go(delta){
+    if(!deck.length) return;
+    if(delta > 0 && pos >= deck.length - 1) buildDeck(false);   // end of deck: reshuffle and keep going
+    var np = pos + delta;
+    if(np < 0) return;
+    pos = np; setCard(deck[pos]); render();
+  }
+  function renderFree(){
+    var n = deck.length;
+    $("moderow").innerHTML = '<div class="pill">Free play · ' + (cur && pos >= 0 ? "play " + (pos + 1) + " of " + n : n + " plays in the deck") + '</div>';
+    var stage = $("stage"), btns = $("btns");
+    stage.innerHTML = !cur ? '<div class="q">?</div><div class="sub">Draw a play, watch the clip, then guess the date.</div>'
+                           : (revealed ? cardBack(cur) : cardFront(cur));
+    var h = [];
+    if(!cur) h.push('<button class="primary" data-a="next"' + (n ? "" : " disabled") + '>&#127922; Draw a play</button>');
+    else{
+      h.push(revealed ? '<button class="primary" data-a="next">Next play</button>' : '<button class="primary" data-a="flip">Flip card</button>');
+      h.push('<div class="row3"><button data-a="prev"' + (pos > 0 ? "" : " disabled") + '>&#8592; Back</button><button data-a="replay">Replay</button>' +
+             '<a class="btn" href="' + ytUrl(cur) + '" target="_blank" rel="noopener">YouTube &#8599;</a></div>');
+    }
+    h.push('<details class="deck" id="freedeck"' + (freeDeckOpen ? " open" : "") + '><summary><span>Deck &amp; settings</span><span class="cnt">' + n + ' plays</span></summary><div class="inner">' +
+      deckHtml(sel, opt.playable, "f") +
+      '<label class="tog"><input type="checkbox" data-opt="playable"' + (opt.playable ? " checked" : "") + '> Only clips that play here</label>' +
+      '<label class="tog"><input type="checkbox" data-opt="shield"' + (opt.shield ? " checked" : "") + '> Cover the video\'s title bar until you flip</label>' +
+      '<label class="tog"><input type="checkbox" data-opt="hint"' + (opt.hint ? " checked" : "") + '> Show the sport as a hint on the front</label>' +
+      '<div class="row2"><button data-a="clearsel">Clear filters</button><button data-a="reshuffle">Reshuffle deck</button></div></div></details>');
+    h.push('<button class="linkbtn" data-a="setup">' + (game && !game.over ? "Back to the game" : "Set up a game with players and scores") + '</button>');
+    btns.innerHTML = h.join("");
+  }
+  var freeDeckOpen = false;
+  function freeFiltersChanged(){ store("sel", sel); clearCard(); buildDeck(false); render(); }
+
+  // ------------------------------------------------------------ sheets
+  function closeSheet(){ $("sheet").innerHTML = ""; $("sheet").onclick = null; }
+  function openEdit(i){
+    var p = game.players[i];
+    function draw(){
+      $("sheet").innerHTML = '<div class="sheet" data-a="closesheet"><div class="inner">' +
+        '<div class="minibar">' + avatar(p, 36) + ' ' + esc(p.name) + '</div>' +
+        '<div class="stepper"><span class="lbl">Points</span><button data-sc="points" data-d="-1">−</button><span class="v">' + p.points + '</span><button data-sc="points" data-d="1">+</button></div>' +
+        '<div class="stepper"><span class="lbl">Chips</span><button data-sc="chips" data-d="-1">−</button><span class="v">' + p.chips + '</span><button data-sc="chips" data-d="1">+</button></div>' +
+        '<button class="primary" data-a="closesheet">Done</button></div></div>';
+    }
+    draw();
+    $("sheet").onclick = function(e){
+      var b = e.target.closest("[data-sc]");
+      if(b){ bump(p, b.dataset.sc, +b.dataset.d); saveGame(); draw(); return; }
+      if(e.target.dataset.a === "closesheet" || e.target.closest("button[data-a=closesheet]")){
+        closeSheet();
+        var w = winnerIfAny();
+        if(w && !cur){ game.over = true; game.winner = w.id; saveGame(); }
+        render();
+      }
+    };
+  }
+  function openMenu(){
+    $("sheet").innerHTML = '<div class="sheet" data-a="closesheet"><div class="inner">' +
+      '<button data-m="edit">Change players or deck</button>' +
+      '<button data-m="restart">Restart with the same players</button>' +
+      '<button data-m="free">Free play (game stays saved)</button>' +
+      '<button data-m="end">End game</button>' +
+      '<button class="primary" data-m="close">Back to the game</button></div></div>';
+    $("sheet").onclick = function(e){
+      var b = e.target.closest("[data-m]");
+      if(!b && e.target.dataset.a !== "closesheet") return;
+      var m = b ? b.dataset.m : "close";
+      closeSheet();
+      if(m === "edit") startSetup(true);
+      else if(m === "free"){ clearCard(); view = "free"; buildDeck(false); render(); }
+      else if(m === "end") endGame();
+      else if(m === "restart"){ if(confirm("Restart with the same players? Points and chips go back to zero.")) rematch(); else render(); }
+      else render();
+    };
+  }
+
+  // ------------------------------------------------------------ taps
+  document.addEventListener("toggle", function(e){ if(e.target.id === "freedeck") freeDeckOpen = e.target.open; }, true);
+  document.addEventListener("change", function(e){
+    var t = e.target;
+    if(t.id === "setPlayable" && draft){ readDraftNames(); draft.playable = t.checked; render(); return; }
+    if(t.dataset && t.dataset.opt){
+      opt[t.dataset.opt] = t.checked; store("opt", opt);
+      if(t.dataset.opt === "playable"){ buildDeck(true); }
+      updateShield(); render();
+    }
+  });
+  document.addEventListener("click", function(e){
+    if(e.target.closest("#sheet")) return;
+    var t = e.target;
+    if(t.closest("#themebtn")){
+      window.NtpTheme.set(document.documentElement.getAttribute("data-theme") === "light" ? "dark" : "light"); return;
+    }
+    if(t.closest("#homebtn")){ goHome(); return; }
+    if(!DATA) return;
+    var nm = t.closest("button[data-newmode]");
+    if(nm){ startSetup(false); draft.mode = nm.dataset.newmode; render(); return; }
+
+    // deck chips: setup (g) and free play (f)
+    if(view === "setup" && draft && chipClick(t, "g", draft.sel)){ readDraftNames(); render(); return; }
+    if(view === "free" && chipClick(t, "f", sel)){ freeFiltersChanged(); return; }
+
+    var sb = t.closest("button[data-set]");
+    if(sb && view === "setup"){ readDraftNames(); if(sb.dataset.set === "target") draft.target = +sb.dataset.v; render(); return; }
+    var cb = t.closest("button[data-color]");
+    if(cb){
+      readDraftNames();
+      var pi = +cb.dataset.color, col = cb.dataset.v;
+      var other = draft.players.filter(function(o, j){ return j !== pi && o.color === col; })[0];
+      if(other) other.color = draft.players[pi].color;   // swap so colors stay unique
+      draft.players[pi].color = col; render(); return;
+    }
+    var ib = t.closest("button[data-icon]");
+    if(ib){ readDraftNames(); draft.players[+ib.dataset.icon].icon = ib.dataset.v; render(); return; }
+    var rb = t.closest("button[data-rm]");
+    if(rb){ readDraftNames(); draft.players.splice(+rb.dataset.rm, 1); render(); return; }
+
+    var jb = t.closest("button[data-j]");
+    if(jb && judge){ var k = jb.dataset.j; judge[k] = !judge[k]; if(k === "year" && judge.year) judge.steal = null; render(); return; }
+    var stb = t.closest("button[data-steal]");
+    if(stb && judge){ judge.steal = judge.steal === stb.dataset.steal ? null : stb.dataset.steal; if(judge.steal) judge.year = false; render(); return; }
+    var eb = t.closest("button[data-edit]");
+    if(eb && game){ openEdit(+eb.dataset.edit); return; }
+
+    var b = t.closest("button[data-a]");
+    if(!b) return;
+    switch(b.dataset.a){
+      case "flip": revealed = true; note = ""; render(); break;
+      case "replay": if(cur){ note = ""; loadClip(cur); render(); } break;
+      case "draw": drawForGame(); break;
+      case "next": go(1); break;
+      case "prev": go(-1); break;
+      case "clearsel": sel = { sport:[], dec:[], fame:[] }; freeFiltersChanged(); break;
+      case "reshuffle": freeFiltersChanged(); break;
+      case "addplayer":
+        readDraftNames();
+        draft.players.push(newPlayer(draft.players.length, draft.players.map(function(p){ return p.color; })));
+        render(); break;
+      case "go": startGame(); break;
+      case "freeplay": readDraftNames(); clearCard(); view = "free"; buildDeck(false); render(); break;
+      case "backtogame": view = "game"; draft = null; render(); break;
+      case "resume": view = "game"; draft = null; render(); break;
+      case "setup":
+        if(game && !game.over && view === "free"){ clearCard(); view = "game"; render(); }
+        else startSetup(!!game);
+        break;
+      case "endturn": endTurn(); break;
+      case "skipturn": judge = null; clearCard(); endTurn(); break;
+      case "menu": openMenu(); break;
+      case "rematch": rematch(); break;
+    }
+  });
+  // keyboard (free play): space or Enter flips, then deals; arrows go back and forward
+  document.addEventListener("keydown", function(e){
+    if(view !== "free" || !DATA) return;
+    var tag = e.target.tagName;
+    if(tag === "INPUT" || tag === "SUMMARY" || tag === "BUTTON" || tag === "A") return;
+    if(e.key === " " || e.key === "Enter"){ e.preventDefault(); if(!cur || revealed) go(1); else { revealed = true; render(); } }
+    else if(e.key === "ArrowRight") go(1);
+    else if(e.key === "ArrowLeft") go(-1);
+  });
+
+  // ------------------------------------------------------------ start
+  // ?p=<card id> opens that play in free play (same links as the live page);
+  // otherwise resume a saved game, or open the home page.
+  fetch("./plays.json", { cache:"no-cache" })
+    .then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function(j){
+      DATA = j;
+      var total = Object.keys(j.plays).length, ok = Object.keys(j.plays).filter(playable).length;
+      $("status").textContent = total + " plays · " + ok + " play right here";
+      var q = (new URLSearchParams(location.search).get("p") || "").toLowerCase().trim();
+      if(/^\d+$/.test(q)) q = "p" + ("00" + q).slice(-3);
+      if(q && DATA.plays[q]){ view = "free"; buildDeck(false); var i = deck.indexOf(q); if(i >= 0){ deck.splice(i,1); } deck.unshift(q); pos = 0; setCard(q); render(); return; }
+      if(game && !game.over) view = "game";
+      render();
+    })
+    .catch(function(){ $("status").textContent = "couldn't load the plays (offline?)"; });
+})();
+</script>
+</body>
+</html>

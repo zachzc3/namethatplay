@@ -8,3 +8,77 @@ Watch a famous sports moment, guess when it happened, flip the card.
 
 `plays.json` is generated from `Name that Play - Master List.xlsx` with `Build Tools/build_plays_json.py`.
 Edit the spreadsheet, run the script, commit `plays.json`. Card ids are tied to the YouTube video id and never renumber.
+
+## Beta: game mode and a new look
+
+`index.html` is the live page. **The beta doesn't touch it.** Try the beta at
+`https://zachzc3.github.io/namethatplay/beta.html`.
+
+- **Title:** NAME THAT over PLAY, with the A drawn as a triangle that turns into
+  a play button while a clip runs, and a timeline of years under it (all CSS).
+  Big on home, medium on setup and the winner screen, small in the top bar with a β.
+- **Home page:** game modes (add more in `MODES` in beta.html), Resume game, Free play.
+  The house button goes home from any screen without losing the game.
+- **Timeline game:** add up to 8 players (name, color, icon), pick the deck
+  (sport, decade, fame) and points to win. Each turn: Draw a play, watch,
+  Flip card, then tap what they got: placed it right on the timeline (+1 point),
+  exact year (+1 chip), named the play, meaning who or which game (+1 chip), or
+  Stolen? if another player pays 3 chips to take the point. 7 chips turn into a
+  point. No play repeats in a game until the deck runs out. Tap a player on the
+  scoreboard to fix points or chips. The game survives a reload (`ntp_game`).
+- **Only clips that play here** is on by default, so a draw skips the plays
+  marked `"embed": false`. A clip that refuses to play shows Open on YouTube and
+  a Different play button, and that phone skips it from then on (`ntp_dead`).
+- **Free play** is the old one-screen deck with the same filters, Back / Next,
+  and the keyboard (space flips then deals, arrows move).
+- **Light or dark** follows the phone until you tap the sun / moon (`ntp_theme`).
+- `?p=p042` (or `?p=42`) opens that play in free play, as on the live page.
+
+The beta doesn't register the service worker, so the live page and its offline
+cache stay exactly as they are.
+
+## Card ids are locked
+
+`build/card-lock.json` holds every card id with its year and title, plus the
+ids of removed cards. `build/check_deck.py` runs on every push
+(`.github/workflows/check-deck.yml`) and fails if an id starts meaning a
+different play (its year or title changed) or a removed id comes back. That
+keeps `?p=` links, the host screen, and any cards you print later pointing at
+the right play. A changed video only warns. New cards only warn; add them to
+the lock with `python build/check_deck.py --update-lock`. If you fix a year or
+title on purpose: `python build/check_deck.py --accept p123`.
+
+## Checking that every clip plays on the page
+
+1. **Check:** Actions tab > **Check play videos** > Run workflow. It tests every
+   play's video and shows the blocked ones on the run's summary page. The full list
+   is saved to `build/video-report.md`. It also runs every Thursday.
+2. **Suggestions:** with "suggest" ticked (the default) it searches YouTube for
+   another upload of each blocked play (and each one marked `"embed": false`)
+   that does play, and writes them to `build/video-swaps.csv`. Nothing changes yet.
+3. **Approve:** open `build/video-swaps.csv` on GitHub, watch the new videos, and
+   put `yes` in the apply column for the right ones. If the play happens deep in
+   the video, put the second (or m:ss) in `new_start`.
+4. **Apply:** Actions tab > **Apply video swaps** > Run workflow. Each new video is
+   re-checked, only the video, its start and the embed flag change, and the card
+   guard runs before it commits.
+5. **Your spreadsheet:** put the new video ids in `Name that Play - Master List.xlsx`
+   too, or the next rebuild of plays.json brings the old videos back (the guard
+   warns when a card goes back to a replaced video).
+
+"Removed" and "owner turned off playing on other sites" come from YouTube's own
+embed check and are reliable. From GitHub's servers YouTube's player often won't
+say whether a public video is age-restricted or region-blocked, so those show as
+*unverified*. NFL clips are most of the problem: 74 of 95 are marked as not playing here.
+
+Locally: `python build/check_videos.py`, `python build/suggest_swaps.py` (needs
+`pip install yt-dlp`), `python build/apply_swaps.py`.
+
+## Moving the beta to the live page (later)
+
+1. Copy `beta.html` over `index.html`, change its manifest link to
+   `./manifest.webmanifest` and its title to "Name That Play", and add the
+   `icons` block from `manifest-beta.webmanifest` to `manifest.webmanifest`.
+2. In `sw.js`: bump `CACHE` to `namethatplay-v2` and add the three icons to `SHELL`.
+   Register the service worker from the page as index.html does today.
+3. Keep `?p=` reading as it is, so shared links keep working.
