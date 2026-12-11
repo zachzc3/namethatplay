@@ -113,7 +113,9 @@
   details.deck{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:0 14px}
   details.deck summary{cursor:pointer;padding:13px 0;font-weight:650;list-style:none;display:flex;justify-content:space-between;gap:10px}
   details.deck summary::-webkit-details-marker{display:none}
-  details.deck .cnt{color:var(--muted);font-weight:500;font-variant-numeric:tabular-nums}
+  details.deck .cnt{color:var(--muted);font-weight:500}
+  details.deck .cnt.warn{color:#e0803a;font-weight:700}
+  details.deck .cnt.none{color:#d9534f;font-weight:700}
   details.deck .inner{display:flex;flex-direction:column;gap:14px;padding-bottom:14px}
 
   /* players */
@@ -383,6 +385,13 @@
     if(s.from && s.to && s.from > s.to){ var x = s.from; s.from = s.to; s.to = x; }
     return true;
   }
+  // no play counts anywhere: only a warning when the picks leave a small deck
+  var FEW = 100;
+  function deckWarn(n){
+    if(!n) return '<span class="cnt none">No plays fit these picks</span>';
+    if(n < FEW) return '<span class="cnt warn">Under ' + FEW + ' plays fit these picks</span>';
+    return '<span class="cnt"></span>';
+  }
   function toggle(arr, v){ var i = arr.indexOf(v); if(i >= 0) arr.splice(i,1); else arr.push(v); }
   function chipClick(t, prefix, s){
     var c = t.closest(".chip, .modeseg button"); if(!c) return false;
@@ -556,7 +565,7 @@
     $("moderow").innerHTML = '<div class="titlewrap">' + logoHtml("mid") + '<div class="pill">New game</div></div>';
     var d = draft, h = [], n = matching(d.sel, d.playable).length;
     h.push('<div class="fld"><label>Points to win</label>' + seg("target", [5,8,10,15,20].map(function(x){ return { v:x, t:"" + x }; }), d.target) + '</div>');
-    h.push('<details class="deck" open><summary><span>Sports and deck</span><span class="cnt">' + n + ' plays</span></summary><div class="inner">' +
+    h.push('<details class="deck" open><summary><span>Sports and deck</span>' + deckWarn(n) + '</summary><div class="inner">' +
       deckHtml(d.sel, d.playable, "g") +
       '<label class="tog"><input type="checkbox" id="setPlayable"' + (d.playable ? " checked" : "") + '> Leave out broken clips (ones that only open on YouTube)</label>' +
       '</div></details>');
@@ -665,9 +674,9 @@
   }
   function renderFree(){
     var n = deck.length;
-    $("moderow").innerHTML = '<div class="pill">Free play · ' + (cur && pos >= 0 ? "play " + (pos + 1) + " of " + n : n + " plays in the deck") + '</div>';
+    $("moderow").innerHTML = '<div class="pill">Free play</div>';
     var stage = $("stage"), btns = $("btns");
-    stage.innerHTML = !cur ? '<div class="q">?</div><div class="sub">Draw a play, watch the clip, then guess the date.</div>'
+    stage.innerHTML = !cur ? '<div class="q">?</div><div class="sub">' + (n ? "Draw a play, watch the clip, then guess the date." : "No plays fit your picks. Open Deck &amp; settings below to widen them.") + '</div>'
                            : (revealed ? cardBack(cur) : cardFront(cur));
     var h = [];
     if(!cur) h.push('<button class="primary" data-a="next"' + (n ? "" : " disabled") + '>&#127922; Draw a play</button>');
@@ -676,7 +685,7 @@
       h.push('<div class="row3"><button data-a="prev"' + (pos > 0 ? "" : " disabled") + '>&#8592; Back</button><button data-a="replay">Replay</button>' +
              '<a class="btn" href="' + ytUrl(cur) + '" target="_blank" rel="noopener">YouTube &#8599;</a></div>');
     }
-    h.push('<details class="deck" id="freedeck"' + (freeDeckOpen ? " open" : "") + '><summary><span>Deck &amp; settings</span><span class="cnt">' + n + ' plays</span></summary><div class="inner">' +
+    h.push('<details class="deck" id="freedeck"' + (freeDeckOpen ? " open" : "") + '><summary><span>Deck &amp; settings</span>' + deckWarn(n) + '</summary><div class="inner">' +
       deckHtml(sel, opt.playable, "f") +
       '<label class="tog"><input type="checkbox" data-opt="playable"' + (opt.playable ? " checked" : "") + '> Leave out broken clips (ones that only open on YouTube)</label>' +
       '<label class="tog"><input type="checkbox" data-opt="shield"' + (opt.shield ? " checked" : "") + '> Cover the video\'s title bar until you flip</label>' +
@@ -833,8 +842,7 @@
       DATA = j;
       var ys = Object.keys(j.plays).map(function(id){ return j.plays[id].year; });
       YMIN = Math.min.apply(null, ys); YMAX = Math.max.apply(null, ys);
-      var total = Object.keys(j.plays).length, ok = Object.keys(j.plays).filter(playable).length;
-      $("status").textContent = total + " plays · " + ok + " play right here";
+      $("status").textContent = "ready";
       var q = (new URLSearchParams(location.search).get("p") || "").toLowerCase().trim();
       if(/^\d+$/.test(q)) q = "p" + ("00" + q).slice(-3);
       if(q && DATA.plays[q]){ view = "free"; buildDeck(false); var i = deck.indexOf(q); if(i >= 0){ deck.splice(i,1); } deck.unshift(q); pos = 0; setCard(q); render(); return; }
