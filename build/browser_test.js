@@ -10,6 +10,7 @@ const url = process.argv[2] || "https://zachzc3.github.io/namethatplay/";
   page.on("pageerror", e => log.push("pageerror: " + e.message));
   page.on("requestfailed", r => log.push("requestfailed: " + r.url().slice(0, 120) + " " + (r.failure() || {}).errorText));
   await page.goto(url + "?t=" + Date.now(), { waitUntil: "load" });
+  page.setDefaultTimeout(15000);
   await page.waitForTimeout(3000);
   log.push("after load: " + JSON.stringify(await page.evaluate(() => window.ntpDebug && ntpDebug())));
   await page.click("button[data-newmode=timeline]");
