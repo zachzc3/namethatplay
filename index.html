@@ -946,6 +946,11 @@
   // ------------------------------------------------------------ start
   // ?p=<card id> opens that play in free play (same links as the live page);
   // otherwise resume a saved game, or open the home page.
+  // the service worker: always check for a new one, so the page never sticks on an old copy
+  if("serviceWorker" in navigator){
+    navigator.serviceWorker.register("./sw.js", { updateViaCache:"none" })
+      .then(function(r){ if(r && r.update) r.update(); }).catch(function(){});
+  }
   var BLOCKED = { removed:1, embed_off:1, age:1, region:1, unplayable:1 };
   var report = fetch("./build/video-report.json", { cache:"no-cache" })
     .then(function(r){ return r.ok ? r.json() : null; })
@@ -955,7 +960,6 @@
     .then(function(a){ var r = a[0]; if(!r.ok) throw new Error(r.status); return r.json(); })
     .then(function(j){
       DATA = j;
-      if("serviceWorker" in navigator){ navigator.serviceWorker.register("./sw.js").catch(function(){}); }
       var ys = Object.keys(j.plays).map(function(id){ return j.plays[id].year; });
       YMIN = Math.min.apply(null, ys); YMAX = Math.max.apply(null, ys);
       $("status").textContent = "ready";

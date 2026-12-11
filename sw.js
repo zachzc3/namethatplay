@@ -1,11 +1,23 @@
-/* Name that Play service worker - page + data work with no signal (the clips still need a connection).
- * Bump CACHE when you change index.html / manifest so clients refresh.
+/* Name That Play service worker.
+ * Pages and data come from the network first, so a new version shows up on the
+ * next normal reload; the cache is only the fallback when there's no signal.
+ * Icons and the manifest come from the cache first. Clips always need a connection.
+ * Bump CACHE when you change this file's caching rules.
  */
-const CACHE = "namethatplay-v2";
-const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/apple-touch-icon.png"];
+const CACHE = "namethatplay-v3";
+const SHELL = ["./", "./index.html", "./plays.json", "./manifest.webmanifest",
+               "./icons/icon-192.png", "./icons/icon-512.png", "./icons/apple-touch-icon.png"];
 
 self.addEventListener("install", (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
+  // cache: "reload" skips the browser's HTTP cache, so the old page can't be copied in
+  e.waitUntil(
+    caches.open(CACHE)
+      .then((c) => Promise.all(SHELL.map((u) =>
+        fetch(new Request(u, { cache: "reload" }))
+          .then((res) => { if (res.ok) return c.put(u, res); })
+          .catch(() => {}))))
+      .then(() => self.skipWaiting())
+  );
 });
 
 self.addEventListener("activate", (e) => {
@@ -13,25 +25,28 @@ self.addEventListener("activate", (e) => {
     caches.keys()
       .then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
       .then(() => self.clients.claim())
+      // a tab still showing the old page reloads once onto the new one
+      .then(() => self.clients.matchAll({ type: "window" }))
+      .then((tabs) => Promise.all(tabs.map((t) => t.navigate(t.url).catch(() => {}))))
   );
 });
 
-self.addEventListener("fetch", (e) => {
-  const url = new URL(e.request.url);
-  if (url.origin !== location.origin) return; // let YouTube hit the network
+function networkFirst(req) {
+  return fetch(req, { cache: "no-cache" })
+    .then((res) => {
+      if (res.ok) { const copy = res.clone(); caches.open(CACHE).then((c) => c.put(req, copy)); }
+      return res;
+    })
+    .catch(() => caches.match(req).then((hit) => hit || caches.match("./index.html")));
+}
 
-  if (url.pathname.endsWith("plays.json")) {
-    // network-first so new plays land right away, cache as the offline fallback
-    e.respondWith(
-      fetch(e.request)
-        .then((res) => {
-          const copy = res.clone();
-          caches.open(CACHE).then((c) => c.put(e.request, copy));
-          return res;
-        })
-        .catch(() => caches.match(e.request))
-    );
-    return;
-  }
-  e.respondWith(caches.match(e.request).then((res) => res || fetch(e.request)));
+self.addEventListener("fetch", (e) => {
+  const req = e.request;
+  if (req.method !== "GET") return;
+  const url = new URL(req.url);
+  if (url.origin !== location.origin) return; // YouTube goes straight to the network
+
+  const page = req.mode === "navigate" || /\.(html|json)$/.test(url.pathname) || url.pathname.endsWith("/");
+  if (page) { e.respondWith(networkFirst(req)); return; }
+  e.respondWith(caches.match(req).then((hit) => hit || fetch(req)));
 });
