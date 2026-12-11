@@ -1,0 +1,24 @@
+name: Check the card ids
+
+# Fails the push if a card id in plays.json changes meaning (its year or title),
+# or a removed card's id comes back. See build/check_deck.py and build/card-lock.json.
+on:
+  push:
+  pull_request:
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Check cards
+        run: python build/check_deck.py

@@ -1,0 +1,2709 @@
+{
+ "note": "Every Name That Play card id and the play it stands for. build/check_deck.py fails if an id changes meaning (year or title) or a retired id comes back as a different play. Links like ?p=p042 depend on this.",
+ "locked": "2026-12-11",
+ "cards": {
+  "p001": {
+   "year": 1970,
+   "title": "Bobby Orr's flying overtime goal wins the Stanley Cup (Bruins vs. Blues)"
+  },
+  "p002": {
+   "year": 1970,
+   "title": "Gordon Banks' \"Save of the Century\" on Pelé (Brazil vs. England, World Cup)"
+  },
+  "p003": {
+   "year": 1970,
+   "title": "Pete Rose bowls over Ray Fosse in the All-Star Game"
+  },
+  "p004": {
+   "year": 1970,
+   "title": "Brooks Robinson's backhand stop in the World Series (Orioles vs. Reds)"
+  },
+  "p006": {
+   "year": 1971,
+   "title": "Johnny Rodgers' punt return in the \"Game of the Century\" (Nebraska vs. Oklahoma)"
+  },
+  "p007": {
+   "year": 1972,
+   "title": "Jack Nicklaus's 1-iron hits the flagstick on the 17th at Pebble Beach (U.S. Open)"
+  },
+  "p008": {
+   "year": 1972,
+   "title": "Dave Wottle's comeback win in the 800 meters (Munich Olympics)"
+  },
+  "p009": {
+   "year": 1972,
+   "title": "The controversial final seconds of USSR vs. USA basketball (Munich Olympics)"
+  },
+  "p010": {
+   "year": 1972,
+   "title": "Roberto Clemente gets his 3,000th hit"
+  },
+  "p011": {
+   "year": 1972,
+   "title": "Franco Harris and the Immaculate Reception (Steelers vs. Raiders)"
+  },
+  "p013": {
+   "year": 1973,
+   "title": "George Foreman knocks down Joe Frazier, \"Down goes Frazier!\""
+  },
+  "p014": {
+   "year": 1973,
+   "title": "Nolan Ryan throws his first no-hitter (Angels vs. Royals)"
+  },
+  "p015": {
+   "year": 1973,
+   "title": "Secretariat wins the Belmont Stakes by 31 lengths"
+  },
+  "p016": {
+   "year": 1973,
+   "title": "Billie Jean King beats Bobby Riggs in the \"Battle of the Sexes\""
+  },
+  "p017": {
+   "year": 1973,
+   "title": "Pete Rose and Bud Harrelson brawl in the NLCS (Mets vs. Reds)"
+  },
+  "p018": {
+   "year": 1973,
+   "title": "O.J. Simpson becomes the first 2,000-yard rusher (Bills vs. Jets)"
+  },
+  "p019": {
+   "year": 1973,
+   "title": "Tom Clements's pass to Robin Weber seals Notre Dame's title in the Sugar Bowl (vs. Alabama)"
+  },
+  "p020": {
+   "year": 1974,
+   "title": "Notre Dame snaps UCLA's 88-game winning streak"
+  },
+  "p021": {
+   "year": 1974,
+   "title": "Hank Aaron hits home run No. 715 to pass Babe Ruth"
+  },
+  "p022": {
+   "year": 1974,
+   "title": "Kareem's sky hook wins Game 6 of the NBA Finals in double overtime (Bucks vs. Celtics)"
+  },
+  "p023": {
+   "year": 1974,
+   "title": "Johan Cruyff's turn against Sweden (World Cup)"
+  },
+  "p024": {
+   "year": 1974,
+   "title": "Lou Brock breaks the single-season stolen base record"
+  },
+  "p025": {
+   "year": 1974,
+   "title": "Muhammad Ali knocks out George Foreman, \"Rumble in the Jungle\""
+  },
+  "p026": {
+   "year": 1974,
+   "title": "\"Sea of Hands\" playoff game (Raiders vs. Dolphins)"
+  },
+  "p027": {
+   "year": 1975,
+   "title": "Carlton Fisk waves his home run fair in Game 6 of the World Series (Red Sox vs. Reds)"
+  },
+  "p028": {
+   "year": 1975,
+   "title": "Staubach's Hail Mary to Drew Pearson (Cowboys vs. Vikings)"
+  },
+  "p029": {
+   "year": 1975,
+   "title": "Canadiens vs. Red Army: the best game ever played"
+  },
+  "p031": {
+   "year": 1976,
+   "title": "Dr. J's free-throw-line dunk at the ABA Slam Dunk Contest"
+  },
+  "p032": {
+   "year": 1976,
+   "title": "Dorothy Hamill wins Olympic gold in figure skating (Innsbruck)"
+  },
+  "p033": {
+   "year": 1976,
+   "title": "Pearson and Petty crash on the final lap of the Daytona 500"
+  },
+  "p034": {
+   "year": 1976,
+   "title": "Panenka's chipped penalty wins the Euros for Czechoslovakia"
+  },
+  "p035": {
+   "year": 1976,
+   "title": "Nadia Comaneci scores the first perfect 10 in Olympic gymnastics (Montreal)"
+  },
+  "p036": {
+   "year": 1976,
+   "title": "Bruce Jenner wins the Olympic decathlon (Montreal)"
+  },
+  "p037": {
+   "year": 1976,
+   "title": "Chris Chambliss's walk-off home run sends the Yankees to the World Series (ALCS Game 5)"
+  },
+  "p038": {
+   "year": 1977,
+   "title": "Seattle Slew wins the Triple Crown at the Belmont"
+  },
+  "p039": {
+   "year": 1977,
+   "title": "Kareem Abdul-Jabbar punches Kent Benson"
+  },
+  "p040": {
+   "year": 1977,
+   "title": "Reggie Jackson hits three home runs in Game 6 of the World Series (Yankees vs. Dodgers)"
+  },
+  "p041": {
+   "year": 1977,
+   "title": "Walter Payton rushes for 275 yards (Bears vs. Vikings)"
+  },
+  "p042": {
+   "year": 1978,
+   "title": "Rensenbrink hits the post in the last minute of the World Cup final (Argentina vs. Netherlands)"
+  },
+  "p043": {
+   "year": 1978,
+   "title": "The \"Holy Roller\" (Raiders vs. Chargers)"
+  },
+  "p044": {
+   "year": 1978,
+   "title": "Bucky Dent's home run in the AL East playoff (Yankees vs. Red Sox)"
+  },
+  "p045": {
+   "year": 1978,
+   "title": "\"Miracle at the Meadowlands\" (Eagles vs. Giants)"
+  },
+  "p046": {
+   "year": 1979,
+   "title": "Alabama's goal-line stand against Penn State in the Sugar Bowl"
+  },
+  "p047": {
+   "year": 1979,
+   "title": "Joe Montana's comeback for Notre Dame in the Cotton Bowl (vs. Houston)"
+  },
+  "p049": {
+   "year": 1979,
+   "title": "The Daytona 500 ends in a fight on the infield (Allison brothers vs. Yarborough)"
+  },
+  "p050": {
+   "year": 1979,
+   "title": "Magic Johnson and Larry Bird meet in the NCAA title game (Michigan State vs. Indiana State)"
+  },
+  "p051": {
+   "year": 1979,
+   "title": "Disco Demolition Night at Comiskey Park"
+  },
+  "p052": {
+   "year": 1979,
+   "title": "Willie Stargell and the Pirates win Game 7 of the World Series (Pirates vs. Orioles)"
+  },
+  "p053": {
+   "year": 1972,
+   "title": "Auburn blocks two punts to beat Alabama, \"Punt Bama Punt\""
+  },
+  "p054": {
+   "year": 1977,
+   "title": "Jerry Butler's twisting touchdown catch beats South Carolina (Clemson vs. South Carolina)"
+  },
+  "p057": {
+   "year": 1980,
+   "title": "Miracle on Ice: USA beats the USSR at Lake Placid"
+  },
+  "p058": {
+   "year": 1980,
+   "title": "Rosie Ruiz \"wins\" the Boston Marathon"
+  },
+  "p059": {
+   "year": 1980,
+   "title": "Dr. J's baseline scoop shot (Sixers vs. Lakers, Finals Game 4)"
+  },
+  "p060": {
+   "year": 1980,
+   "title": "Bob Nystrom's overtime goal wins the Islanders' first Stanley Cup"
+  },
+  "p061": {
+   "year": 1980,
+   "title": "Borg beats McEnroe in the Wimbledon final, the 18-16 tiebreak"
+  },
+  "p062": {
+   "year": 1980,
+   "title": "Tug McGraw strikes out Willie Wilson to clinch the World Series (Phillies vs. Royals)"
+  },
+  "p063": {
+   "year": 1980,
+   "title": "Roberto Durán says \"No más\" against Sugar Ray Leonard"
+  },
+  "p066": {
+   "year": 1982,
+   "title": "Gretzky breaks Phil Esposito's goal record with his 77th"
+  },
+  "p067": {
+   "year": 1982,
+   "title": "Michael Jordan hits the title-winning jumper for North Carolina (NCAA vs. Georgetown)"
+  },
+  "p068": {
+   "year": 1982,
+   "title": "Tom Watson's chip-in on 17 at Pebble Beach (U.S. Open)"
+  },
+  "p069": {
+   "year": 1982,
+   "title": "Schumacher's brutal foul on Battiston (West Germany vs. France, World Cup)"
+  },
+  "p070": {
+   "year": 1982,
+   "title": "Marco Tardelli's celebration in the World Cup final (Italy vs. West Germany)"
+  },
+  "p071": {
+   "year": 1982,
+   "title": "Cal vs. Stanford: \"The Play\""
+  },
+  "p072": {
+   "year": 1983,
+   "title": "Tony Dorsett's 99-yard touchdown run (Cowboys vs. Vikings)"
+  },
+  "p073": {
+   "year": 1983,
+   "title": "John Riggins' 43-yard run on 4th-and-1 (Super Bowl XVII)"
+  },
+  "p074": {
+   "year": 1983,
+   "title": "Lorenzo Charles's dunk wins the NCAA title for NC State (Jim Valvano)"
+  },
+  "p075": {
+   "year": 1983,
+   "title": "Fred Lynn's grand slam in the All-Star Game"
+  },
+  "p076": {
+   "year": 1983,
+   "title": "George Brett's \"Pine Tar Game\" home run"
+  },
+  "p077": {
+   "year": 1984,
+   "title": "Nebraska's \"Fumblerooski\" (Orange Bowl, Nebraska vs. Miami)"
+  },
+  "p079": {
+   "year": 1984,
+   "title": "Torvill and Dean's Bolero at the Sarajevo Olympics"
+  },
+  "p080": {
+   "year": 1984,
+   "title": "Kareem passes Wilt as the NBA's all-time leading scorer"
+  },
+  "p081": {
+   "year": 1984,
+   "title": "The \"Sandberg Game\": Ryne Sandberg's two game-tying homers (Cubs vs. Cardinals)"
+  },
+  "p082": {
+   "year": 1984,
+   "title": "Mary Lou Retton's perfect 10 on the vault (Los Angeles Olympics)"
+  },
+  "p083": {
+   "year": 1984,
+   "title": "Hail Flutie: Doug Flutie's Hail Mary beats Miami"
+  },
+  "p084": {
+   "year": 1985,
+   "title": "Boris Becker wins Wimbledon at 17"
+  },
+  "p085": {
+   "year": 1985,
+   "title": "Nolan Ryan strikes out his 4,000th batter"
+  },
+  "p086": {
+   "year": 1985,
+   "title": "Pete Rose breaks Ty Cobb's hit record with No. 4,192"
+  },
+  "p087": {
+   "year": 1985,
+   "title": "Ozzie Smith's walk-off home run, \"Go crazy, folks!\" (NLCS Game 5)"
+  },
+  "p088": {
+   "year": 1985,
+   "title": "Don Denkinger's blown call in the World Series (Cardinals vs. Royals)"
+  },
+  "p091": {
+   "year": 1986,
+   "title": "Spud Webb wins the Slam Dunk Contest"
+  },
+  "p092": {
+   "year": 1986,
+   "title": "Jack Nicklaus wins his sixth Masters at age 46"
+  },
+  "p093": {
+   "year": 1986,
+   "title": "Roger Clemens strikes out 20 batters"
+  },
+  "p094": {
+   "year": 1986,
+   "title": "Maradona's \"Hand of God\" (Argentina vs. England)"
+  },
+  "p095": {
+   "year": 1986,
+   "title": "Maradona's goal of the century (Argentina vs. England)"
+  },
+  "p096": {
+   "year": 1986,
+   "title": "Greg LeMond becomes the first American to win the Tour de France"
+  },
+  "p097": {
+   "year": 1986,
+   "title": "Bill Buckner's error in Game 6 of the World Series (Red Sox vs. Mets)"
+  },
+  "p098": {
+   "year": 1986,
+   "title": "Mike Tyson becomes the youngest heavyweight champion"
+  },
+  "p099": {
+   "year": 1987,
+   "title": "Penn State's goal-line interception beats Miami in the Fiesta Bowl"
+  },
+  "p101": {
+   "year": 1987,
+   "title": "Larry Mize's chip-in wins the Masters over Greg Norman"
+  },
+  "p102": {
+   "year": 1987,
+   "title": "Larry Bird steals Isiah Thomas's inbound pass (Celtics vs. Pistons, Game 5)"
+  },
+  "p103": {
+   "year": 1987,
+   "title": "Magic Johnson's \"junior skyhook\" wins Game 4 (Lakers vs. Celtics)"
+  },
+  "p104": {
+   "year": 1987,
+   "title": "Gretzky and Lemieux connect to win the Canada Cup"
+  },
+  "p106": {
+   "year": 1988,
+   "title": "Michael Jordan's free-throw-line dunk in the Slam Dunk Contest"
+  },
+  "p107": {
+   "year": 1988,
+   "title": "The Jamaican bobsled team crashes at the Calgary Olympics"
+  },
+  "p109": {
+   "year": 1988,
+   "title": "Tyson knocks out Michael Spinks in 91 seconds"
+  },
+  "p110": {
+   "year": 1988,
+   "title": "Steffi Graf completes the Golden Slam at the U.S. Open"
+  },
+  "p111": {
+   "year": 1988,
+   "title": "Greg Louganis hits his head on the springboard at the Seoul Olympics"
+  },
+  "p112": {
+   "year": 1988,
+   "title": "Ben Johnson wins the 100m in 9.79 at the Seoul Olympics"
+  },
+  "p113": {
+   "year": 1988,
+   "title": "Orel Hershiser's scoreless-inning streak ends at 59"
+  },
+  "p114": {
+   "year": 1988,
+   "title": "Kirk Gibson's pinch-hit home run, Game 1 of the World Series (Dodgers vs. A's)"
+  },
+  "p115": {
+   "year": 1988,
+   "title": "Notre Dame vs. Miami, \"Catholics vs. Convicts\""
+  },
+  "p116": {
+   "year": 1988,
+   "title": "The Fog Bowl (Eagles vs. Bears)"
+  },
+  "p118": {
+   "year": 1989,
+   "title": "Rumeal Robinson's free throws win the NCAA title for Michigan"
+  },
+  "p119": {
+   "year": 1989,
+   "title": "Michael Jordan hits \"The Shot\" over Craig Ehlo (Bulls vs. Cavaliers)"
+  },
+  "p120": {
+   "year": 1989,
+   "title": "Michael Thomas's last-second goal wins Arsenal the league at Anfield"
+  },
+  "p121": {
+   "year": 1989,
+   "title": "Michael Chang's underhand serve against Ivan Lendl at the French Open"
+  },
+  "p122": {
+   "year": 1989,
+   "title": "Bo Jackson's leadoff home run in the All-Star Game"
+  },
+  "p123": {
+   "year": 1989,
+   "title": "The World Series is halted by the Loma Prieta earthquake (Giants vs. Athletics)"
+  },
+  "p124": {
+   "year": 1985,
+   "title": "Bobby Knight Ejected for Throwing Chair"
+  },
+  "p125": {
+   "year": 1981,
+   "title": "John McEnroe: \"You cannot be serious!\""
+  },
+  "p126": {
+   "year": 1990,
+   "title": "Buster Douglas knocks out Mike Tyson in Tokyo"
+  },
+  "p127": {
+   "year": 1990,
+   "title": "Hale Irwin's victory lap after a 45-foot putt at the U.S. Open"
+  },
+  "p128": {
+   "year": 1990,
+   "title": "Paul Gascoigne's tears after England loses on penalties (World Cup semifinal)"
+  },
+  "p129": {
+   "year": 1990,
+   "title": "Andreas Brehme's penalty wins the World Cup final for West Germany"
+  },
+  "p130": {
+   "year": 1990,
+   "title": "Nolan Ryan wins his 300th game"
+  },
+  "p131": {
+   "year": 1990,
+   "title": "Pete Sampras wins the U.S. Open at 19"
+  },
+  "p132": {
+   "year": 1990,
+   "title": "Ken Griffey Sr. and Jr. homer back-to-back"
+  },
+  "p133": {
+   "year": 1990,
+   "title": "Colorado's \"Fifth Down\" win over Missouri"
+  },
+  "p134": {
+   "year": 1991,
+   "title": "Scott Norwood's \"Wide Right\" field goal in Super Bowl XXV"
+  },
+  "p135": {
+   "year": 1991,
+   "title": "Duke upsets UNLV in the Final Four"
+  },
+  "p136": {
+   "year": 1991,
+   "title": "Michael Jordan's switch-hands layup against the Lakers (NBA Finals Game 2)"
+  },
+  "p137": {
+   "year": 1991,
+   "title": "Jordan cries holding the first championship trophy"
+  },
+  "p138": {
+   "year": 1991,
+   "title": "John Daly wins the PGA Championship as the ninth alternate"
+  },
+  "p139": {
+   "year": 1991,
+   "title": "Kirby Puckett's walk-off home run in Game 6 of the World Series"
+  },
+  "p140": {
+   "year": 1991,
+   "title": "Desmond Howard's Heisman pose"
+  },
+  "p141": {
+   "year": 1992,
+   "title": "Kristi Yamaguchi wins Olympic gold in figure skating"
+  },
+  "p142": {
+   "year": 1992,
+   "title": "Christian Laettner's buzzer-beater against Kentucky"
+  },
+  "p143": {
+   "year": 1992,
+   "title": "Michael Jordan's \"shrug\" game (Bulls vs. Trail Blazers, Finals Game 1)"
+  },
+  "p144": {
+   "year": 1992,
+   "title": "Derek Redmond's father helps him finish the 400m (Barcelona Olympics)"
+  },
+  "p145": {
+   "year": 1992,
+   "title": "The Dream Team wins gold in Barcelona"
+  },
+  "p147": {
+   "year": 1992,
+   "title": "Francisco Cabrera's single and Sid Bream's slide (NLCS Game 7)"
+  },
+  "p149": {
+   "year": 1993,
+   "title": "Leon Lett's fumble recovery in Super Bowl XXVII (Cowboys vs. Bills)"
+  },
+  "p150": {
+   "year": 1993,
+   "title": "Chris Webber calls a timeout Michigan doesn't have"
+  },
+  "p151": {
+   "year": 1993,
+   "title": "Wayne Gretzky's high stick on Doug Gilmour goes unpunished (Kings vs. Maple Leafs)"
+  },
+  "p152": {
+   "year": 1993,
+   "title": "John Paxson's three-pointer clinches the Bulls' three-peat"
+  },
+  "p153": {
+   "year": 1993,
+   "title": "Nolan Ryan and Robin Ventura fight"
+  },
+  "p154": {
+   "year": 1993,
+   "title": "Jim Abbott throws a no-hitter with one hand"
+  },
+  "p155": {
+   "year": 1993,
+   "title": "Joe Carter's walk-off home run wins the World Series"
+  },
+  "p156": {
+   "year": 1993,
+   "title": "Riddick Bowe-Holyfield II is interrupted by the \"Fan Man\""
+  },
+  "p157": {
+   "year": 1993,
+   "title": "Notre Dame beats Florida State in the \"Game of the Century\""
+  },
+  "p158": {
+   "year": 1993,
+   "title": "Leon Lett's Thanksgiving snow-game blunder (Cowboys vs. Dolphins)"
+  },
+  "p159": {
+   "year": 1994,
+   "title": "Tonya Harding and Nancy Kerrigan"
+  },
+  "p160": {
+   "year": 1994,
+   "title": "Rangers win the Stanley Cup after 54 years"
+  },
+  "p161": {
+   "year": 1994,
+   "title": "Maradona's celebration into the camera (World Cup vs. Greece)"
+  },
+  "p162": {
+   "year": 1994,
+   "title": "Hakeem Olajuwon blocks John Starks's shot (NBA Finals Game 6)"
+  },
+  "p163": {
+   "year": 1994,
+   "title": "Roberto Baggio misses the decisive penalty (World Cup final, Brazil vs. Italy)"
+  },
+  "p164": {
+   "year": 1994,
+   "title": "Colorado's Hail Mary beats Michigan"
+  },
+  "p165": {
+   "year": 1994,
+   "title": "George Foreman knocks out Michael Moorer at 45"
+  },
+  "p166": {
+   "year": 1994,
+   "title": "Dan Marino's fake spike (Dolphins vs. Jets)"
+  },
+  "p167": {
+   "year": 1995,
+   "title": "Eric Cantona's kung-fu kick on a fan (Crystal Palace vs. Manchester United)"
+  },
+  "p168": {
+   "year": 1995,
+   "title": "Reggie Miller scores eight points in 9 seconds"
+  },
+  "p169": {
+   "year": 1995,
+   "title": "Cal Ripken Jr. breaks Lou Gehrig's consecutive games streak"
+  },
+  "p170": {
+   "year": 1996,
+   "title": "Greg Norman's final-round collapse at the Masters"
+  },
+  "p171": {
+   "year": 1996,
+   "title": "Avalanche win the Stanley Cup in triple overtime"
+  },
+  "p172": {
+   "year": 1996,
+   "title": "Paul Gascoigne's goal against Scotland (Euro 96)"
+  },
+  "p173": {
+   "year": 1996,
+   "title": "Bulls win the title on Father's Day, Jordan cries on the locker room floor"
+  },
+  "p174": {
+   "year": 1996,
+   "title": "Gareth Southgate misses a penalty in the Euro 96 semifinal"
+  },
+  "p175": {
+   "year": 1996,
+   "title": "Muhammad Ali lights the Olympic cauldron (Atlanta)"
+  },
+  "p176": {
+   "year": 1996,
+   "title": "Kerri Strug lands the vault on an injured ankle (Atlanta)"
+  },
+  "p177": {
+   "year": 1996,
+   "title": "Donovan Bailey wins the 100m in 9.84 (Atlanta)"
+  },
+  "p178": {
+   "year": 1996,
+   "title": "Michael Johnson runs 19.32 in the 200m in golden shoes (Atlanta)"
+  },
+  "p179": {
+   "year": 1996,
+   "title": "Jeffrey Maier's catch helps Derek Jeter's home run (ALCS Game 1)"
+  },
+  "p180": {
+   "year": 1996,
+   "title": "Evander Holyfield stops Mike Tyson"
+  },
+  "p181": {
+   "year": 1997,
+   "title": "Desmond Howard's kickoff return in Super Bowl XXXI"
+  },
+  "p182": {
+   "year": 1997,
+   "title": "Red Wings and Avalanche brawl"
+  },
+  "p183": {
+   "year": 1997,
+   "title": "Tiger Woods wins his first Masters by 12 strokes"
+  },
+  "p184": {
+   "year": 1997,
+   "title": "Michael Jordan's \"Flu Game\""
+  },
+  "p185": {
+   "year": 1997,
+   "title": "Mike Tyson bites Evander Holyfield's ear"
+  },
+  "p186": {
+   "year": 1997,
+   "title": "Edgar Renteria's walk-off single wins Game 7 of the World Series (Marlins vs. Indians)"
+  },
+  "p187": {
+   "year": 1998,
+   "title": "John Elway's helicopter spin in Super Bowl XXXII"
+  },
+  "p188": {
+   "year": 1998,
+   "title": "Dale Earnhardt finally wins the Daytona 500"
+  },
+  "p189": {
+   "year": 1998,
+   "title": "Bryce Drew's buzzer-beater for Valparaiso"
+  },
+  "p190": {
+   "year": 1998,
+   "title": "Real Quiet loses the Triple Crown by a nose at the Belmont"
+  },
+  "p191": {
+   "year": 1998,
+   "title": "Michael Jordan's last shot as a Bull (NBA Finals Game 6)"
+  },
+  "p192": {
+   "year": 1998,
+   "title": "David Beckham is sent off against Argentina (World Cup)"
+  },
+  "p193": {
+   "year": 1998,
+   "title": "Dennis Bergkamp's goal against Argentina (World Cup)"
+  },
+  "p194": {
+   "year": 1998,
+   "title": "Mark McGwire hits home run No. 62"
+  },
+  "p195": {
+   "year": 1999,
+   "title": "Steve Young to Terrell Owens: \"The Catch II\""
+  },
+  "p196": {
+   "year": 1999,
+   "title": "Gary Anderson's missed field goal for the Vikings in the NFC title game"
+  },
+  "p197": {
+   "year": 1999,
+   "title": "Manchester United completes the Treble with injury-time goals in Barcelona"
+  },
+  "p198": {
+   "year": 1999,
+   "title": "Brett Hull's controversial skate in the crease (Stanley Cup Final, Stars vs. Sabres)"
+  },
+  "p199": {
+   "year": 1999,
+   "title": "Payne Stewart's putt wins the U.S. Open"
+  },
+  "p200": {
+   "year": 1999,
+   "title": "Brandi Chastain's shirt-off celebration (Women's World Cup final)"
+  },
+  "p201": {
+   "year": 1999,
+   "title": "Tony Gwynn gets his 3,000th hit"
+  },
+  "p202": {
+   "year": 1999,
+   "title": "Serena Williams wins her first Grand Slam at the U.S. Open"
+  },
+  "p203": {
+   "year": 1999,
+   "title": "Justin Leonard's putt at the Ryder Cup, \"The Battle of Brookline\""
+  },
+  "p204": {
+   "year": 2000,
+   "title": "The Music City Miracle (Titans vs. Bills)"
+  },
+  "p205": {
+   "year": 2000,
+   "title": "Mike Jones tackles Kevin Dyson one yard short in Super Bowl XXXIV"
+  },
+  "p206": {
+   "year": 2000,
+   "title": "Vince Carter's Slam Dunk Contest performance"
+  },
+  "p207": {
+   "year": 2000,
+   "title": "Kobe to Shaq alley-oop in Game 7 of the Western Conference Finals"
+  },
+  "p208": {
+   "year": 2000,
+   "title": "Devils win the Stanley Cup in double overtime"
+  },
+  "p209": {
+   "year": 2000,
+   "title": "Tiger Woods wins the U.S. Open at Pebble Beach by 15 strokes"
+  },
+  "p210": {
+   "year": 2000,
+   "title": "Euro 2000: Trezeguet's golden goal beats Italy"
+  },
+  "p211": {
+   "year": 2000,
+   "title": "Eric Moussambani \"the Eel\" swims the 100m freestyle in Sydney"
+  },
+  "p212": {
+   "year": 2000,
+   "title": "Cathy Freeman wins the 400m in Sydney"
+  },
+  "p213": {
+   "year": 2000,
+   "title": "Vince Carter dunks over a 7-foot-2 defender in Sydney"
+  },
+  "p214": {
+   "year": 2000,
+   "title": "Rulon Gardner upsets Alexander Karelin in Greco-Roman wrestling"
+  },
+  "p215": {
+   "year": 2000,
+   "title": "Mike Piazza and Roger Clemens' broken-bat incident in the World Series"
+  },
+  "p216": {
+   "year": 2001,
+   "title": "Tiger Woods completes the \"Tiger Slam\" at the Masters"
+  },
+  "p217": {
+   "year": 2001,
+   "title": "Hasim Rahman knocks out Lennox Lewis"
+  },
+  "p218": {
+   "year": 2001,
+   "title": "Vince Carter misses the Game 7 buzzer-beater against the 76ers"
+  },
+  "p219": {
+   "year": 2001,
+   "title": "Allen Iverson steps over Tyronn Lue in the NBA Finals"
+  },
+  "p220": {
+   "year": 2001,
+   "title": "Colorado Avalanche win the Stanley Cup, Ray Bourque lifts it"
+  },
+  "p221": {
+   "year": 2001,
+   "title": "Mike Piazza's home run in the first game back after 9/11"
+  },
+  "p222": {
+   "year": 2001,
+   "title": "Cal Ripken Jr. plays his final game"
+  },
+  "p223": {
+   "year": 2001,
+   "title": "Barry Bonds hits home run No. 73"
+  },
+  "p224": {
+   "year": 2001,
+   "title": "Derek Jeter's \"Flip Play\" (Athletics vs. Yankees, ALDS Game 3)"
+  },
+  "p225": {
+   "year": 2001,
+   "title": "Derek Jeter hits a walk-off home run, \"Mr. November\""
+  },
+  "p226": {
+   "year": 2001,
+   "title": "Luis Gonzalez's blooper wins Game 7 of the World Series (Diamondbacks vs. Yankees)"
+  },
+  "p227": {
+   "year": 2002,
+   "title": "The Tuck Rule game (Patriots vs. Raiders)"
+  },
+  "p228": {
+   "year": 2002,
+   "title": "Adam Vinatieri's field goal wins Super Bowl XXXVI"
+  },
+  "p229": {
+   "year": 2002,
+   "title": "Steven Bradbury wins gold after the other skaters fall"
+  },
+  "p230": {
+   "year": 2002,
+   "title": "Robert Horry's buzzer-beater against the Kings (Game 4, Western finals)"
+  },
+  "p231": {
+   "year": 2002,
+   "title": "Senegal stuns France in the World Cup opener"
+  },
+  "p232": {
+   "year": 2002,
+   "title": "Lennox Lewis knocks out Mike Tyson"
+  },
+  "p233": {
+   "year": 2002,
+   "title": "South Korea beats Italy on a golden goal (World Cup)"
+  },
+  "p234": {
+   "year": 2002,
+   "title": "Ronaldinho's free kick beats Seaman (World Cup, Brazil vs. England)"
+  },
+  "p235": {
+   "year": 2002,
+   "title": "The All-Star Game ends in a 7-7 tie"
+  },
+  "p236": {
+   "year": 2002,
+   "title": "The Athletics win their 20th straight game"
+  },
+  "p237": {
+   "year": 2002,
+   "title": "Angels' comeback in Game 6 of the World Series (Rally Monkey)"
+  },
+  "p238": {
+   "year": 2003,
+   "title": "Ohio State beats Miami in the Fiesta Bowl (Pass Interference)"
+  },
+  "p239": {
+   "year": 2003,
+   "title": "Carmelo Anthony and Syracuse win the title on Hakim Warrick's block"
+  },
+  "p240": {
+   "year": 2003,
+   "title": "Milan beats Juventus on penalties in the Champions League final"
+  },
+  "p241": {
+   "year": 2003,
+   "title": "Sammy Sosa's corked bat shatters"
+  },
+  "p242": {
+   "year": 2003,
+   "title": "Roger Clemens wins his 300th game"
+  },
+  "p243": {
+   "year": 2003,
+   "title": "Roger Federer wins his first Wimbledon"
+  },
+  "p244": {
+   "year": 2003,
+   "title": "Bartman: the foul ball in Game 6 of the NLCS (Cubs vs. Marlins)"
+  },
+  "p245": {
+   "year": 2003,
+   "title": "Aaron Boone's walk-off home run in Game 7 of the ALCS"
+  },
+  "p246": {
+   "year": 2003,
+   "title": "LeBron James makes his NBA debut"
+  },
+  "p247": {
+   "year": 2004,
+   "title": "Adam Vinatieri wins another Super Bowl in the final seconds (Super Bowl XXXVIII)"
+  },
+  "p248": {
+   "year": 2004,
+   "title": "Phil Mickelson wins his first major, leaps after the final putt"
+  },
+  "p249": {
+   "year": 2004,
+   "title": "Derek Fisher hits a shot with 0.4 seconds left (Spurs vs. Lakers)"
+  },
+  "p250": {
+   "year": 2004,
+   "title": "Randy Johnson throws a perfect game at age 40"
+  },
+  "p251": {
+   "year": 2004,
+   "title": "Smarty Jones is beaten at the Belmont"
+  },
+  "p252": {
+   "year": 2004,
+   "title": "Maria Sharapova upsets Serena Williams to win Wimbledon at 17"
+  },
+  "p253": {
+   "year": 2004,
+   "title": "Greece stuns Portugal to win Euro 2004"
+  },
+  "p254": {
+   "year": 2004,
+   "title": "Puerto Rico beats the U.S. men's basketball team in Athens"
+  },
+  "p255": {
+   "year": 2004,
+   "title": "Vanderlei de Lima is attacked during the Olympic marathon"
+  },
+  "p256": {
+   "year": 2004,
+   "title": "Ichiro breaks the single-season hits record"
+  },
+  "p257": {
+   "year": 2005,
+   "title": "Lionel Messi scores his first goal for Barcelona"
+  },
+  "p258": {
+   "year": 2004,
+   "title": "Dave Roberts steals second base (ALCS Game 4, Red Sox vs. Yankees)"
+  },
+  "p259": {
+   "year": 2004,
+   "title": "David Ortiz's walk-off hit in Game 5 of the ALCS"
+  },
+  "p260": {
+   "year": 2004,
+   "title": "Red Sox win the World Series, breaking the \"Curse of the Bambino\""
+  },
+  "p261": {
+   "year": 2004,
+   "title": "Malice at the Palace (Pacers vs. Pistons)"
+  },
+  "p262": {
+   "year": 2004,
+   "title": "Tracy McGrady scores 13 points in 33 seconds"
+  },
+  "p263": {
+   "year": 2004,
+   "title": "Peyton Manning breaks the single-season touchdown record"
+  },
+  "p264": {
+   "year": 2005,
+   "title": "Tiger Woods's chip-in on 16 at the Masters"
+  },
+  "p265": {
+   "year": 2005,
+   "title": "Liverpool's comeback against AC Milan in Istanbul"
+  },
+  "p266": {
+   "year": 2005,
+   "title": "Rafael Nadal wins his first French Open"
+  },
+  "p267": {
+   "year": 2005,
+   "title": "Robert Horry hits a buzzer-beater against the Pistons"
+  },
+  "p268": {
+   "year": 2005,
+   "title": "AJ Pierzynski's dropped third strike (ALCS Game 2)"
+  },
+  "p269": {
+   "year": 2005,
+   "title": "Reggie Bush and the \"Bush Push\" (USC vs. Notre Dame)"
+  },
+  "p270": {
+   "year": 2005,
+   "title": "Albert Pujols's three-run homer off Brad Lidge (NLCS Game 5)"
+  },
+  "p271": {
+   "year": 2005,
+   "title": "Ronaldinho gets a standing ovation at the Bernabéu"
+  },
+  "p272": {
+   "year": 2006,
+   "title": "Vince Young leads Texas past USC in the Rose Bowl"
+  },
+  "p273": {
+   "year": 2006,
+   "title": "Jerome Bettis's fumble in the playoffs (Steelers vs. Colts)"
+  },
+  "p274": {
+   "year": 2006,
+   "title": "Kobe Bryant scores 81 points against the Raptors"
+  },
+  "p275": {
+   "year": 2006,
+   "title": "Shaun White wins halfpipe gold in Turin"
+  },
+  "p276": {
+   "year": 2006,
+   "title": "Lindsey Jacobellis falls on her last jump while leading"
+  },
+  "p277": {
+   "year": 2006,
+   "title": "George Mason beats UConn to reach the Final Four"
+  },
+  "p278": {
+   "year": 2006,
+   "title": "Phil Mickelson's meltdown at the U.S. Open (Winged Foot)"
+  },
+  "p279": {
+   "year": 2006,
+   "title": "Maxi Rodríguez's volley against Mexico (World Cup)"
+  },
+  "p280": {
+   "year": 2006,
+   "title": "Zinedine Zidane's headbutt in the World Cup final"
+  },
+  "p281": {
+   "year": 2006,
+   "title": "Endy Chavez's leaping catch (NLCS Game 7, Mets vs. Cardinals)"
+  },
+  "p282": {
+   "year": 2006,
+   "title": "Michigan and Ohio State meet as No. 1 and No. 2"
+  },
+  "p283": {
+   "year": 2007,
+   "title": "Boise State's Statue of Liberty wins the Fiesta Bowl"
+  },
+  "p284": {
+   "year": 2007,
+   "title": "Colts rally past the Patriots in the AFC Championship"
+  },
+  "p285": {
+   "year": 2007,
+   "title": "Devin Hester returns the opening kickoff for a touchdown in Super Bowl XLI"
+  },
+  "p286": {
+   "year": 2007,
+   "title": "Lionel Messi's \"Maradona goal\" against Getafe"
+  },
+  "p287": {
+   "year": 2007,
+   "title": "Baron Davis dunks on Andrei Kirilenko"
+  },
+  "p288": {
+   "year": 2007,
+   "title": "LeBron James scores 29 straight points against the Pistons"
+  },
+  "p289": {
+   "year": 2007,
+   "title": "Craig Biggio gets his 3,000th hit"
+  },
+  "p290": {
+   "year": 2007,
+   "title": "Barry Bonds breaks Hank Aaron's career home run record with No. 756"
+  },
+  "p291": {
+   "year": 2007,
+   "title": "Appalachian State upsets Michigan"
+  },
+  "p292": {
+   "year": 2007,
+   "title": "Matt Holliday slides home in the Game 163 tiebreaker (Rockies vs. Padres)"
+  },
+  "p293": {
+   "year": 2008,
+   "title": "Eli Manning's escape and David Tyree's helmet catch (Super Bowl XLII)"
+  },
+  "p294": {
+   "year": 2008,
+   "title": "Mario Chalmers hits the title-forcing shot for Kansas (NCAA vs. Memphis)"
+  },
+  "p295": {
+   "year": 2008,
+   "title": "Manchester United beats Chelsea on penalties as John Terry slips (Champions League final)"
+  },
+  "p296": {
+   "year": 2008,
+   "title": "Paul Pierce \"wheelchair\" game (NBA Finals Game 1)"
+  },
+  "p297": {
+   "year": 2008,
+   "title": "Tiger Woods wins the U.S. Open on a broken leg"
+  },
+  "p298": {
+   "year": 2008,
+   "title": "Euro 2008: Fernando Torres's goal beats Germany"
+  },
+  "p299": {
+   "year": 2008,
+   "title": "Federer vs. Nadal, the greatest Wimbledon final"
+  },
+  "p300": {
+   "year": 2008,
+   "title": "Jason Lezak's anchor leg in the 4x100 free relay"
+  },
+  "p301": {
+   "year": 2008,
+   "title": "Michael Phelps wins by 0.01 seconds over Milorad Cavic"
+  },
+  "p302": {
+   "year": 2008,
+   "title": "Usain Bolt runs 9.69 to win the 100m in Beijing"
+  },
+  "p303": {
+   "year": 2008,
+   "title": "Usain Bolt runs 19.30 in the 200m"
+  },
+  "p304": {
+   "year": 2008,
+   "title": "Brad Lidge records the final out of the World Series"
+  },
+  "p305": {
+   "year": 2008,
+   "title": "Texas Tech's Michael Crabtree beats Texas with a late touchdown"
+  },
+  "p306": {
+   "year": 2008,
+   "title": "Lewis Hamilton clinches the Formula One title on the last corner"
+  },
+  "p307": {
+   "year": 2009,
+   "title": "Winter Classic at Wrigley Field"
+  },
+  "p308": {
+   "year": 2009,
+   "title": "James Harrison's 100-yard interception return"
+  },
+  "p309": {
+   "year": 2009,
+   "title": "Santonio Holmes's toe-tap catch wins Super Bowl XLIII"
+  },
+  "p310": {
+   "year": 2009,
+   "title": "Mine That Bird wins the Kentucky Derby at 50-1"
+  },
+  "p311": {
+   "year": 2009,
+   "title": "Manny Pacquiao knocks out Ricky Hatton"
+  },
+  "p312": {
+   "year": 2009,
+   "title": "Iniesta's goal at Stamford Bridge sends Barcelona to the final"
+  },
+  "p313": {
+   "year": 2009,
+   "title": "LeBron James's buzzer-beater against the Magic"
+  },
+  "p314": {
+   "year": 2009,
+   "title": "Federer beats Roddick 16-14 in the fifth set at Wimbledon"
+  },
+  "p315": {
+   "year": 2009,
+   "title": "Usain Bolt runs 9.58 in Berlin"
+  },
+  "p316": {
+   "year": 2009,
+   "title": "Texas escapes Nebraska in the Big 12 title game"
+  },
+  "p317": {
+   "year": 2010,
+   "title": "Brett Favre's interception in the NFC title game (Vikings vs. Saints)"
+  },
+  "p318": {
+   "year": 2010,
+   "title": "The Saints' onside kick to open the second half of Super Bowl XLIV"
+  },
+  "p319": {
+   "year": 2010,
+   "title": "Shaun White's double McTwist 1260 in Vancouver"
+  },
+  "p320": {
+   "year": 2010,
+   "title": "Sidney Crosby's golden goal for Canada"
+  },
+  "p321": {
+   "year": 2010,
+   "title": "Northern Iowa's Ali Farokhmanesh hits the dagger against Kansas"
+  },
+  "p322": {
+   "year": 2010,
+   "title": "Gordon Hayward's half-court shot just misses (Butler vs. Duke)"
+  },
+  "p323": {
+   "year": 2010,
+   "title": "Phil Mickelson's 6-iron from the pine straw on 13 at the Masters"
+  },
+  "p324": {
+   "year": 2010,
+   "title": "Armando Galarraga's near-perfect game and Jim Joyce's call"
+  },
+  "p325": {
+   "year": 2010,
+   "title": "Blackhawks win the Cup on Patrick Kane's overtime goal that nobody saw"
+  },
+  "p326": {
+   "year": 2010,
+   "title": "Landon Donovan's stoppage-time goal against Algeria (World Cup)"
+  },
+  "p327": {
+   "year": 2010,
+   "title": "Isner and Mahut finish the longest tennis match, 70-68"
+  },
+  "p328": {
+   "year": 2010,
+   "title": "Frank Lampard's goal that wasn't (England vs. Germany, World Cup)"
+  },
+  "p329": {
+   "year": 2010,
+   "title": "Luis Suárez's goal-line handball against Ghana (World Cup)"
+  },
+  "p330": {
+   "year": 2010,
+   "title": "Iniesta's extra-time goal wins the World Cup for Spain"
+  },
+  "p331": {
+   "year": 2010,
+   "title": "Roy Halladay throws a no-hitter in the playoffs"
+  },
+  "p332": {
+   "year": 2010,
+   "title": "DeSean Jackson's walk-off punt return, \"Miracle at the New Meadowlands\""
+  },
+  "p333": {
+   "year": 2010,
+   "title": "The Metrodome roof collapses"
+  },
+  "p334": {
+   "year": 2011,
+   "title": "Marshawn Lynch's \"Beast Quake\" run (Seahawks vs. Saints)"
+  },
+  "p335": {
+   "year": 2011,
+   "title": "Evan Longoria's walk-off home run clinches the playoffs for the Rays"
+  },
+  "p336": {
+   "year": 2011,
+   "title": "David Freese's walk-off home run in Game 6 of the World Series"
+  },
+  "p337": {
+   "year": 2011,
+   "title": "LSU beats Alabama in the \"Game of the Century\""
+  },
+  "p338": {
+   "year": 2012,
+   "title": "Tim Tebow's 80-yard overtime touchdown (Broncos vs. Steelers)"
+  },
+  "p339": {
+   "year": 2012,
+   "title": "Super Bowl XLVI: Eli Manning and Mario Manningham's sideline catch"
+  },
+  "p340": {
+   "year": 2012,
+   "title": "Jeremy Lin hits a buzzer-beating three against the Raptors"
+  },
+  "p341": {
+   "year": 2012,
+   "title": "Bubba Watson's hook shot from the trees at the Masters"
+  },
+  "p342": {
+   "year": 2012,
+   "title": "Sergio Agüero's last-minute goal wins Manchester City the title"
+  },
+  "p343": {
+   "year": 2012,
+   "title": "Chelsea wins the Champions League, Drogba's penalty"
+  },
+  "p344": {
+   "year": 2012,
+   "title": "Andrea Pirlo's Panenka penalty against England (Euro 2012)"
+  },
+  "p345": {
+   "year": 2012,
+   "title": "Gabby Douglas wins the all-around gold"
+  },
+  "p346": {
+   "year": 2012,
+   "title": "Michael Phelps wins his 19th Olympic medal"
+  },
+  "p347": {
+   "year": 2012,
+   "title": "Usain Bolt wins the 100m in 9.63 (London)"
+  },
+  "p348": {
+   "year": 2012,
+   "title": "The \"Fail Mary\" (Packers vs. Seahawks)"
+  },
+  "p349": {
+   "year": 2012,
+   "title": "Miguel Cabrera clinches the Triple Crown"
+  },
+  "p350": {
+   "year": 2012,
+   "title": "Johnny Manziel and Texas A&M upset No. 1 Alabama"
+  },
+  "p351": {
+   "year": 2012,
+   "title": "Juan Manuel Márquez knocks out Manny Pacquiao"
+  },
+  "p352": {
+   "year": 2013,
+   "title": "Jacoby Jones's 108-yard kickoff return in Super Bowl XLVII"
+  },
+  "p353": {
+   "year": 2013,
+   "title": "Florida Gulf Coast's \"Dunk City\" upsets Georgetown"
+  },
+  "p354": {
+   "year": 2013,
+   "title": "Arjen Robben's late winner in the Champions League final"
+  },
+  "p355": {
+   "year": 2013,
+   "title": "Ray Allen's corner three forces overtime in Game 6 of the NBA Finals"
+  },
+  "p356": {
+   "year": 2013,
+   "title": "LeBron James hits the jumper in Game 7 of the NBA Finals"
+  },
+  "p357": {
+   "year": 2013,
+   "title": "Blackhawks score two goals in 17 seconds to win the Cup"
+  },
+  "p358": {
+   "year": 2013,
+   "title": "Andy Murray wins Wimbledon, first British champion since 1936"
+  },
+  "p359": {
+   "year": 2013,
+   "title": "David Ortiz's game-tying grand slam against the Tigers (ALCS Game 2)"
+  },
+  "p360": {
+   "year": 2013,
+   "title": "Auburn's \"Prayer at Jordan-Hare\" (Georgia vs. Auburn)"
+  },
+  "p361": {
+   "year": 2013,
+   "title": "The \"Kick Six\": Auburn beats Alabama in the Iron Bowl"
+  },
+  "p362": {
+   "year": 2014,
+   "title": "The Colts overcome a 28-point deficit against the Chiefs"
+  },
+  "p363": {
+   "year": 2014,
+   "title": "Richard Sherman tips the ball and rants after the NFC title game"
+  },
+  "p364": {
+   "year": 2014,
+   "title": "T.J. Oshie's shootout heroics (USA vs. Russia, Sochi Olympics)"
+  },
+  "p365": {
+   "year": 2014,
+   "title": "Sergio Ramos's 93rd-minute equalizer (Champions League final, Real Madrid vs. Atletico)"
+  },
+  "p366": {
+   "year": 2014,
+   "title": "Kings win the Stanley Cup in double overtime"
+  },
+  "p367": {
+   "year": 2014,
+   "title": "Robin van Persie's flying header against Spain (World Cup)"
+  },
+  "p368": {
+   "year": 2014,
+   "title": "John Brooks's header beats Ghana (World Cup)"
+  },
+  "p369": {
+   "year": 2014,
+   "title": "Luis Suárez bites Giorgio Chiellini (World Cup)"
+  },
+  "p370": {
+   "year": 2014,
+   "title": "James Rodríguez's volley against Uruguay (World Cup)"
+  },
+  "p371": {
+   "year": 2014,
+   "title": "Germany beats Brazil 7-1 in the World Cup semifinal"
+  },
+  "p372": {
+   "year": 2014,
+   "title": "Mario Götze's extra-time goal wins the World Cup"
+  },
+  "p373": {
+   "year": 2014,
+   "title": "Mo'ne Davis dominates at the Little League World Series"
+  },
+  "p374": {
+   "year": 2014,
+   "title": "Derek Jeter's walk-off single in his final home game"
+  },
+  "p375": {
+   "year": 2014,
+   "title": "Madison Bumgarner shuts down the Royals in Game 7 of the World Series"
+  },
+  "p376": {
+   "year": 2014,
+   "title": "Odell Beckham Jr.'s one-handed catch"
+  },
+  "p377": {
+   "year": 2015,
+   "title": "Dez Bryant's \"catch\" is overturned (Cowboys vs. Packers)"
+  },
+  "p378": {
+   "year": 2015,
+   "title": "The Seahawks' incredible comeback against the Packers in the NFC title game"
+  },
+  "p379": {
+   "year": 2015,
+   "title": "Malcolm Butler's goal-line interception (Super Bowl XLIX)"
+  },
+  "p380": {
+   "year": 2015,
+   "title": "Mayweather vs. Pacquiao, \"The Fight of the Century\""
+  },
+  "p381": {
+   "year": 2015,
+   "title": "American Pharoah wins the Triple Crown"
+  },
+  "p382": {
+   "year": 2015,
+   "title": "Carli Lloyd's hat-trick from midfield (Women's World Cup final)"
+  },
+  "p383": {
+   "year": 2015,
+   "title": "Roberta Vinci upsets Serena Williams at the U.S. Open"
+  },
+  "p384": {
+   "year": 2015,
+   "title": "José Bautista's bat flip (Blue Jays vs. Rangers, ALDS Game 5)"
+  },
+  "p385": {
+   "year": 2015,
+   "title": "Michigan State beats Michigan on the \"Trouble with the Snap\""
+  },
+  "p386": {
+   "year": 2015,
+   "title": "Alex Gordon's game-tying homer in the ninth inning of Game 1 of the World Series"
+  },
+  "p387": {
+   "year": 2016,
+   "title": "Von Miller's strip-sack seals Super Bowl 50"
+  },
+  "p388": {
+   "year": 2016,
+   "title": "Stephen Curry's game-winner from 37 feet at Oklahoma City"
+  },
+  "p389": {
+   "year": 2016,
+   "title": "Kris Jenkins's buzzer-beater wins the NCAA title for Villanova"
+  },
+  "p390": {
+   "year": 2016,
+   "title": "Kobe Bryant scores 60 points in his final game"
+  },
+  "p391": {
+   "year": 2016,
+   "title": "Leicester City wins the Premier League"
+  },
+  "p392": {
+   "year": 2016,
+   "title": "Kyrie Irving's three over Stephen Curry in Game 7"
+  },
+  "p393": {
+   "year": 2016,
+   "title": "LeBron James's chasedown block on Andre Iguodala, Game 7 of the NBA Finals"
+  },
+  "p394": {
+   "year": 2016,
+   "title": "Iceland beats England at Euro 2016"
+  },
+  "p395": {
+   "year": 2016,
+   "title": "Eder's long-range goal wins Euro 2016 for Portugal"
+  },
+  "p396": {
+   "year": 2016,
+   "title": "Simone Biles wins the Olympic all-around title in Rio"
+  },
+  "p397": {
+   "year": 2016,
+   "title": "Michael Phelps wins his final Olympic gold"
+  },
+  "p398": {
+   "year": 2016,
+   "title": "Wayde van Niekerk breaks the 400m world record from lane 8"
+  },
+  "p399": {
+   "year": 2016,
+   "title": "Neymar's penalty wins Brazil its first Olympic soccer gold"
+  },
+  "p400": {
+   "year": 2016,
+   "title": "Rajai Davis's home run ties Game 7 of the World Series"
+  },
+  "p401": {
+   "year": 2016,
+   "title": "The Cubs win the World Series after 108 years"
+  },
+  "p402": {
+   "year": 2017,
+   "title": "Deshaun Watson's last-second touchdown beats Alabama (national championship)"
+  },
+  "p403": {
+   "year": 2017,
+   "title": "Julian Edelman's catch in Super Bowl LI"
+  },
+  "p404": {
+   "year": 2017,
+   "title": "The Patriots complete the 28-3 comeback in Super Bowl LI"
+  },
+  "p405": {
+   "year": 2017,
+   "title": "Barcelona's \"La Remontada\" against PSG"
+  },
+  "p406": {
+   "year": 2017,
+   "title": "Roger Federer wins his eighth Wimbledon title"
+  },
+  "p407": {
+   "year": 2017,
+   "title": "Floyd Mayweather beats Conor McGregor"
+  },
+  "p408": {
+   "year": 2017,
+   "title": "Game 5 of the World Series: Astros beat Dodgers 13-12"
+  },
+  "p409": {
+   "year": 2018,
+   "title": "Case Keenum and Stefon Diggs: the \"Minneapolis Miracle\""
+  },
+  "p410": {
+   "year": 2018,
+   "title": "The \"Philly Special\" in Super Bowl LII"
+  },
+  "p411": {
+   "year": 2018,
+   "title": "U.S. women's hockey beats Canada in a shootout for Olympic gold"
+  },
+  "p412": {
+   "year": 2018,
+   "title": "Sister Jean and Loyola Chicago's buzzer-beater"
+  },
+  "p413": {
+   "year": 2018,
+   "title": "UMBC becomes the first 16 seed to beat a No. 1 seed"
+  },
+  "p414": {
+   "year": 2018,
+   "title": "Capitals win their first Stanley Cup, Ovechkin lifts it"
+  },
+  "p415": {
+   "year": 2018,
+   "title": "Justify wins the Triple Crown"
+  },
+  "p416": {
+   "year": 2018,
+   "title": "Mexico beats Germany at the World Cup"
+  },
+  "p417": {
+   "year": 2018,
+   "title": "Toni Kroos's last-minute free kick against Sweden (World Cup)"
+  },
+  "p418": {
+   "year": 2018,
+   "title": "Belgium's last-second counterattack beats Japan (World Cup)"
+  },
+  "p419": {
+   "year": 2018,
+   "title": "France beats Croatia in the World Cup final"
+  },
+  "p420": {
+   "year": 2018,
+   "title": "Naomi Osaka beats Serena Williams in the chaotic U.S. Open final"
+  },
+  "p421": {
+   "year": 2018,
+   "title": "Tiger Woods wins the Tour Championship"
+  },
+  "p422": {
+   "year": 2018,
+   "title": "Dodgers beat Red Sox in 18 innings in Game 3 of the World Series"
+  },
+  "p423": {
+   "year": 2018,
+   "title": "Chiefs and Rams combine for 105 points on Monday Night"
+  },
+  "p424": {
+   "year": 2019,
+   "title": "The \"Double Doink\" (Eagles vs. Bears)"
+  },
+  "p425": {
+   "year": 2019,
+   "title": "The Rams-Saints non-call in the NFC title game"
+  },
+  "p426": {
+   "year": 2019,
+   "title": "Zion Williamson's shoe blows out against North Carolina"
+  },
+  "p427": {
+   "year": 2019,
+   "title": "Tiger Woods wins the Masters"
+  },
+  "p428": {
+   "year": 2019,
+   "title": "Liverpool 4, Barcelona 0: Origi scores from the corner"
+  },
+  "p429": {
+   "year": 2019,
+   "title": "Lucas Moura's hat-trick eliminates Ajax"
+  },
+  "p430": {
+   "year": 2019,
+   "title": "Kawhi Leonard's buzzer-beater bounces four times (Raptors vs. 76ers, Game 7)"
+  },
+  "p431": {
+   "year": 2019,
+   "title": "Djokovic beats Federer in the longest Wimbledon final"
+  },
+  "p432": {
+   "year": 2019,
+   "title": "England wins the Cricket World Cup on a super over"
+  },
+  "p433": {
+   "year": 2019,
+   "title": "Howie Kendrick's grand slam in the NLDS Game 5"
+  },
+  "p434": {
+   "year": 2019,
+   "title": "Eliud Kipchoge runs a marathon in under two hours"
+  },
+  "p435": {
+   "year": 2019,
+   "title": "Mason Rudolph and Myles Garrett's helmet swing"
+  },
+  "p436": {
+   "year": 2020,
+   "title": "Chiefs rally from 10 down to win Super Bowl LIV"
+  },
+  "p437": {
+   "year": 2020,
+   "title": "Bayern Munich beats Barcelona 8-2 in the Champions League"
+  },
+  "p438": {
+   "year": 2020,
+   "title": "Dominic Thiem wins the U.S. Open after coming back from two sets down"
+  },
+  "p439": {
+   "year": 2020,
+   "title": "Lakers win the NBA title in the Orlando bubble"
+  },
+  "p440": {
+   "year": 2020,
+   "title": "Brett Phillips's walk-off hit and the Rays' wild finish in Game 4 of the World Series"
+  },
+  "p441": {
+   "year": 2020,
+   "title": "Kyler Murray's \"Hail Murray\" to DeAndre Hopkins"
+  },
+  "p442": {
+   "year": 2021,
+   "title": "Italy beats England on penalties in the Euro final"
+  },
+  "p443": {
+   "year": 2021,
+   "title": "Mutaz Barshim and Gianmarco Tamberi share the high jump gold"
+  },
+  "p444": {
+   "year": 2021,
+   "title": "Karsten Warholm breaks the 400m hurdles world record"
+  },
+  "p445": {
+   "year": 2021,
+   "title": "Max Verstappen passes Lewis Hamilton on the last lap in Abu Dhabi"
+  },
+  "p446": {
+   "year": 2022,
+   "title": "The 13 seconds game: Bills vs. Chiefs in the divisional round"
+  },
+  "p447": {
+   "year": 2022,
+   "title": "Cooper Kupp and the Rams rally to win Super Bowl LVI"
+  },
+  "p448": {
+   "year": 2022,
+   "title": "Saint Peter's upsets Kentucky in the NCAA Tournament"
+  },
+  "p449": {
+   "year": 2022,
+   "title": "Manchester City scores three in five minutes to win the Premier League"
+  },
+  "p450": {
+   "year": 2022,
+   "title": "Aaron Judge hits his 62nd home run"
+  },
+  "p451": {
+   "year": 2022,
+   "title": "Saudi Arabia stuns Argentina at the World Cup"
+  },
+  "p452": {
+   "year": 2022,
+   "title": "Morocco beats Spain on penalties at the World Cup"
+  },
+  "p453": {
+   "year": 2022,
+   "title": "Argentina beats France in the World Cup final, Messi and Mbappé"
+  },
+  "p454": {
+   "year": 2023,
+   "title": "Fairleigh Dickinson upsets Purdue as a 16 seed"
+  },
+  "p455": {
+   "year": 2023,
+   "title": "Manchester City wins the Champions League to complete the Treble"
+  },
+  "p456": {
+   "year": 2023,
+   "title": "Nuggets win their first NBA title"
+  },
+  "p457": {
+   "year": 2023,
+   "title": "Carlos Alcaraz beats Novak Djokovic in the Wimbledon final"
+  },
+  "p458": {
+   "year": 2023,
+   "title": "Lionel Messi's free kick wins his Inter Miami debut"
+  },
+  "p459": {
+   "year": 2023,
+   "title": "Deion Sanders's Colorado beats TCU in his debut"
+  },
+  "p460": {
+   "year": 2023,
+   "title": "Adolis García's walk-off home run in Game 1 (Rangers vs. Diamondbacks, World Series)"
+  },
+  "p461": {
+   "year": 2024,
+   "title": "Mecole Hardman's overtime touchdown wins Super Bowl LVIII for the Chiefs"
+  },
+  "p462": {
+   "year": 2024,
+   "title": "Caitlin Clark breaks the all-time NCAA scoring record"
+  },
+  "p463": {
+   "year": 2024,
+   "title": "Bryson DeChambeau wins the U.S. Open at Pinehurst"
+  },
+  "p464": {
+   "year": 2024,
+   "title": "Lamine Yamal's curler against France at Euro 2024"
+  },
+  "p465": {
+   "year": 2024,
+   "title": "Spain beats England in the Euro 2024 final"
+  },
+  "p466": {
+   "year": 2024,
+   "title": "Stephen Nedoroscik wins bronze on the pommel horse, \"Clark Kent\""
+  },
+  "p467": {
+   "year": 2024,
+   "title": "Noah Lyles wins the 100m by five thousandths of a second"
+  },
+  "p468": {
+   "year": 2024,
+   "title": "Mondo Duplantis breaks the pole vault world record in Paris"
+  },
+  "p469": {
+   "year": 2024,
+   "title": "Steph Curry's \"night night\" three beats France for Olympic gold"
+  },
+  "p470": {
+   "year": 2024,
+   "title": "Shohei Ohtani joins the 50-50 club"
+  },
+  "p471": {
+   "year": 2024,
+   "title": "Freddie Freeman's walk-off grand slam in Game 1 of the World Series"
+  },
+  "p472": {
+   "year": 2024,
+   "title": "Jayden Daniels's Hail Mary beats the Bears"
+  },
+  "p473": {
+   "year": 2024,
+   "title": "Jake Paul vs. Mike Tyson (Netflix fight)"
+  },
+  "p474": {
+   "year": 2025,
+   "title": "Rory McIlroy completes the career Grand Slam at the Masters"
+  },
+  "p475": {
+   "year": 2025,
+   "title": "Thunder win Game 7 of the NBA Finals"
+  },
+  "p476": {
+   "year": 2025,
+   "title": "Dodgers beat the Blue Jays in Game 7 of the World Series"
+  },
+  "p477": {
+   "year": 2016,
+   "title": "Penn State blocks Ohio State's field goal in the upset"
+  },
+  "p478": {
+   "year": 2016,
+   "title": "Cubs beat the Dodgers to win the NL pennant (NLCS Game 6)"
+  },
+  "p479": {
+   "year": 2016,
+   "title": "Lionel Messi misses a penalty in the Copa América final shootout (Argentina vs. Chile)"
+  },
+  "p480": {
+   "year": 2013,
+   "title": "Hogg and Deeney: Troy Deeney's last-minute goal beats Leicester (Watford, Championship playoff semifinal)"
+  },
+  "p481": {
+   "year": 2014,
+   "title": "California Chrome is denied the Triple Crown at the Belmont Stakes"
+  },
+  "p482": {
+   "year": 2013,
+   "title": "Justin Tucker's double-overtime field goal beats the Broncos (Ravens vs. Broncos)"
+  },
+  "p483": {
+   "year": 2011,
+   "title": "Djokovic saves two match points with a forehand return winner at 40-15 against Federer (U.S. Open semifinal)"
+  },
+  "p484": {
+   "year": 2010,
+   "title": "LeBron James announces \"The Decision\""
+  },
+  "p485": {
+   "year": 2009,
+   "title": "Alabama beats Florida in the SEC championship game"
+  },
+  "p486": {
+   "year": 1991,
+   "title": "\"Wide Right\": Florida State misses the field goal against Miami"
+  },
+  "p487": {
+   "year": 2007,
+   "title": "Tony Romo fumbles the field goal snap (Cowboys vs. Seahawks, playoffs)"
+  },
+  "p488": {
+   "year": 2008,
+   "title": "Opening Ceremony of the Beijing Olympics"
+  },
+  "p489": {
+   "year": 2005,
+   "title": "White Sox win the World Series, their first title in 88 years"
+  },
+  "p490": {
+   "year": 2002,
+   "title": "\"Holy Buckeye\": Craig Krenzel's fourth-down pass to Michael Jenkins (Ohio State vs. Purdue)"
+  },
+  "p491": {
+   "year": 1994,
+   "title": "O.J. Simpson's Bronco chase"
+  },
+  "p492": {
+   "year": 1996,
+   "title": "Nebraska vs. Florida in the Fiesta Bowl"
+  },
+  "p493": {
+   "year": 1996,
+   "title": "Lee Corso's first headgear pick on College GameDay"
+  },
+  "p494": {
+   "year": 2025,
+   "title": "Lee Corso's last headgear pick on College GameDay"
+  },
+  "p495": {
+   "year": 1997,
+   "title": "Michael Jordan dunks on Dikembe Mutombo"
+  },
+  "p496": {
+   "year": 2002,
+   "title": "\"Bluegrass Miracle\": Marcus Randall's Hail Mary to Devery Henderson (LSU vs. Kentucky)"
+  },
+  "p497": {
+   "year": 2025,
+   "title": "Tyrese Haliburton's buzzer-beater wins Game 1 (Pacers vs. Knicks)"
+  },
+  "p498": {
+   "year": 2001,
+   "title": "Roy Williams' \"Superman\" leap (Oklahoma vs. Texas)"
+  },
+  "p499": {
+   "year": 2018,
+   "title": "Tua Tagovailoa's 2nd-and-26 touchdown to DeVonta Smith (Alabama vs. Georgia, national championship)"
+  },
+  "p500": {
+   "year": 2022,
+   "title": "Kelee Ringo's pick-six seals Georgia's title over Alabama (national championship)"
+  },
+  "p501": {
+   "year": 2017,
+   "title": "USA wins the World Baseball Classic"
+  },
+  "p502": {
+   "year": 2023,
+   "title": "Shohei Ohtani strikes out Mike Trout to win the World Baseball Classic (Japan vs. USA)"
+  },
+  "p503": {
+   "year": 2026,
+   "title": "Venezuela wins the World Baseball Classic"
+  },
+  "p504": {
+   "year": 2016,
+   "title": "J.T. Barrett's fourth-down first down in double overtime (Ohio State vs. Michigan)"
+  },
+  "p505": {
+   "year": 2015,
+   "title": "Ezekiel Elliott's 85-yard run \"through the heart of the South\" (Ohio State vs. Alabama, Sugar Bowl)"
+  },
+  "p506": {
+   "year": 2001,
+   "title": "George W. Bush throws the first pitch of World Series Game 3 after 9/11 (Yankees vs. Diamondbacks)"
+  },
+  "p507": {
+   "year": 2001,
+   "title": "Dale Earnhardt's fatal crash on the last lap of the Daytona 500"
+  },
+  "p508": {
+   "year": 2016,
+   "title": "Kenyan Drake's kickoff return touchdown (Alabama vs. Clemson, national championship)"
+  },
+  "p509": {
+   "year": 2019,
+   "title": "Dee Ford's offside erases a Chiefs interception of Tom Brady (AFC championship, Chiefs vs. Patriots)"
+  },
+  "p510": {
+   "year": 2020,
+   "title": "Novak Djokovic is defaulted for hitting a ball at a line judge (U.S. Open)"
+  },
+  "p511": {
+   "year": 2018,
+   "title": "\"Miracle in Miami\": Dolphins beat the Patriots on a last-play lateral touchdown"
+  },
+  "p512": {
+   "year": 2026,
+   "title": "OG Anunoby's tip-in wins Game 4 of the NBA Finals (Knicks vs. Spurs)"
+  },
+  "p513": {
+   "year": 2026,
+   "title": "Ferran Torres's extra-time goal wins the World Cup for Spain (Spain vs. Argentina)"
+  },
+  "p514": {
+   "year": 2021,
+   "title": "Jalen Suggs's half-court buzzer-beater (Gonzaga vs. UCLA, Final Four)"
+  },
+  "p515": {
+   "year": 1999,
+   "title": "Gonzaga beats Florida in the Sweet 16: \"the slipper still fits\""
+  },
+  "p516": {
+   "year": 2018,
+   "title": "Arike Ogunbowale's buzzer-beater wins the national title for Notre Dame (vs. Mississippi State)"
+  },
+  "p517": {
+   "year": 1980,
+   "title": "Herschel Walker runs over Tennessee's Bill Bates (Georgia vs. Tennessee)"
+  },
+  "p518": {
+   "year": 2013,
+   "title": "Jadeveon Clowney's hit on Vincent Smith (South Carolina vs. Michigan, Outback Bowl)"
+  },
+  "p519": {
+   "year": 2026,
+   "title": "Jack Hughes's overtime golden goal wins Olympic hockey gold for the USA"
+  },
+  "p520": {
+   "year": 2014,
+   "title": "Steven Gerrard slips and Demba Ba scores (Liverpool vs. Chelsea)"
+  },
+  "p521": {
+   "year": 2017,
+   "title": "USC beats Penn State 52-49 on a last-second field goal (Rose Bowl)"
+  },
+  "p522": {
+   "year": 2014,
+   "title": "Levonte Whitfield's kickoff return touchdown (Florida State vs. Auburn, national championship)"
+  },
+  "p523": {
+   "year": 2011,
+   "title": "Michael Dyer keeps running after being ruled not down (Auburn vs. Oregon, national championship)"
+  },
+  "p524": {
+   "year": 2015,
+   "title": "\"Miracle on Techwood Drive\": Georgia Tech beats Florida State on a blocked-field-goal return"
+  },
+  "p525": {
+   "year": 2024,
+   "title": "Michigan beats Alabama in overtime in the Rose Bowl, Nick Saban's last game"
+  },
+  "p526": {
+   "year": 2025,
+   "title": "Jeremiah Smith's 3rd-and-11 catch (Ohio State vs. Notre Dame, national championship)"
+  },
+  "p527": {
+   "year": 2012,
+   "title": "Notre Dame's goal-line stand in overtime against Stanford"
+  },
+  "p528": {
+   "year": 2026,
+   "title": "PSG beats Arsenal on penalties in the Champions League final"
+  },
+  "p529": {
+   "year": 2018,
+   "title": "Cristiano Ronaldo's hat-trick against Spain (Portugal vs. Spain, World Cup)"
+  },
+  "p530": {
+   "year": 2011,
+   "title": "Christian Watford's buzzer-beater beats No. 1 Kentucky (Indiana vs. Kentucky)"
+  },
+  "p531": {
+   "year": 2022,
+   "title": "North Carolina beats Duke in the Final Four, Coach K's last game"
+  },
+  "p532": {
+   "year": 1972,
+   "title": "Paul Henderson scores in the final minute of Game 8 (Canada vs. USSR, Summit Series)"
+  },
+  "p533": {
+   "year": 1994,
+   "title": "Wayne Gretzky breaks Gordie Howe's goal record with No. 802 (Kings vs. Canucks)"
+  },
+  "p534": {
+   "year": 2025,
+   "title": "Alex Ovechkin scores No. 895 to pass Wayne Gretzky (Capitals vs. Islanders)"
+  },
+  "p535": {
+   "year": 1971,
+   "title": "Joe Frazier knocks down Muhammad Ali with a left hook, \"Fight of the Century\""
+  },
+  "p536": {
+   "year": 1975,
+   "title": "Ali vs. Frazier, \"Thrilla in Manila\": Frazier's corner stops the fight"
+  },
+  "p537": {
+   "year": 1981,
+   "title": "Sugar Ray Leonard stops Thomas Hearns in the 14th round, \"The Showdown\""
+  },
+  "p538": {
+   "year": 2002,
+   "title": "Arturo Gatti vs. Micky Ward, Round 9 of the first fight"
+  },
+  "p539": {
+   "year": 2018,
+   "title": "Tyson Fury gets up after a knockdown in the 12th round (Fury vs. Wilder I)"
+  },
+  "p540": {
+   "year": 2017,
+   "title": "Anthony Joshua knocks out Wladimir Klitschko in the 11th round"
+  },
+  "p541": {
+   "year": 2021,
+   "title": "Tyson Fury knocks out Deontay Wilder in the 11th round (Fury vs. Wilder III)"
+  },
+  "p542": {
+   "year": 1994,
+   "title": "Ayrton Senna dies in a crash at the San Marino Grand Prix"
+  },
+  "p543": {
+   "year": 2015,
+   "title": "Holly Holm knocks out Ronda Rousey with a head kick (UFC 193)"
+  },
+  "p544": {
+   "year": 2015,
+   "title": "Conor McGregor knocks out José Aldo in 13 seconds (UFC 194)"
+  },
+  "p545": {
+   "year": 2012,
+   "title": "Novak Djokovic beats Rafael Nadal in the longest Australian Open final"
+  },
+  "p546": {
+   "year": 1975,
+   "title": "Arthur Ashe upsets Jimmy Connors in the Wimbledon final"
+  },
+  "p547": {
+   "year": 2025,
+   "title": "Carlos Alcaraz saves championship points to beat Jannik Sinner in the French Open final"
+  },
+  "p548": {
+   "year": 1978,
+   "title": "Affirmed holds off Alydar in the Belmont Stakes to win the Triple Crown"
+  },
+  "p549": {
+   "year": 2019,
+   "title": "Maximum Security is disqualified at the Kentucky Derby"
+  },
+  "p550": {
+   "year": 1971,
+   "title": "Roberto Clemente homers in Game 7 of the World Series (Pirates vs. Orioles)"
+  },
+  "p551": {
+   "year": 2025,
+   "title": "Freddie Freeman's walk-off home run in the 18th inning of Game 3 (Dodgers vs. Blue Jays, World Series)"
+  },
+  "p552": {
+   "year": 1970,
+   "title": "Willis Reed limps onto the court (Knicks vs. Lakers, Finals Game 7)"
+  },
+  "p553": {
+   "year": 2019,
+   "title": "Damian Lillard's series-ending three over Paul George (Trail Blazers vs. Thunder)"
+  },
+  "p554": {
+   "year": 2017,
+   "title": "Kevin Durant's three-pointer over LeBron James in Game 3 of the Finals (Warriors vs. Cavaliers)"
+  },
+  "p555": {
+   "year": 1985,
+   "title": "Villanova upsets Georgetown in the NCAA title game"
+  },
+  "p556": {
+   "year": 1987,
+   "title": "Keith Smart's jumper wins the NCAA title for Indiana (vs. Syracuse)"
+  },
+  "p557": {
+   "year": 2019,
+   "title": "Kyle Guy hits three free throws to beat Auburn in the Final Four (Virginia)"
+  },
+  "p558": {
+   "year": 2011,
+   "title": "Wayne Rooney's bicycle kick in the Manchester derby (Manchester United vs. Manchester City)"
+  },
+  "p559": {
+   "year": 2012,
+   "title": "Zlatan Ibrahimović's overhead kick against England (Sweden vs. England)"
+  },
+  "p560": {
+   "year": 2018,
+   "title": "Cristiano Ronaldo's bicycle kick against Juventus (Real Madrid)"
+  },
+  "p561": {
+   "year": 2018,
+   "title": "Gareth Bale's bicycle kick in the Champions League final (Real Madrid vs. Liverpool)"
+  },
+  "p562": {
+   "year": 2019,
+   "title": "Joe Burrow leads LSU past Alabama in Tuscaloosa"
+  },
+  "p563": {
+   "year": 2026,
+   "title": "Fernando Mendoza's fourth-down touchdown run in the national championship (Indiana vs. Miami)"
+  },
+  "p564": {
+   "year": 2006,
+   "title": "Steve Gleason blocks a punt in the Saints' first game back in the Superdome after Hurricane Katrina (Saints vs. Falcons)"
+  },
+  "p565": {
+   "year": 1987,
+   "title": "Bill Laimbeer and Larry Bird fight (Pistons vs. Celtics, Eastern Conference finals)"
+  },
+  "p566": {
+   "year": 1981,
+   "title": "Fernando Valenzuela's shutout on Opening Day starts Fernandomania (Dodgers vs. Astros)"
+  },
+  "p567": {
+   "year": 2015,
+   "title": "Wisconsin ends Kentucky's unbeaten season in the Final Four"
+  },
+  "p568": {
+   "year": 2007,
+   "title": "Brandon Fields' punt sticks in the mud in the \"Mud Bowl\" (Steelers vs. Dolphins)"
+  },
+  "p569": {
+   "year": 2020,
+   "title": "Logan Ryan's pick-six off Tom Brady, his last game as a Patriot (Patriots vs. Titans)"
+  },
+  "p570": {
+   "year": 2026,
+   "title": "Lane Kiffin returns to Oxford as LSU's coach (LSU at Ole Miss)"
+  },
+  "p571": {
+   "year": 1992,
+   "title": "Barry Sanders' 47-yard touchdown run (Lions vs. Cowboys, NFC divisional playoff)"
+  },
+  "p572": {
+   "year": 2016,
+   "title": "Josh Rosen leads UCLA's late comeback to force overtime at Texas A&M"
+  },
+  "p573": {
+   "year": 2026,
+   "title": "Michigan's second-chance Hail Mary after the clock is reset to one second (Michigan vs. Western Michigan)"
+  },
+  "p574": {
+   "year": 2021,
+   "title": "Kevin Durant's toe-on-the-line shot forces overtime in Game 7 (Nets vs. Bucks)"
+  },
+  "p575": {
+   "year": 2026,
+   "title": "Braylon Mullins' buzzer-beater lifts UConn past Duke (Elite Eight)"
+  },
+  "p576": {
+   "year": 2017,
+   "title": "Luke Maye's jumper beats Kentucky (North Carolina vs. Kentucky, Elite Eight)"
+  },
+  "p577": {
+   "year": 2018,
+   "title": "Texas A&M beats LSU in seven overtimes"
+  },
+  "p578": {
+   "year": 1975,
+   "title": "Rudy Ruettiger sacks the quarterback on the last play (Notre Dame vs. Georgia Tech)"
+  },
+  "p579": {
+   "year": 1970,
+   "title": "Jerry West hits a 60-foot buzzer-beater to force overtime in NBA Finals Game 3 (Lakers vs. Knicks)"
+  },
+  "p580": {
+   "year": 1971,
+   "title": "Jim O'Brien's last-second 32-yard field goal wins Super Bowl V (Colts vs. Cowboys)"
+  },
+  "p581": {
+   "year": 1971,
+   "title": "Reggie Jackson's All-Star Game home run hits the light tower at Tiger Stadium"
+  },
+  "p582": {
+   "year": 1975,
+   "title": "Tony Perez's two-run home run sparks the Reds' Game 7 World Series comeback (Reds vs. Red Sox)"
+  },
+  "p583": {
+   "year": 1976,
+   "title": "Rick Monday rescues the American flag from protesters at Dodger Stadium"
+  },
+  "p584": {
+   "year": 1976,
+   "title": "Gar Heard's 'Shot Heard Round the World' forces triple overtime in NBA Finals Game 5 (Suns vs. Celtics)"
+  },
+  "p585": {
+   "year": 1981,
+   "title": "Danny Ainge's coast-to-coast layup beats Notre Dame at the buzzer (NCAA Sweet 16)"
+  },
+  "p586": {
+   "year": 1981,
+   "title": "Fernando Valenzuela strikes out Lou Piniella to finish a 147-pitch complete game in World Series Game 3 (Dodgers vs. Yankees)"
+  },
+  "p587": {
+   "year": 1984,
+   "title": "Gerald Henderson steals James Worthy's pass to force OT in NBA Finals Game 2 (Celtics vs. Lakers)"
+  },
+  "p588": {
+   "year": 1986,
+   "title": "Steve Smith accidentally banks the puck off his own goalie to eliminate the Oilers in Game 7"
+  },
+  "p589": {
+   "year": 1987,
+   "title": "Pat LaFontaine's 4OT goal ends the 'Easter Epic' Game 7 (Islanders vs. Capitals)"
+  },
+  "p590": {
+   "year": 1987,
+   "title": "Ron Hextall becomes the first NHL goalie to score a goal by shooting the puck (Flyers vs. Bruins)"
+  },
+  "p591": {
+   "year": 1988,
+   "title": "Earnest Byner's 'The Fumble' at the 2-yard line in the AFC Championship (Browns vs. Broncos)"
+  },
+  "p592": {
+   "year": 1989,
+   "title": "Bo Jackson throws out Harold Reynolds at home plate on a 300-foot flat-footed laser from the wall"
+  },
+  "p593": {
+   "year": 1989,
+   "title": "Deion Sanders returns a punt 68 yards for a touchdown in his NFL debut (5 days after hitting an MLB HR)"
+  },
+  "p594": {
+   "year": 1990,
+   "title": "Bo Jackson catches a deep fly ball and runs horizontally along the Baltimore outfield wall"
+  },
+  "p595": {
+   "year": 1991,
+   "title": "Mario Lemieux splits two North Stars defenders for an unforgettable Stanley Cup Final goal"
+  },
+  "p596": {
+   "year": 1993,
+   "title": "John Starks dunks over Horace Grant and Michael Jordan ('The Dunk', Game 2 ECF)"
+  },
+  "p597": {
+   "year": 1994,
+   "title": "Dikembe Mutombo collapses clutching the ball after #8 Nuggets upset #1 SuperSonics (Game 5)"
+  },
+  "p598": {
+   "year": 1994,
+   "title": "Stéphan Matteau's double-overtime wraparound goal in Game 7 ('Matteau! Matteau! Matteau!')"
+  },
+  "p599": {
+   "year": 1995,
+   "title": "Tyus Edney goes coast-to-coast in 4.8 seconds to save UCLA's title run (vs. Missouri)"
+  },
+  "p600": {
+   "year": 1995,
+   "title": "Mario Elie hits the 'Kiss of Death' three-pointer in Game 7 (Rockets vs. Suns)"
+  },
+  "p601": {
+   "year": 1995,
+   "title": "Edgar Martínez hits 'The Double' to walk off the Yankees in ALDS Game 5 (Griffey scores from first)"
+  },
+  "p602": {
+   "year": 1997,
+   "title": "John Stockton's buzzer-beating three sends the Jazz to their first NBA Finals (Game 6 vs. Rockets)"
+  },
+  "p603": {
+   "year": 1997,
+   "title": "Darren McCarty's inside-out goal seals the Red Wings' Stanley Cup sweep (vs. Flyers)"
+  },
+  "p604": {
+   "year": 1999,
+   "title": "Allan Houston's running floater bounces off the rim and backboard to eliminate the #1 Heat (Game 5)"
+  },
+  "p605": {
+   "year": 1999,
+   "title": "Larry Johnson's 4-point play with 5.7 seconds left in Game 3 of the ECF (Knicks vs. Pacers)"
+  },
+  "p606": {
+   "year": 2000,
+   "title": "Antonio Freeman's 'He Did What?!' Monday Night overtime catch off his back (Packers vs. Vikings)"
+  },
+  "p607": {
+   "year": 2001,
+   "title": "Randy Johnson's fastball hits a dove mid-pitch in Spring Training"
+  },
+  "p608": {
+   "year": 2002,
+   "title": "Zinedine Zidane's left-footed volley wins the Champions League Final (Real Madrid vs. Leverkusen)"
+  },
+  "p609": {
+   "year": 2003,
+   "title": "Paul Kariya's 'Off the Floor, On the Board' slapshot goal after Scott Stevens' hit (SCF Game 6)"
+  },
+  "p610": {
+   "year": 2003,
+   "title": "Dante Hall's 'Human Joystick' 93-yard punt return TD juking multiple Broncos"
+  },
+  "p611": {
+   "year": 2004,
+   "title": "Tayshaun Prince's chasedown block on Reggie Miller saves ECF Game 2 (Pistons vs. Pacers)"
+  },
+  "p612": {
+   "year": 2007,
+   "title": "Patrik Štefan misses an empty net from two feet out and the Oilers race back to tie with 2 seconds left"
+  },
+  "p613": {
+   "year": 2007,
+   "title": "Kevin Harvick edges Mark Martin by 0.020 seconds in a chaotic Daytona 500 finish"
+  },
+  "p614": {
+   "year": 2011,
+   "title": "Kemba Walker's step-back ankle-breaker beats Pittsburgh at the buzzer (Big East Tournament)"
+  },
+  "p615": {
+   "year": 2012,
+   "title": "Mark Sanchez's 'Butt Fumble' on Thanksgiving Night (Jets vs. Patriots)"
+  },
+  "p616": {
+   "year": 2014,
+   "title": "Damian Lillard's 0.9-second series-winning three beats the Rockets (Game 6)"
+  },
+  "p617": {
+   "year": 2015,
+   "title": "Aaron Rodgers' 'Miracle in Motown' 61-yard Hail Mary to Richard Rodgers (Packers vs. Lions)"
+  },
+  "p618": {
+   "year": 2018,
+   "title": "Braden Holtby's diving paddle save ('The Save') in Game 2 of the Stanley Cup Final (Capitals vs. Golden Knights)"
+  },
+  "p619": {
+   "year": 2020,
+   "title": "42-year-old Zamboni driver David Ayres records the final save to beat the Maple Leafs as an emergency goalie"
+  },
+  "p620": {
+   "year": 2021,
+   "title": "Jrue Holiday's steal and alley-oop to Giannis Antetokounmpo seals NBA Finals Game 5 (Bucks vs. Suns)"
+  },
+  "p621": {
+   "year": 2022,
+   "title": "Connor McDavid's overtime goal wins the Battle of Alberta in Game 5 (Oilers vs. Flames)"
+  },
+  "p622": {
+   "year": 2024,
+   "title": "Max Holloway points to the center of the Octagon and knocks out Justin Gaethje at 4:59 of Round 5 (UFC 300)"
+  },
+  "p623": {
+   "year": 2024,
+   "title": "Florida Panthers survive the final seconds of Game 7 to win their first Stanley Cup (vs. Oilers)"
+  },
+  "p624": {
+   "year": 2024,
+   "title": "Saquon Barkley's backwards hurdle over a defender (Eagles vs. Jaguars)"
+  },
+  "p625": {
+   "year": 2010,
+   "title": "Notre Dame's \"Little Giants\" fake field goal beats Michigan State"
+  },
+  "p626": {
+   "year": 2018,
+   "title": "Jordan Poole's buzzer-beater sends Michigan past Houston in the NCAA Tournament"
+  },
+  "p627": {
+   "year": 2012,
+   "title": "Katie Ledecky wins her first Olympic gold in the 800m freestyle (London)"
+  },
+  "p628": {
+   "year": 2018,
+   "title": "Chloe Kim lands back-to-back 1080s to win halfpipe gold (Pyeongchang)"
+  },
+  "p629": {
+   "year": 2024,
+   "title": "Oleksandr Usyk knocks down Tyson Fury in the ninth round (undisputed heavyweight title)"
+  },
+  "p630": {
+   "year": 2005,
+   "title": "Danica Patrick leads the Indy 500"
+  },
+  "p631": {
+   "year": 2010,
+   "title": "Calvin Johnson's \"non-catch\" in the end zone (Lions vs. Bears)"
+  },
+  "p632": {
+   "year": 2019,
+   "title": "Jose Altuve's walk-off home run sends the Astros to the World Series (ALCS Game 6 vs. Yankees)"
+  },
+  "p633": {
+   "year": 1991,
+   "title": "Rickey Henderson steals his 939th base to break Lou Brock's record (Athletics vs. Yankees)"
+  },
+  "p634": {
+   "year": 2021,
+   "title": "Stephen Curry breaks Ray Allen's career three-point record (Warriors at Knicks)"
+  },
+  "p635": {
+   "year": 2023,
+   "title": "LeBron James passes Kareem Abdul-Jabbar as the NBA's all-time leading scorer (Lakers vs. Thunder)"
+  },
+  "p636": {
+   "year": 1970,
+   "title": "Carlos Alberto finishes the best team goal ever (Brazil vs. Italy, World Cup final)"
+  },
+  "p637": {
+   "year": 2001,
+   "title": "David Beckham's free kick sends England to the World Cup (England vs. Greece)"
+  },
+  "p638": {
+   "year": 2009,
+   "title": "Thierry Henry's handball sets up the goal that sends France to the World Cup (France vs. Ireland)"
+  },
+  "p639": {
+   "year": 2002,
+   "title": "Dennis Bergkamp's turn and finish against Newcastle (Arsenal)"
+  },
+  "p640": {
+   "year": 2004,
+   "title": "Steven Gerrard's volley against Olympiakos keeps Liverpool alive (Champions League)"
+  },
+  "p641": {
+   "year": 2017,
+   "title": "Lionel Messi shows his shirt to the Bernabéu after the last-minute winner (El Clásico)"
+  },
+  "p642": {
+   "year": 2009,
+   "title": "Roger Federer's between-the-legs shot against Novak Djokovic (U.S. Open semifinal)"
+  },
+  "p643": {
+   "year": 2017,
+   "title": "Serena Williams wins her 23rd Grand Slam singles title at the Australian Open"
+  },
+  "p644": {
+   "year": 2021,
+   "title": "Phil Mickelson wins the PGA Championship at 50"
+  },
+  "p645": {
+   "year": 2026,
+   "title": "Jude Bellingham scores twice in 98 seconds (England vs. Mexico, World Cup round of 16)"
+  },
+  "p646": {
+   "year": 2026,
+   "title": "Erling Haaland's late second goal beats Brazil (Norway vs. Brazil, World Cup round of 16)"
+  },
+  "p647": {
+   "year": 2016,
+   "title": "Aaron Rodgers' Hail Mary to Jeff Janis forces overtime (Packers vs. Cardinals, playoffs)"
+  },
+  "p648": {
+   "year": 2016,
+   "title": "Vontaze Burfict's hit on Antonio Brown (Bengals vs. Steelers, playoffs)"
+  },
+  "p649": {
+   "year": 2005,
+   "title": "Randy Moss moons the crowd at Lambeau Field after a touchdown (Vikings at Packers, playoffs)"
+  },
+  "p650": {
+   "year": 2012,
+   "title": "Georgia runs out of time at the Alabama 8-yard line (SEC championship game)"
+  },
+  "p651": {
+   "year": 2021,
+   "title": "Caleb Williams comes off the bench to lead Oklahoma's comeback over Texas (Red River Rivalry)"
+  },
+  "p652": {
+   "year": 2017,
+   "title": "USA loses to Trinidad and Tobago and misses the World Cup"
+  },
+  "p653": {
+   "year": 2018,
+   "title": "Russia beats Spain on penalties at the World Cup"
+  },
+  "p654": {
+   "year": 1981,
+   "title": "Len Barker throws a perfect game (Indians vs. Blue Jays)"
+  },
+  "p655": {
+   "year": 1984,
+   "title": "Mike Witt throws a perfect game (Angels vs. Rangers)"
+  },
+  "p656": {
+   "year": 1988,
+   "title": "Tom Browning throws a perfect game (Reds vs. Dodgers)"
+  },
+  "p657": {
+   "year": 1991,
+   "title": "Dennis Martínez throws a perfect game (Expos vs. Dodgers)"
+  },
+  "p658": {
+   "year": 1994,
+   "title": "Kenny Rogers throws a perfect game (Rangers vs. Angels)"
+  },
+  "p659": {
+   "year": 1998,
+   "title": "David Wells throws a perfect game (Yankees vs. Twins)"
+  },
+  "p660": {
+   "year": 1999,
+   "title": "David Cone throws a perfect game on Yogi Berra Day (Yankees vs. Expos)"
+  },
+  "p661": {
+   "year": 2009,
+   "title": "Mark Buehrle throws a perfect game (White Sox vs. Rays)"
+  },
+  "p662": {
+   "year": 2010,
+   "title": "Dallas Braden throws a perfect game (Athletics vs. Rays)"
+  },
+  "p663": {
+   "year": 2010,
+   "title": "Roy Halladay throws a perfect game (Phillies vs. Marlins)"
+  },
+  "p664": {
+   "year": 2012,
+   "title": "Philip Humber throws a perfect game (White Sox vs. Mariners)"
+  },
+  "p665": {
+   "year": 2012,
+   "title": "Matt Cain throws a perfect game (Giants vs. Astros)"
+  },
+  "p666": {
+   "year": 2012,
+   "title": "Félix Hernández throws a perfect game (Mariners vs. Rays)"
+  },
+  "p667": {
+   "year": 2023,
+   "title": "Domingo Germán throws a perfect game (Yankees vs. Athletics)"
+  },
+  "p668": {
+   "year": 2009,
+   "title": "Terrence Cody blocks a field goal as time expires, the \"Rocky Block\" (Alabama vs. Tennessee)"
+  },
+  "p669": {
+   "year": 2016,
+   "title": "Lamar Jackson dominates No. 2 Florida State in his Heisman campaign (Louisville vs. Florida State)"
+  },
+  "p670": {
+   "year": 2024,
+   "title": "Michigan players plant a flag at midfield at Ohio Stadium, setting off a brawl (Michigan vs. Ohio State)"
+  },
+  "p671": {
+   "year": 2000,
+   "title": "Terrell Owens celebrates on the Cowboys star at midfield (49ers at Cowboys)"
+  },
+  "p672": {
+   "year": 2022,
+   "title": "Rich Strike wins the Kentucky Derby at 80-1"
+  },
+  "p673": {
+   "year": 1970,
+   "title": "Tom Dempsey's 63-yard field goal (Saints vs. Lions)"
+  },
+  "p674": {
+   "year": 1973,
+   "title": "Garo Yepremian's botched pass in Super Bowl VII (Dolphins vs. Redskins)"
+  },
+  "p675": {
+   "year": 1976,
+   "title": "Lynn Swann's acrobatic catches in Super Bowl X (Steelers vs. Cowboys)"
+  },
+  "p676": {
+   "year": 1979,
+   "title": "Jackie Smith's dropped touchdown pass in Super Bowl XIII (Cowboys vs. Steelers)"
+  },
+  "p677": {
+   "year": 1978,
+   "title": "Woody Hayes punches a Clemson player in the Gator Bowl"
+  },
+  "p678": {
+   "year": 1980,
+   "title": "Bradshaw's 73-yard touchdown pass to Stallworth in Super Bowl XIV"
+  },
+  "p679": {
+   "year": 1982,
+   "title": "Epic in Miami: Chargers vs. Dolphins, Kellen Winslow blocks the field goal"
+  },
+  "p680": {
+   "year": 1982,
+   "title": "\"The Catch\": Joe Montana to Dwight Clark (49ers vs. Cowboys)"
+  },
+  "p681": {
+   "year": 1984,
+   "title": "Marcus Allen's 74-yard run in Super Bowl XVIII"
+  },
+  "p682": {
+   "year": 1986,
+   "title": "William Perry's rushing touchdown in Super Bowl XX (Bears vs. Patriots)"
+  },
+  "p683": {
+   "year": 1987,
+   "title": "John Elway and \"The Drive\" (Broncos vs. Browns)"
+  },
+  "p684": {
+   "year": 1987,
+   "title": "Bo Jackson runs over Brian Bosworth on Monday Night"
+  },
+  "p685": {
+   "year": 1988,
+   "title": "Marco van Basten's volley in the Euro final (Netherlands vs. USSR)"
+  },
+  "p686": {
+   "year": 1989,
+   "title": "Joe Montana drives the 49ers to the win in Super Bowl XXIII"
+  },
+  "p687": {
+   "year": 1992,
+   "title": "Brett Favre's first big comeback (Packers vs. Bengals)"
+  },
+  "p688": {
+   "year": 1993,
+   "title": "Frank Reich leads the Bills to the biggest comeback in NFL history"
+  }
+ },
+ "retired": [
+  "p005",
+  "p012",
+  "p030",
+  "p048",
+  "p055",
+  "p056",
+  "p064",
+  "p065",
+  "p078",
+  "p089",
+  "p090",
+  "p100",
+  "p105",
+  "p108",
+  "p117",
+  "p146",
+  "p148"
+ ]
+}
