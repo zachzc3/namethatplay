@@ -101,7 +101,9 @@
   .seg, .chips{display:flex;flex-wrap:wrap;gap:6px}
   .seg button, .chip{padding:7px 12px;font-size:13px;border-radius:999px;color:var(--muted);background:var(--bg)}
   .seg button.active, .chip.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
-  .chip small{opacity:.7;font-weight:500;margin-left:4px}
+  .yrs{display:flex;align-items:center;gap:8px}
+  .yrs input{width:92px;padding:8px 10px;font-size:15px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-variant-numeric:tabular-nums}
+  .yrs span{color:var(--muted);font-size:13px}
   .chip.out{background:#7a2e2e;border-color:#c0504d;color:#fff;text-decoration:line-through}
   .modeseg{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;align-self:flex-start}
   .modeseg button{border:0;border-radius:0;padding:7px 12px;font-size:12px;font-weight:700;background:transparent;color:var(--muted)}
@@ -236,7 +238,7 @@
   var dead = recall("dead", {});     // clips that refused to play on this phone: { id: yt }
   var BROKEN = {};                   // clips the weekly check found blocked: { id: yt } (build/video-report.json)
   // free play deck (the old screen). sportMode: "only" = just the picked sports, "out" = leave them out
-  function blankSel(){ return { sport:[], sportMode:"only", dec:[], fame:[] }; }
+  function blankSel(){ return { sport:[], sportMode:"only", dec:[], fame:[], from:null, to:null }; }
   var sel = Object.assign(blankSel(), recall("bsel", recall("sel", {})));
   var opt = Object.assign({ shield:true, hint:false, playable:true }, recall("opt", {}));
   var deck = [], pos = -1;
@@ -325,6 +327,8 @@
       if(s.sportMode === "out" ? picked : !picked) return false;
     }
     if(s.dec.length && s.dec.indexOf(decadeOf(p)) < 0) return false;
+    if(s.from && p.year < s.from) return false;
+    if(s.to && p.year > s.to) return false;
     if(s.fame.length && s.fame.indexOf(p.fame) < 0) return false;
     return true;
   }
@@ -341,7 +345,7 @@
       cs[p.sport] = (cs[p.sport]||0) + 1; cd[decadeOf(p)] = (cd[decadeOf(p)]||0) + 1; cf[p.fame] = (cf[p.fame]||0) + 1;
     });
     function chip(label, count, on, attr, val){
-      return '<button class="chip' + (on ? " on" : "") + '" data-' + prefix + attr + '="' + esc(val) + '">' + esc(label) + '<small>' + (count || 0) + '</small></button>';
+      return '<button class="chip' + (on ? " on" : "") + '" data-' + prefix + attr + '="' + esc(val) + '">' + esc(label) + '</button>';
     }
     var sports = Object.keys(cs).sort(function(a,b){ return cs[b] - cs[a]; });
     var decs = Object.keys(cd).map(Number).sort();
@@ -357,8 +361,27 @@
         }).join("") + '</div><div class="small">' + esc(sportNote) + '</div></div>' +
       '<div class="fld"><span class="lbl">Decade</span><div class="chips">' +
         decs.map(function(d){ return chip(d + "s", cd[d], s.dec.indexOf(d) >= 0, "dec", d); }).join("") + '</div></div>' +
+      '<div class="fld"><span class="lbl">Custom years</span><div class="yrs">' +
+        '<input type="number" inputmode="numeric" data-' + prefix + 'yr="from" min="' + YMIN + '" max="' + YMAX + '" placeholder="' + YMIN + '" value="' + (s.from || "") + '">' +
+        '<span>to</span>' +
+        '<input type="number" inputmode="numeric" data-' + prefix + 'yr="to" min="' + YMIN + '" max="' + YMAX + '" placeholder="' + YMAX + '" value="' + (s.to || "") + '"></div>' +
+        '<div class="small">' + esc(yearNote(s)) + '</div></div>' +
       '<div class="fld"><span class="lbl">Fame (how well known)</span><div class="chips">' +
         [5,4,3,2,1].filter(function(n){ return cf[n]; }).map(function(n){ return chip(stars(n), cf[n], s.fame.indexOf(n) >= 0, "fame", n); }).join("") + '</div></div>';
+  }
+  var YMIN = 1970, YMAX = 2026;
+  function yearNote(s){
+    if(!s.from && !s.to) return "Any year. Type a start or end year to narrow it.";
+    if(s.from && s.to) return s.from === s.to ? "Only " + s.from : s.from + " through " + s.to;
+    return s.from ? s.from + " and later" : s.to + " and earlier";
+  }
+  // a typed year box changed: keep it in range, and swap if the start is after the end
+  function yearInput(t, prefix, s){
+    var which = t.dataset && t.dataset[prefix + "yr"]; if(!which) return false;
+    var v = parseInt(t.value, 10);
+    s[which] = isNaN(v) ? null : Math.max(YMIN, Math.min(YMAX, v));
+    if(s.from && s.to && s.from > s.to){ var x = s.from; s.from = s.to; s.to = x; }
+    return true;
   }
   function toggle(arr, v){ var i = arr.indexOf(v); if(i >= 0) arr.splice(i,1); else arr.push(v); }
   function chipClick(t, prefix, s){
@@ -535,7 +558,7 @@
     h.push('<div class="fld"><label>Points to win</label>' + seg("target", [5,8,10,15,20].map(function(x){ return { v:x, t:"" + x }; }), d.target) + '</div>');
     h.push('<details class="deck" open><summary><span>Sports and deck</span><span class="cnt">' + n + ' plays</span></summary><div class="inner">' +
       deckHtml(d.sel, d.playable, "g") +
-      '<label class="tog"><input type="checkbox" id="setPlayable"' + (d.playable ? " checked" : "") + '> Leave out broken clips (' + brokenCount() + ' that only open on YouTube)</label>' +
+      '<label class="tog"><input type="checkbox" id="setPlayable"' + (d.playable ? " checked" : "") + '> Leave out broken clips (ones that only open on YouTube)</label>' +
       '</div></details>');
     h.push('<div class="fld"><label>Players</label>');
     d.players.forEach(function(p, i){
@@ -655,7 +678,7 @@
     }
     h.push('<details class="deck" id="freedeck"' + (freeDeckOpen ? " open" : "") + '><summary><span>Deck &amp; settings</span><span class="cnt">' + n + ' plays</span></summary><div class="inner">' +
       deckHtml(sel, opt.playable, "f") +
-      '<label class="tog"><input type="checkbox" data-opt="playable"' + (opt.playable ? " checked" : "") + '> Leave out broken clips (' + brokenCount() + ' that only open on YouTube)</label>' +
+      '<label class="tog"><input type="checkbox" data-opt="playable"' + (opt.playable ? " checked" : "") + '> Leave out broken clips (ones that only open on YouTube)</label>' +
       '<label class="tog"><input type="checkbox" data-opt="shield"' + (opt.shield ? " checked" : "") + '> Cover the video\'s title bar until you flip</label>' +
       '<label class="tog"><input type="checkbox" data-opt="hint"' + (opt.hint ? " checked" : "") + '> Show the sport as a hint on the front</label>' +
       '<div class="row2"><button data-a="clearsel">Clear filters</button><button data-a="reshuffle">Reshuffle deck</button></div></div></details>');
@@ -664,7 +687,6 @@
   }
   var freeDeckOpen = false;
   function freeFiltersChanged(){ store("bsel", sel); clearCard(); buildDeck(false); render(); }
-  function brokenCount(){ return Object.keys(DATA.plays).filter(function(id){ return !playable(id); }).length; }
 
   // ------------------------------------------------------------ sheets
   function closeSheet(){ $("sheet").innerHTML = ""; $("sheet").onclick = null; }
@@ -714,6 +736,8 @@
   document.addEventListener("change", function(e){
     var t = e.target;
     if(t.id === "setPlayable" && draft){ readDraftNames(); draft.playable = t.checked; render(); return; }
+    if(view === "setup" && draft && yearInput(t, "g", draft.sel)){ readDraftNames(); render(); return; }
+    if(view === "free" && yearInput(t, "f", sel)){ freeFiltersChanged(); return; }
     if(t.dataset && t.dataset.opt){
       opt[t.dataset.opt] = t.checked; store("opt", opt);
       if(t.dataset.opt === "playable"){ buildDeck(true); }
@@ -807,6 +831,8 @@
     .then(function(a){ var r = a[0]; if(!r.ok) throw new Error(r.status); return r.json(); })
     .then(function(j){
       DATA = j;
+      var ys = Object.keys(j.plays).map(function(id){ return j.plays[id].year; });
+      YMIN = Math.min.apply(null, ys); YMAX = Math.max.apply(null, ys);
       var total = Object.keys(j.plays).length, ok = Object.keys(j.plays).filter(playable).length;
       $("status").textContent = total + " plays · " + ok + " play right here";
       var q = (new URLSearchParams(location.search).get("p") || "").toLowerCase().trim();
