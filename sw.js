@@ -4,7 +4,7 @@
  * Icons and the manifest come from the cache first. Clips always need a connection.
  * Bump CACHE when you change this file's caching rules.
  */
-const CACHE = "namethatplay-v6";
+const CACHE = "namethatplay-v7";
 const SHELL = ["./", "./index.html", "./plays.json", "./manifest.webmanifest",
                "./icons/icon-192.png", "./icons/icon-512.png", "./icons/apple-touch-icon.png"];
 

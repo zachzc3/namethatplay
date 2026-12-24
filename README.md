@@ -66,12 +66,14 @@ title on purpose: `python build/check_deck.py --accept p123`.
    too, or the next rebuild of plays.json brings the old videos back (the guard
    warns when a card goes back to a replaced video).
 
-"Removed" and "owner turned off playing on other sites" come from YouTube's own
-embed check and are reliable. From GitHub's servers YouTube's player often won't
-say whether a public video is age-restricted or region-blocked, so those show as
-*unverified*. NFL clips are most of the problem: 74 of 95 are marked as not playing here.
+The check loads each clip in a real YouTube player in a browser
+(`build/player_check.js`), the way the game does, so "plays on the page" means it
+did. Clips YouTube gives no clear answer for show as *unverified*. If that's more
+than half of them, the run fails and the old report is kept. NFL clips are most of
+the problem: 75 of 95 don't play here.
 
-Locally: `python build/check_videos.py`, `python build/suggest_swaps.py` (needs
+Locally (needs node and `npm install --no-save playwright && npx playwright install chromium`):
+`python build/check_videos.py`, `python build/suggest_swaps.py` (needs
 `pip install yt-dlp`), `python build/apply_swaps.py`.
 
 ## Live page

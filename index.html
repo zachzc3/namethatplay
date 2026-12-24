@@ -130,6 +130,14 @@
   .pcard input{flex:1;min-width:0;font:inherit;background:var(--field);border:1px solid var(--line);color:var(--ink);border-radius:12px;padding:10px}
   .pcard .rm{padding:8px 12px;font-size:13px;color:var(--muted)}
   .avatar{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:24px;flex:none}
+  .avbtn{position:relative;padding:0;border:0;background:none;border-radius:50%;flex:none}
+  .avbtn .pen{position:absolute;right:-4px;bottom:-4px;width:20px;height:20px;border-radius:50%;background:var(--panel);border:1px solid var(--line);
+              color:var(--muted);font-size:11px;line-height:18px;text-align:center}
+  .addp{padding:11px;border-style:dashed;color:var(--muted)}
+  .setuplinks{display:flex;flex-direction:column;align-items:center}
+  details.deck .picks{display:block;color:var(--muted);font-weight:500;font-size:.85rem}
+  /* setup: Go stays on screen */
+  .btns.gobar{position:sticky;bottom:0;z-index:3;padding:10px 0 calc(env(safe-area-inset-bottom) + 10px);background:var(--bg)}
   .swatches,.icons{display:flex;flex-wrap:wrap;gap:6px}
   .swatches button{width:30px;height:30px;padding:0;border-radius:50%;border:2px solid transparent}
   .swatches button.active{border-color:var(--ink)}
@@ -387,7 +395,7 @@
       '<div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:4px">' +
       '<a class="btn primary" target="_blank" rel="noopener" style="padding:10px 16px" href="' + ytUrl(cur) + '">Open on YouTube &#8599;</a>' +
       '<button class="btn" data-a="retry" style="padding:10px 14px">Retry</button>' +
-      '<button class="btn" data-a="diffplay" style="padding:10px 14px">Different play</button></div>';
+      (view === "game" && revealed ? "" : '<button class="btn" data-a="diffplay" style="padding:10px 14px">Different play</button>') + '</div>';
     m.classList.remove("off");
     updateShield();
   }
@@ -509,6 +517,7 @@
       draft.players.push(newPlayer(0, []));
       draft.players.push(newPlayer(1, [draft.players[0].color]));
     }
+    setupDeckOpen = false; pickOpen = null;
     view = "setup"; render();
   }
   function readDraftNames(){
@@ -526,14 +535,16 @@
                points:old ? old.points : 0, chips:old ? old.chips : 0, turns:old ? old.turns : 0, tl:old && old.tl ? old.tl : [] };
     });
     if(keep){   // changed settings mid-game: same scores, same used plays
+      var upId = game.players[game.turn].id;   // whose turn it is, even if someone before them was removed
+      players.forEach(function(p, i){ if(p.id === upId) game.turn = i; });
       game.players = players; game.target = draft.target; game.sel = draft.sel; game.playable = draft.playable;
       game.turn = Math.min(game.turn, players.length - 1);
     }else{
       game = { started:Date.now(), mode:draft.mode, target:draft.target, sel:draft.sel, playable:draft.playable,
-               players:players, turn:0, round:1, over:false, winner:null, used:[], log:[] };
+               players:players, turn:0, round:1, over:false, winner:null, used:[], log:[], live:null };
     }
     dealStarters();
-    saveGame(); view = "game"; draft = null; clearCard(); render();
+    saveGame(); backToGame();
   }
   // a timeline is play ids, oldest first
   function yearOf(id){ var p = DATA.plays[id]; return p ? p.year : 0; }
@@ -556,23 +567,42 @@
   function slotRight(tl, k, y){
     return (k === 0 || yearOf(tl[k - 1]) <= y) && (k === tl.length || y <= yearOf(tl[k]));
   }
+  // game.live is the play that's up: { id, player, slot, right }. It's saved with the
+  // game, so a reload (or a trip to Home) comes back to the same play and answer.
+  function restoreLive(){
+    var l = game && !game.over && game.live;
+    if(!l) return;
+    if(!DATA.plays[l.id] || l.player !== game.players[game.turn].id){ game.live = null; saveGame(); return; }
+    setCard(l.id);
+    judge = { slot:l.slot, right:l.right };
+    revealed = l.right !== null;
+  }
+  function backToGame(){ clearCard(); view = "game"; draft = null; restoreLive(); render(); }
+  // lock in the picked spot: the result counts right away, not when the turn is passed on
+  function lockIn(){
+    var p = currentPlayer();
+    if(!p || !cur || revealed || !judge || judge.slot === null) return;
+    p.tl = p.tl || [];
+    judge.right = slotRight(p.tl, judge.slot, cur.year);
+    if(judge.right){ p.tl.splice(judge.slot, 0, cur.id); bump(p, "points", 1); }
+    game.log.push({ at:Date.now(), player:p.id, play:cur.id, slot:judge.slot, right:judge.right });
+    if(game.log.length > 300) game.log = game.log.slice(-300);
+    game.live = { id:cur.id, player:p.id, slot:judge.slot, right:judge.right };
+    revealed = true; note = ""; saveGame(); render();
+  }
   function drawForGame(){
+    if(cur && revealed) return;   // this turn is already scored
     var before = game.used.length;
     var id = pickFresh();
     var n = before && !game.used.length ? "Every play in this deck has come up, so they're back in the pile." : "";
-    game.used.push(id); saveGame();
+    game.used.push(id);
+    game.live = { id:id, player:currentPlayer().id, slot:null, right:null }; saveGame();
     setCard(id); note = n; render();
   }
   function bump(p, field, d){ p[field] = Math.max(0, (p[field] || 0) + d); }
   function endTurn(){
     var p = currentPlayer();
-    if(cur && judge && judge.right !== null){
-      p.tl = p.tl || [];
-      if(judge.right){ p.tl.splice(judge.slot, 0, cur.id); bump(p, "points", 1); }
-      game.log.push({ at:Date.now(), player:p.id, play:cur.id, slot:judge.slot, right:!!judge.right });
-      if(game.log.length > 300) game.log = game.log.slice(-300);
-    }
-    p.turns += 1;
+    p.turns += 1; game.live = null;
     clearCard();
     var best = winnerIfAny();
     if(best){ game.over = true; game.winner = best.id; saveGame(); render(); return; }
@@ -587,7 +617,7 @@
   }
   function rematch(){
     game.players.forEach(function(p){ p.points = 0; p.chips = 0; p.turns = 0; p.tl = []; });
-    game.turn = 0; game.round = 1; game.over = false; game.winner = null; game.log = []; game.used = []; game.started = Date.now();
+    game.turn = 0; game.round = 1; game.over = false; game.winner = null; game.log = []; game.used = []; game.live = null; game.started = Date.now();
     dealStarters();
     saveGame(); view = "game"; clearCard(); render();
   }
@@ -613,6 +643,7 @@
     updateShield();
     var stage = $("stage");
     stage.classList.toggle("form", view === "setup" || view === "home");
+    $("btns").classList.toggle("gobar", view === "setup");
     if(!DATA){ return; }
     if(view === "home") return renderHome();
     if(view === "setup") return renderSetup();
@@ -666,33 +697,45 @@
   function renderSetup(){
     $("moderow").innerHTML = '<div class="titlewrap">' + logoHtml("mid") + '<div class="pill">New game</div></div>';
     var d = draft, h = [], n = matching(d.sel, d.playable).length;
-    h.push('<div class="fld"><label>Points to win</label>' + seg("target", [5,8,10,15,20].map(function(x){ return { v:x, t:"" + x }; }), d.target) + '</div>');
-    h.push('<details class="deck" open><summary><span>Sports and deck</span>' + deckWarn(n) + '</summary><div class="inner">' +
-      deckHtml(d.sel, d.playable, "g") +
-      '<label class="tog"><input type="checkbox" id="setPlayable"' + (d.playable ? " checked" : "") + '> Leave out broken clips (ones that only open on YouTube)</label>' +
-      '</div></details>');
     h.push('<div class="fld"><label>Players</label>');
     d.players.forEach(function(p, i){
       var taken = d.players.filter(function(o){ return o !== p; }).map(function(o){ return o.color; });
-      h.push('<div class="pcard"><div class="top">' + avatar(p) +
-        '<input data-pname="' + i + '" maxlength="16" autocomplete="off" placeholder="Player ' + (i + 1) + '" value="' + esc(p.name) + '">' +
+      var open = pickOpen === p.id;
+      h.push('<div class="pcard"><div class="top">' +
+        '<button class="avbtn" data-pick="' + i + '" aria-expanded="' + open + '" aria-label="Change color and icon for player ' + (i + 1) + '">' + avatar(p) + '<span class="pen">&#9998;</span></button>' +
+        '<input data-pname="' + i + '" maxlength="16" autocomplete="off" aria-label="Name of player ' + (i + 1) + '" placeholder="Player ' + (i + 1) + '" value="' + esc(p.name) + '">' +
         (d.players.length > 1 ? '<button class="rm" data-rm="' + i + '">Remove</button>' : '') + '</div>' +
-        '<div class="swatches">' + COLORS.map(function(c){
+        (!open ? '' : '<div class="swatches">' + COLORS.map(function(c){
           var used = taken.indexOf(c) !== -1;
           return '<button aria-label="color" data-color="' + i + '" data-v="' + c + '" class="' + (p.color === c ? "active" : "") + '" style="background:' + c + (used ? ';opacity:.25' : '') + '"></button>';
         }).join("") + '</div>' +
         '<div class="icons">' + ICONS.map(function(ic){
           return '<button data-icon="' + i + '" data-v="' + ic + '" class="' + (p.icon === ic ? "active" : "") + '">' + ic + '</button>';
-        }).join("") + '</div></div>');
+        }).join("") + '</div>') + '</div>');
     });
+    if(d.players.length < MAX_PLAYERS) h.push('<button class="addp" data-a="addplayer">+ Add player</button>');
     h.push('</div>');
+    h.push('<div class="fld"><label>Points to win</label>' + seg("target", [5,8,10,15,20].map(function(x){ return { v:x, t:"" + x }; }), d.target) + '</div>');
+    h.push('<details class="deck" id="setupdeck"' + (setupDeckOpen ? " open" : "") + '><summary><span>Sports and deck<span class="picks">' + esc(deckSummary(d.sel)) + '</span></span>' +
+      (n < FEW ? deckWarn(n) : '<span class="cnt">Change</span>') + '</summary><div class="inner">' +
+      deckHtml(d.sel, d.playable, "g") +
+      '<label class="tog"><input type="checkbox" id="setPlayable"' + (d.playable ? " checked" : "") + '> Leave out broken clips (ones that only open on YouTube)</label>' +
+      '</div></details>');
+    h.push('<div class="setuplinks">' + (game && !game.over ? '<button class="linkbtn" data-a="backtogame">Back to the game in progress</button>' : '') +
+      '<button class="linkbtn" data-a="freeplay">Skip setup and just watch plays</button></div>');
     $("stage").innerHTML = h.join("");
-    var b = [];
-    if(d.players.length < MAX_PLAYERS) b.push('<button data-a="addplayer">+ Add player</button>');
-    b.push('<button class="primary" data-a="go"' + (n ? "" : " disabled") + '>Go</button>');
-    b.push('<button class="linkbtn" data-a="freeplay">Skip setup and just watch plays</button>');
-    if(game && !game.over) b.push('<button class="linkbtn" data-a="backtogame">Back to the game in progress</button>');
-    $("btns").innerHTML = b.join("");
+    $("btns").innerHTML = '<button class="primary" data-a="go"' + (n ? "" : " disabled") + '>Go</button>';
+  }
+  var setupDeckOpen = false, pickOpen = null;   // pickOpen: the player whose colors and icons are showing
+  // the deck picks in a few words, for the closed panel
+  function deckSummary(s){
+    var out = [];
+    out.push(!s.sport.length ? "Every sport" : (s.sportMode === "out" ? "No " : "") + (s.sport.length > 2 ? s.sport.length + " sports" : s.sport.join(s.sportMode === "out" ? " or " : ", ")));
+    if(s.dec.length) out.push(s.dec.slice().sort().map(function(x){ return x + "s"; }).join(", "));
+    if(s.from || s.to) out.push(yearNote(s));
+    if(!s.dec.length && !s.from && !s.to) out.push("any year");
+    if(s.fame.length) out.push(s.fame.slice().sort().join(", ") + "★ fame");
+    return out.join(" · ");
   }
   function boardHtml(){
     return '<div class="board">' + game.players.map(function(p, i){
@@ -732,9 +775,10 @@
     btns.innerHTML = h.join("");
   }
   function nextLabel(){
-    if(game.players.length === 1) return "Score it and next play →";
+    if(winnerIfAny()) return "See the final scores →";
+    if(game.players.length === 1) return "Next play →";
     var n = game.players[(game.turn + 1) % game.players.length];
-    return "Score it · " + esc(n.name) + "'s turn next →";
+    return "Next: " + esc(n.name) + "'s turn →";
   }
   // the player's timeline. Before the flip: slots to pick. After: where it landed.
   function timelineHtml(p){
@@ -748,13 +792,13 @@
     }
     var placing = cur && !revealed && j;
     var landed = cur && revealed && j && j.right !== null;
-    // after the flip, show the new play where it really belongs
+    // after the flip a right play is already on the timeline; a miss is shown where it really belongs
     var truePos = -1;
-    if(landed){ truePos = 0; while(truePos < tl.length && yearOf(tl[truePos]) <= cur.year) truePos++; if(j.right) truePos = j.slot; }
+    if(landed && !j.right){ truePos = 0; while(truePos < tl.length && yearOf(tl[truePos]) <= cur.year) truePos++; }
     for(var k = 0; k <= tl.length; k++){
       if(placing) h.push(slot(k));
-      if(landed && k === truePos) h.push(item(cur.id, j.right ? " new" : " new miss"));
-      if(k < tl.length) h.push(item(tl[k]));
+      if(landed && k === truePos) h.push(item(cur.id, " new miss"));
+      if(k < tl.length) h.push(item(tl[k], landed && j.right && tl[k] === cur.id ? " new" : ""));
     }
     h.push('</div>');
     return h.join("");
@@ -866,7 +910,7 @@
   }
 
   // ------------------------------------------------------------ taps
-  document.addEventListener("toggle", function(e){ if(e.target.id === "freedeck") freeDeckOpen = e.target.open; }, true);
+  document.addEventListener("toggle", function(e){ if(e.target.id === "freedeck") freeDeckOpen = e.target.open; if(e.target.id === "setupdeck") setupDeckOpen = e.target.open; }, true);
   document.addEventListener("change", function(e){
     var t = e.target;
     if(t.id === "setPlayable" && draft){ readDraftNames(); draft.playable = t.checked; render(); return; }
@@ -895,6 +939,8 @@
 
     var sb = t.closest("button[data-set]");
     if(sb && view === "setup"){ readDraftNames(); if(sb.dataset.set === "target") draft.target = +sb.dataset.v; render(); return; }
+    var pk = t.closest("button[data-pick]");
+    if(pk){ readDraftNames(); var who = draft.players[+pk.dataset.pick].id; pickOpen = pickOpen === who ? null : who; render(); return; }
     var cb = t.closest("button[data-color]");
     if(cb){
       readDraftNames();
@@ -909,7 +955,7 @@
     if(rb){ readDraftNames(); draft.players.splice(+rb.dataset.rm, 1); render(); return; }
 
     var sb = t.closest("button[data-slot]");
-    if(sb && judge && view === "game" && !revealed){ judge.slot = +sb.dataset.slot; render(); return; }
+    if(sb && judge && view === "game" && !revealed){ judge.slot = +sb.dataset.slot; if(game.live){ game.live.slot = judge.slot; saveGame(); } render(); return; }
     var eb = t.closest("button[data-edit]");
     if(eb && game){ openEdit(+eb.dataset.edit); return; }
 
@@ -939,19 +985,15 @@
         render(); break;
       case "go": startGame(); break;
       case "freeplay": readDraftNames(); clearCard(); view = "free"; buildDeck(false); render(); break;
-      case "backtogame": view = "game"; draft = null; render(); break;
-      case "resume": view = "game"; draft = null; render(); break;
+      case "backtogame": backToGame(); break;
+      case "resume": backToGame(); break;
       case "setup":
-        if(game && !game.over && view === "free"){ clearCard(); view = "game"; render(); }
+        if(game && !game.over && view === "free") backToGame();
         else startSetup(!!game);
         break;
       case "endturn": endTurn(); break;
       case "lockin":
-        if(view === "game" && cur && judge && judge.slot !== null){
-          var me = currentPlayer();
-          judge.right = slotRight(me.tl || [], judge.slot, cur.year);
-          revealed = true; note = ""; render();
-        }
+        lockIn();
         break;
       case "skipturn": judge = null; clearCard(); endTurn(); break;
       case "menu": openMenu(); break;
@@ -991,7 +1033,7 @@
       var q = (new URLSearchParams(location.search).get("p") || "").toLowerCase().trim();
       if(/^\d+$/.test(q)) q = "p" + ("00" + q).slice(-3);
       if(q && DATA.plays[q]){ view = "free"; buildDeck(false); var i = deck.indexOf(q); if(i >= 0){ deck.splice(i,1); } deck.unshift(q); pos = 0; setCard(q); render(); return; }
-      if(game && !game.over){ view = "game"; if(game.players.some(function(p){ return !p.tl || !p.tl.length; })){ dealStarters(); saveGame(); } }
+      if(game && !game.over){ view = "game"; if(game.players.some(function(p){ return !p.tl || !p.tl.length; })){ dealStarters(); saveGame(); } restoreLive(); }
       render();
     })
     .catch(function(){ $("status").textContent = "couldn't load the plays (offline?)"; });

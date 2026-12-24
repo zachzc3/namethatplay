@@ -27,7 +27,7 @@ import sys
 import time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from videocheck import check_video, REASONS  # noqa: E402
+from videocheck import check_video, play_all, REASONS  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REPORT_JSON = os.path.join(ROOT, "build", "video-report.json")
@@ -56,7 +56,7 @@ def write_md(report):
         f"Checked {report['checked']} from {report['country']}: {report['total']} plays.",
         "",
         f"- Plays on the page: **{c.get('ok', 0)}**",
-        f"- Public and allowed on other sites (age and region not confirmed): **{c.get('unverified', 0)}**",
+        f"- Public, but not confirmed to play: **{c.get('unverified', 0)}**",
     ]
     for k in ORDER:
         if c.get(k):
@@ -65,8 +65,8 @@ def write_md(report):
     lines.append(f"- Marked \"embed: false\" in plays.json (the page sends them to YouTube): **{len(off)}**")
     lines.append("")
     if c.get("unverified"):
-        lines += ["*Unverified* clips are public and allow playing on other sites, but YouTube's player "
-                  "didn't answer from GitHub's servers, so age limits and region blocks weren't confirmed.", ""]
+        lines += ["*Unverified* clips are public, but YouTube's player gave no clear answer, "
+                  "so they may or may not play on the page.", ""]
 
     bad = [r for r in res if r["status"] in BLOCKED or r["status"] == "unknown"]
     for k in ORDER:
@@ -78,11 +78,10 @@ def write_md(report):
         lines += [row(r) for r in rows]
 
     # marked off in plays.json but YouTube now says public and embeddable
-    maybe = [r for r in off if r["status"] in ("ok", "unverified")]
+    maybe = [r for r in off if r["status"] == "ok"]
     if maybe:
-        lines += ["", f"## Marked embed: false, but YouTube now allows other sites ({len(maybe)})", "",
-                  "These may play on the page now (or they're age-restricted, which this check can't always see). "
-                  "The beta tries them anyway and falls back to Open in YouTube.", "",
+        lines += ["", f"## Marked embed: false, but it plays now ({len(maybe)})", "",
+                  "Set \"embed\" to true for these in plays.json (and the spreadsheet) to put them back in the deck.", "",
                   "| Play | Year | Sport | Title | Video | Detail |", "|---|---|---|---|---|---|"]
         lines += [row(r) for r in maybe]
     if not bad and not off:
@@ -109,15 +108,20 @@ def main():
     if args.limit:
         items = items[:args.limit]
 
+    t0 = time.time()
+    played = play_all([p.get("yt") for _, p in items])
+    print(f"The browser player answered for {len(played)} of {len(items)} clips.")
+
     def one(item):
         pid, p = item
-        time.sleep(random.random() * 0.4)   # spread requests out a little
-        status, detail = check_video(p.get("yt") or "", args.country)
+        yt = p.get("yt") or ""
+        if yt not in played:
+            time.sleep(random.random() * 0.4)   # spread requests out a little
+        status, detail = check_video(yt, args.country, played=played.get(yt, {}))
         return {"id": pid, "year": p.get("year"), "sport": p.get("sport", ""), "title": p.get("title", ""),
                 "yt": p.get("yt") or "", "start": p.get("start", 0), "embed": p.get("embed", True) is not False,
                 "status": status, "detail": detail}
 
-    t0 = time.time()
     results = []
     with cf.ThreadPoolExecutor(max_workers=max(1, args.workers)) as ex:
         for n, r in enumerate(ex.map(one, items), 1):
@@ -144,8 +148,9 @@ def main():
     write_md(report)
     print(f"\nChecked {len(results)} clips in {time.time() - t0:.0f}s: " +
           ", ".join(f"{k} {v}" for k, v in sorted(counts.items())))
-    if results and counts.get("unknown", 0) > 0.5 * len(results):
-        print("Most checks got no clear answer from YouTube; the report isn't reliable this run.")
+    unclear = counts.get("unknown", 0) + counts.get("unverified", 0)
+    if results and unclear > 0.5 * len(results):
+        print("::error::Most clips got no clear answer from YouTube, so this report isn't reliable and wasn't saved.")
         sys.exit(2)
 
 
