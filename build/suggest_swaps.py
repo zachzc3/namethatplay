@@ -36,7 +36,7 @@ import unicodedata
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from videocheck import check_video, REASONS  # noqa: E402
+from videocheck import check_video, classify_play, play_all, REASONS  # noqa: E402
 
 REPORT_JSON = os.path.join(HERE, "video-report.json")
 SWAPS_CSV = os.path.join(HERE, "video-swaps.csv")
@@ -159,6 +159,15 @@ def main():
 
     todo = [r for r in report["results"] if needs_swap(r)]
     existing = load_existing()
+
+    # proposals already in the file that turn out not to play get looked up again
+    waiting = [r for r in existing.values() if r.get("new_yt") and (r.get("apply") or "").lower() != "done"]
+    played = play_all([r["new_yt"] for r in waiting])
+    for r in waiting:
+        clear = classify_play(played.get(r["new_yt"]))
+        if clear and clear[0] != "ok":
+            print(f"  {r['id']}: proposed video {r['new_yt']} doesn't play on the page ({clear[1]}), dropped")
+            r.update(new_yt="", new_video_title="", new_channel="", new_length="", new_start="", apply="")
 
     try:
         import yt_dlp

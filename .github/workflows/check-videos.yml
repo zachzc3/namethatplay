@@ -19,7 +19,7 @@ on:
         type: boolean
         default: true
       country:
-        description: "Country to check from (two letters)"
+        description: "Country for the fallback check (two letters)"
         required: false
         default: "US"
       limit:
@@ -45,6 +45,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Get a browser (the check plays each clip in a real YouTube player)
+        run: npm install --no-save playwright@1 && npx playwright install --with-deps chromium
       - name: Check every clip
         env:
           COUNTRY: ${{ github.event.inputs.country || 'US' }}

@@ -33,6 +33,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Get a browser (each new clip is tried in a real YouTube player)
+        run: npm install --no-save playwright@1 && npx playwright install --with-deps chromium
       - name: Apply swaps
         env:
           WHICH: ${{ github.event.inputs.which }}

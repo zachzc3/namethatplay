@@ -1,10 +1,11 @@
 {
- "checked": "2026-12-17 19:31 UTC",
+ "checked": "2026-12-24 17:18 UTC",
  "country": "US",
  "total": 671,
  "counts": {
-  "unverified": 641,
-  "embed_off": 30
+  "ok": 543,
+  "embed_off": 123,
+  "age": 5
  },
  "partial": false,
  "results": [
@@ -16,8 +17,8 @@
    "yt": "qe4TWiHMHK0",
    "start": 1,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p002",
@@ -27,8 +28,8 @@
    "yt": "HNLam4RAbg8",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p003",
@@ -38,8 +39,8 @@
    "yt": "FtkU3apSMHw",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p004",
@@ -49,8 +50,8 @@
    "yt": "hkVXTY9m__Q",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p006",
@@ -60,8 +61,8 @@
    "yt": "DEYlnNmbaBk",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p007",
@@ -71,8 +72,8 @@
    "yt": "oAqTTMv714w",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p008",
@@ -82,8 +83,8 @@
    "yt": "DiacXTCj4Tk",
    "start": 6,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p009",
@@ -93,8 +94,8 @@
    "yt": "1dyoTkX7Ypc",
    "start": 4,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p010",
@@ -104,8 +105,8 @@
    "yt": "r8PlUqzTRRg",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p011",
@@ -115,8 +116,8 @@
    "yt": "H1l5aTUK228",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p013",
@@ -126,8 +127,8 @@
    "yt": "JZEIMQ42-oU",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p014",
@@ -137,8 +138,8 @@
    "yt": "0BIn3b7dWVw",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p015",
@@ -148,8 +149,8 @@
    "yt": "vfCMtaNiMDM",
    "start": 96,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p016",
@@ -159,8 +160,8 @@
    "yt": "qqB3yi8MVbQ",
    "start": 7863,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p017",
@@ -170,8 +171,8 @@
    "yt": "k8xKLnO4hOs",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p018",
@@ -181,8 +182,8 @@
    "yt": "2r0kr4drZ6k",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p019",
@@ -192,8 +193,8 @@
    "yt": "s_j315H7YvM",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p020",
@@ -203,8 +204,8 @@
    "yt": "DdjuJh7kNNc",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p021",
@@ -214,8 +215,8 @@
    "yt": "QjqYThEVoSQ",
    "start": 34,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p022",
@@ -225,8 +226,8 @@
    "yt": "jVHndc9KBto",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p023",
@@ -236,8 +237,8 @@
    "yt": "Kd2uBWthh8M",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p024",
@@ -247,8 +248,8 @@
    "yt": "GaOiRntywrk",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p025",
@@ -258,8 +259,8 @@
    "yt": "lekcTvu_k_4",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p026",
@@ -269,8 +270,8 @@
    "yt": "EPYz8LMhfYg",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p027",
@@ -280,8 +281,8 @@
    "yt": "n4P3n2TCgEE",
    "start": 41,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p028",
@@ -291,8 +292,8 @@
    "yt": "m85dDaEjwsw",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p029",
@@ -302,8 +303,8 @@
    "yt": "tAleUKVZCD8",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p031",
@@ -313,8 +314,8 @@
    "yt": "vRw-mN-fiAk",
    "start": 69,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p032",
@@ -324,8 +325,8 @@
    "yt": "CyGDoKiJIm0",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p033",
@@ -335,8 +336,8 @@
    "yt": "dOF4AI5ugb0",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p034",
@@ -346,8 +347,8 @@
    "yt": "VxXWIZULgyw",
    "start": 2,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p035",
@@ -357,8 +358,8 @@
    "yt": "4m2YT-PIkEc",
    "start": 8,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p036",
@@ -368,8 +369,8 @@
    "yt": "feezbQ9BJwc",
    "start": 1412,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p037",
@@ -379,8 +380,8 @@
    "yt": "gcRRFy_8Gzw",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p038",
@@ -390,8 +391,8 @@
    "yt": "xDWwhvVi29Y",
    "start": 147,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p039",
@@ -401,8 +402,8 @@
    "yt": "3n0G2Ls1Z-A",
    "start": 4,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p040",
@@ -412,8 +413,8 @@
    "yt": "LZNTzxVNv24",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p041",
@@ -423,8 +424,8 @@
    "yt": "GW-T1DsWkjQ",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p042",
@@ -434,8 +435,8 @@
    "yt": "N1lIy6dzEwg",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p043",
@@ -445,8 +446,8 @@
    "yt": "5Y1SeAjv5ao",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p044",
@@ -456,8 +457,8 @@
    "yt": "0tl7xW4Oxo0",
    "start": 76,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p045",
@@ -467,8 +468,8 @@
    "yt": "q7-komLkBsI",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p046",
@@ -478,8 +479,8 @@
    "yt": "v20cGIPVFQY",
    "start": 158,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p047",
@@ -489,8 +490,8 @@
    "yt": "XtsfJgOlMjc",
    "start": 83,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p049",
@@ -500,8 +501,8 @@
    "yt": "hHYVRI5sMco",
    "start": 14,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p050",
@@ -511,8 +512,8 @@
    "yt": "uZDbhkX2t9A",
    "start": 209,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p051",
@@ -522,8 +523,8 @@
    "yt": "NWCRu-yVEFU",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p052",
@@ -533,8 +534,8 @@
    "yt": "wDTLOmeW_38",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p053",
@@ -544,8 +545,8 @@
    "yt": "b5lyICNIOrg",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p054",
@@ -555,8 +556,8 @@
    "yt": "I_WsJZv8XLo",
    "start": 268,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p057",
@@ -566,8 +567,8 @@
    "yt": "aJ6itnbs7Yg",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p058",
@@ -577,8 +578,8 @@
    "yt": "b81a39Q43PY",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p059",
@@ -588,8 +589,8 @@
    "yt": "84n4yI9asYQ",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p060",
@@ -599,8 +600,8 @@
    "yt": "OyonwHpzy0A",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p061",
@@ -610,8 +611,8 @@
    "yt": "lg5O8nrrI3w",
    "start": 4,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p062",
@@ -621,8 +622,8 @@
    "yt": "lPcFeaLLltY",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p063",
@@ -632,8 +633,8 @@
    "yt": "U_gmZn9YlXs",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p066",
@@ -643,8 +644,8 @@
    "yt": "gnlWgqfB-Vs",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p067",
@@ -654,8 +655,8 @@
    "yt": "bu0aTFCE1Zc",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p068",
@@ -665,8 +666,8 @@
    "yt": "DO6qIg7aInw",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p069",
@@ -676,8 +677,8 @@
    "yt": "tGq7VcaHoqo",
    "start": 20,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p070",
@@ -687,8 +688,8 @@
    "yt": "7XOL8o-3TZ8",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p071",
@@ -698,8 +699,8 @@
    "yt": "mfebpLfAt8g",
    "start": 5,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p072",
@@ -709,8 +710,8 @@
    "yt": "PpGRoBw59ms",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p073",
@@ -720,8 +721,8 @@
    "yt": "UOue5GrL5pg",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p074",
@@ -731,8 +732,8 @@
    "yt": "rGfDRlEDs34",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p075",
@@ -742,8 +743,8 @@
    "yt": "HSTMFcUg67Y",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p076",
@@ -753,8 +754,8 @@
    "yt": "gbEHAsZxRYo",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p077",
@@ -764,8 +765,8 @@
    "yt": "pIRgXCB_sQE",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p079",
@@ -775,8 +776,8 @@
    "yt": "KNCSij0hUp8",
    "start": 29,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p080",
@@ -786,8 +787,8 @@
    "yt": "K06R3Te4HAc",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p081",
@@ -797,8 +798,8 @@
    "yt": "_XEp_ElQThU",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p082",
@@ -808,8 +809,8 @@
    "yt": "Sya66z4mCiA",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p083",
@@ -819,8 +820,8 @@
    "yt": "q3ykWbu2Gl0",
    "start": 2,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p084",
@@ -830,8 +831,8 @@
    "yt": "Y5M1aR5pCgA",
    "start": 4,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p085",
@@ -841,8 +842,8 @@
    "yt": "fIOAXOpiHJo",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p086",
@@ -852,8 +853,8 @@
    "yt": "Ua5B6Zpga7c",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p087",
@@ -863,8 +864,8 @@
    "yt": "L4PB0XoLbm8",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p088",
@@ -874,8 +875,8 @@
    "yt": "vyt1xEvqqow",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p091",
@@ -885,8 +886,8 @@
    "yt": "jSAGDr4kmf0",
    "start": 944,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p092",
@@ -896,8 +897,8 @@
    "yt": "iCxdiHOd8sU",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p093",
@@ -907,8 +908,8 @@
    "yt": "-o1YnMQG6pY",
    "start": 182,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p094",
@@ -918,8 +919,8 @@
    "yt": "-ccNkksrfls",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p095",
@@ -929,8 +930,8 @@
    "yt": "1wVho3I0NtU",
    "start": 20,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p096",
@@ -940,8 +941,8 @@
    "yt": "fwJIeoH9u1k",
    "start": 6439,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p097",
@@ -951,8 +952,8 @@
    "yt": "7ujwjqIldwU",
    "start": 251,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p098",
@@ -962,8 +963,8 @@
    "yt": "5nUrLHRrVOg",
    "start": 416,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p099",
@@ -973,8 +974,8 @@
    "yt": "saOJL6m70G0",
    "start": 695,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p101",
@@ -984,8 +985,8 @@
    "yt": "v1k62_1g7b0",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p102",
@@ -995,8 +996,8 @@
    "yt": "j1Du029dnpM",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p103",
@@ -1006,8 +1007,8 @@
    "yt": "lUgCALCDAws",
    "start": 15,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p104",
@@ -1017,8 +1018,8 @@
    "yt": "Frtft0LUMiE",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p106",
@@ -1028,8 +1029,8 @@
    "yt": "rzQAC8kPJxo",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p107",
@@ -1039,8 +1040,8 @@
    "yt": "M1aWFW8bOpo",
    "start": 29,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p109",
@@ -1050,8 +1051,8 @@
    "yt": "Y3cWsOOoiAs",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p110",
@@ -1061,8 +1062,8 @@
    "yt": "ftDnsxLAfaM",
    "start": 8,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p111",
@@ -1072,8 +1073,8 @@
    "yt": "8i8DbrXtubg",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p112",
@@ -1083,8 +1084,8 @@
    "yt": "qSRC-posIQw",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p113",
@@ -1094,8 +1095,8 @@
    "yt": "fMBsI_Uow_Q",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p114",
@@ -1105,8 +1106,8 @@
    "yt": "0toCMwEBwLo",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p115",
@@ -1116,8 +1117,8 @@
    "yt": "_cTbpWYUC00",
    "start": 10553,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p116",
@@ -1127,8 +1128,8 @@
    "yt": "KqxmYfMU2C8",
    "start": 17,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p118",
@@ -1138,8 +1139,8 @@
    "yt": "dc-9GbuLA2I",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p119",
@@ -1149,8 +1150,8 @@
    "yt": "a0TKEofio7w",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p120",
@@ -1160,8 +1161,8 @@
    "yt": "aAZK5PpOZOQ",
    "start": 58,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p121",
@@ -1171,8 +1172,8 @@
    "yt": "ZTPAUi0nFIs",
    "start": 12418,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p122",
@@ -1182,8 +1183,8 @@
    "yt": "_ht4tDHfQn4",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p123",
@@ -1193,8 +1194,8 @@
    "yt": "8s_0zqK1hJ8",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p124",
@@ -1204,8 +1205,8 @@
    "yt": "ukpekodCQ-U",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p125",
@@ -1215,8 +1216,8 @@
    "yt": "t0hK1wyrrAU",
    "start": 5,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p126",
@@ -1226,8 +1227,8 @@
    "yt": "TZynr1TNV_g",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p127",
@@ -1237,8 +1238,8 @@
    "yt": "ke1yRrJO6NI",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p128",
@@ -1248,8 +1249,8 @@
    "yt": "su0NGYMaYgM",
    "start": 307,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p129",
@@ -1259,8 +1260,8 @@
    "yt": "BnW6np_40A4",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p130",
@@ -1270,8 +1271,8 @@
    "yt": "6GA6AhOvjWc",
    "start": 120,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p131",
@@ -1281,8 +1282,8 @@
    "yt": "YnzPNDHXjX8",
    "start": 833,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p132",
@@ -1292,8 +1293,8 @@
    "yt": "vCk1UY5Afus",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p133",
@@ -1303,8 +1304,8 @@
    "yt": "ZQJT8q0MMwQ",
    "start": 273,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p134",
@@ -1314,8 +1315,8 @@
    "yt": "GVRNJnJt6hk",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p135",
@@ -1325,8 +1326,8 @@
    "yt": "HjUO7CTAebE",
    "start": 89,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p136",
@@ -1336,8 +1337,8 @@
    "yt": "-qDpahnGE8U",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p137",
@@ -1347,8 +1348,8 @@
    "yt": "Ir0-t5Yfq-Y",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p138",
@@ -1358,8 +1359,8 @@
    "yt": "IP1THTfTh-g",
    "start": 991,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p139",
@@ -1369,8 +1370,8 @@
    "yt": "rRD2IbYFf7o",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p140",
@@ -1380,8 +1381,8 @@
    "yt": "VYjjPIsMDlU",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p141",
@@ -1391,8 +1392,8 @@
    "yt": "RyJ8cnwjYao",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p142",
@@ -1402,8 +1403,8 @@
    "yt": "60kY0_I34zU",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p143",
@@ -1413,8 +1414,8 @@
    "yt": "Og6J5l9jcqQ",
    "start": 3040,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p144",
@@ -1424,8 +1425,8 @@
    "yt": "yrboO72eJKg",
    "start": 209,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p145",
@@ -1435,8 +1436,8 @@
    "yt": "WitZDHIIWL4",
    "start": 377,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p147",
@@ -1446,8 +1447,8 @@
    "yt": "PilAosY41eA",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p149",
@@ -1457,8 +1458,8 @@
    "yt": "I4im74IJ-rM",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p150",
@@ -1468,8 +1469,8 @@
    "yt": "aiJxgcka7BA",
    "start": 40,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p151",
@@ -1479,8 +1480,8 @@
    "yt": "UqGFFEc6Bng",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p152",
@@ -1490,8 +1491,8 @@
    "yt": "4lL54S8Ww6A",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p153",
@@ -1501,8 +1502,8 @@
    "yt": "VIZB9O24BEE",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p154",
@@ -1512,8 +1513,8 @@
    "yt": "s-11R0f7I0g",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p155",
@@ -1523,8 +1524,8 @@
    "yt": "-F5HwiGm7lg",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p156",
@@ -1534,8 +1535,8 @@
    "yt": "TDYBQ9-FrLw",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p157",
@@ -1545,8 +1546,8 @@
    "yt": "iIbcjlzqZJU",
    "start": 10237,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p158",
@@ -1556,8 +1557,8 @@
    "yt": "EoebUFaZViY",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p159",
@@ -1567,8 +1568,8 @@
    "yt": "voUMQrLy_uY",
    "start": 4,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p160",
@@ -1578,8 +1579,8 @@
    "yt": "UiJidSIUpk8",
    "start": 129,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p161",
@@ -1589,8 +1590,8 @@
    "yt": "XJ4qF0QkcT4",
    "start": 2,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p162",
@@ -1600,8 +1601,8 @@
    "yt": "lw8Hopu3Kuc",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p163",
@@ -1611,8 +1612,8 @@
    "yt": "8pdHAGjKt2w",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p164",
@@ -1622,8 +1623,8 @@
    "yt": "58ncJj4L2jw",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p165",
@@ -1633,8 +1634,8 @@
    "yt": "UyfarxKyTAI",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p166",
@@ -1644,8 +1645,8 @@
    "yt": "02mhqOF0oi8",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p167",
@@ -1655,8 +1656,8 @@
    "yt": "6eOCxIPkvb8",
    "start": 32,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p168",
@@ -1666,8 +1667,8 @@
    "yt": "xCZ0WPoGE-g",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p169",
@@ -1677,8 +1678,8 @@
    "yt": "XLXyn1PBFd4",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p170",
@@ -1688,8 +1689,8 @@
    "yt": "dM5z_sCHNQw",
    "start": 11,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p171",
@@ -1699,8 +1700,8 @@
    "yt": "JWv-Q8Nzqz0",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p172",
@@ -1710,8 +1711,8 @@
    "yt": "raKOes8GZAA",
    "start": 121,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p173",
@@ -1721,8 +1722,8 @@
    "yt": "DfLWeP6XnFg",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p174",
@@ -1733,7 +1734,7 @@
    "start": 109,
    "embed": false,
    "status": "embed_off",
-   "detail": "oEmbed 401"
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p175",
@@ -1743,8 +1744,8 @@
    "yt": "80wMMFAcweQ",
    "start": 3,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p176",
@@ -1754,8 +1755,8 @@
    "yt": "cqUjo_rOxYc",
    "start": 78,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p177",
@@ -1765,8 +1766,8 @@
    "yt": "W7_NCGWvOcI",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p178",
@@ -1776,8 +1777,8 @@
    "yt": "WgQVnQ8_C0E",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p179",
@@ -1787,8 +1788,8 @@
    "yt": "YVNlvnsQ828",
    "start": 7,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p180",
@@ -1798,8 +1799,8 @@
    "yt": "G_fM3OIbua4",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p181",
@@ -1809,8 +1810,8 @@
    "yt": "cmsC1bVtbx4",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p182",
@@ -1820,8 +1821,8 @@
    "yt": "jYjhaTG49Ws",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "age",
+   "detail": "player error 150: Sorry, this content is age-restricted"
   },
   {
    "id": "p183",
@@ -1831,8 +1832,8 @@
    "yt": "t2ufOethOv8",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p184",
@@ -1842,8 +1843,8 @@
    "yt": "YIzrYcgfOH4",
    "start": 147,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p185",
@@ -1853,8 +1854,8 @@
    "yt": "zKPMVex-UKk",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p186",
@@ -1864,8 +1865,8 @@
    "yt": "2FR5c8p1GCI",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p187",
@@ -1875,8 +1876,8 @@
    "yt": "CHsdu7dOT0o",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p188",
@@ -1886,8 +1887,8 @@
    "yt": "O_F3KyllNdg",
    "start": 59,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p189",
@@ -1897,8 +1898,8 @@
    "yt": "U3qpzl3YYeM",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p190",
@@ -1908,8 +1909,8 @@
    "yt": "KLV7xZPwvM0",
    "start": 131,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p191",
@@ -1919,8 +1920,8 @@
    "yt": "MlzL6bT1C2U",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p192",
@@ -1930,8 +1931,8 @@
    "yt": "zWsEuczNj48",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p193",
@@ -1941,8 +1942,8 @@
    "yt": "XsZkCFoqSBs",
    "start": 8,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p194",
@@ -1952,8 +1953,8 @@
    "yt": "2TiO-6VmDRk",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p195",
@@ -1963,8 +1964,8 @@
    "yt": "fXa8j_xbv80",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p196",
@@ -1974,8 +1975,8 @@
    "yt": "o7eXlLooPHE",
    "start": 6797,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p197",
@@ -1985,8 +1986,8 @@
    "yt": "oTgaI5QbNLc",
    "start": 370,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p198",
@@ -1996,8 +1997,8 @@
    "yt": "MNr0gR_UdPA",
    "start": 80,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p199",
@@ -2007,8 +2008,8 @@
    "yt": "Q87TbZgYZuc",
    "start": 77,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p200",
@@ -2018,8 +2019,8 @@
    "yt": "arW_Rnh41cE",
    "start": 318,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p201",
@@ -2029,8 +2030,8 @@
    "yt": "Taw0BloL8ns",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p202",
@@ -2040,8 +2041,8 @@
    "yt": "CSOFz2XRJbs",
    "start": 5063,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p203",
@@ -2051,8 +2052,8 @@
    "yt": "0PoJ5el9Oug",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p204",
@@ -2062,8 +2063,8 @@
    "yt": "gne8XzwEqTY",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p205",
@@ -2073,8 +2074,8 @@
    "yt": "Hx0tlnRXa-0",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p206",
@@ -2084,8 +2085,8 @@
    "yt": "H8BSSCnSYds",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p207",
@@ -2095,8 +2096,8 @@
    "yt": "sKhIDYJdsQY",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p208",
@@ -2106,8 +2107,8 @@
    "yt": "NA9M5G_KPe8",
    "start": 145,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p209",
@@ -2117,8 +2118,8 @@
    "yt": "DhmL3zUWuBw",
    "start": 153,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p210",
@@ -2129,7 +2130,7 @@
    "start": 68,
    "embed": false,
    "status": "embed_off",
-   "detail": "oEmbed 401"
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p211",
@@ -2139,8 +2140,8 @@
    "yt": "r0ZePJy_nZw",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "age",
+   "detail": "player error 150: Sorry, this content is age-restricted"
   },
   {
    "id": "p212",
@@ -2150,8 +2151,8 @@
    "yt": "ypoR-dblkgk",
    "start": 42,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p213",
@@ -2161,8 +2162,8 @@
    "yt": "k_uZeCymShQ",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p214",
@@ -2172,8 +2173,8 @@
    "yt": "oVT3-wbL8HU",
    "start": 678,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p215",
@@ -2183,8 +2184,8 @@
    "yt": "QNTWUPsPrJ8",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p216",
@@ -2194,8 +2195,8 @@
    "yt": "yJGjNsEiqbU",
    "start": 182,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p217",
@@ -2205,8 +2206,8 @@
    "yt": "q37HY5nYxaQ",
    "start": 1148,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p218",
@@ -2216,8 +2217,8 @@
    "yt": "3emK-oy0LyQ",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p219",
@@ -2227,8 +2228,8 @@
    "yt": "nZ-IGlZKECI",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p220",
@@ -2238,8 +2239,8 @@
    "yt": "oOJYXj_ugv8",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p221",
@@ -2249,8 +2250,8 @@
    "yt": "hQhH6yZ8lxw",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p222",
@@ -2260,8 +2261,8 @@
    "yt": "meyHJMjJE_8",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p223",
@@ -2271,8 +2272,8 @@
    "yt": "zosM9cKCqos",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p224",
@@ -2282,8 +2283,8 @@
    "yt": "P5qW27Xj7EU",
    "start": 3,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p225",
@@ -2293,8 +2294,8 @@
    "yt": "V6jWXg6orGQ",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p226",
@@ -2304,8 +2305,8 @@
    "yt": "H9eE7fZSUt8",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p227",
@@ -2315,8 +2316,8 @@
    "yt": "jnhVPnYKY7I",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p228",
@@ -2326,8 +2327,8 @@
    "yt": "TbhFKq5Gl_s",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p229",
@@ -2337,8 +2338,8 @@
    "yt": "WUi4-H6hfw8",
    "start": 85,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p230",
@@ -2348,8 +2349,8 @@
    "yt": "4iEF6JXeZqI",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p231",
@@ -2359,8 +2360,8 @@
    "yt": "RaBkN-Dyx58",
    "start": 15,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p232",
@@ -2370,8 +2371,8 @@
    "yt": "oBYQBSNN0PE",
    "start": 161,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p233",
@@ -2381,8 +2382,8 @@
    "yt": "GGPgOncLpD4",
    "start": 36,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p234",
@@ -2392,8 +2393,8 @@
    "yt": "GNiMxYb2oTA",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p235",
@@ -2403,8 +2404,8 @@
    "yt": "MTbInfhszGA",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p236",
@@ -2414,8 +2415,8 @@
    "yt": "lUVlSwQ9tSU",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p237",
@@ -2425,8 +2426,8 @@
    "yt": "J0PAZ2gwffk",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p238",
@@ -2436,8 +2437,8 @@
    "yt": "lueUJqggXho",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p239",
@@ -2447,8 +2448,8 @@
    "yt": "pl9cPZehbQw",
    "start": 4789,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p240",
@@ -2458,8 +2459,8 @@
    "yt": "SPSC6BxF4Hg",
    "start": 92,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p241",
@@ -2469,8 +2470,8 @@
    "yt": "2j-oYaY-_88",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p242",
@@ -2480,8 +2481,8 @@
    "yt": "48QtSYFyEZo",
    "start": 127,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p243",
@@ -2491,8 +2492,8 @@
    "yt": "y7AJ7m6CxvY",
    "start": 829,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p244",
@@ -2502,8 +2503,8 @@
    "yt": "vq8G81oOHhY",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p245",
@@ -2513,8 +2514,8 @@
    "yt": "CVlHEkh4Jeg",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p246",
@@ -2524,8 +2525,8 @@
    "yt": "MJ9NiKO5Bnk",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p247",
@@ -2535,8 +2536,8 @@
    "yt": "k5VMsSXCwuU",
    "start": 47,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p248",
@@ -2546,8 +2547,8 @@
    "yt": "4IQr069iKJQ",
    "start": 16230,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p249",
@@ -2557,8 +2558,8 @@
    "yt": "rZcP88s3B_M",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p250",
@@ -2568,8 +2569,8 @@
    "yt": "7aBRbEKKA5A",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p251",
@@ -2579,8 +2580,8 @@
    "yt": "4gAeTic_9Bo",
    "start": 125,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p252",
@@ -2590,8 +2591,8 @@
    "yt": "GkuDViOUcG8",
    "start": 1367,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p253",
@@ -2602,7 +2603,7 @@
    "start": 28,
    "embed": false,
    "status": "embed_off",
-   "detail": "oEmbed 401"
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p254",
@@ -2612,8 +2613,8 @@
    "yt": "BF1RGtgAtD4",
    "start": 129,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p255",
@@ -2623,8 +2624,8 @@
    "yt": "h8h4S6osl-E",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p256",
@@ -2634,8 +2635,8 @@
    "yt": "HL-XjMCPfio",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p257",
@@ -2645,8 +2646,8 @@
    "yt": "j9ihJMqZGD0",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p258",
@@ -2656,8 +2657,8 @@
    "yt": "EMEylcp7E7s",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p259",
@@ -2667,8 +2668,8 @@
    "yt": "gu-m2CYHW4Y",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p260",
@@ -2678,8 +2679,8 @@
    "yt": "BeCgVHMhIjc",
    "start": 3,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p261",
@@ -2689,8 +2690,8 @@
    "yt": "xH-4x7f4pDA",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "age",
+   "detail": "player error 150: Sorry, this content is age-restricted"
   },
   {
    "id": "p262",
@@ -2700,8 +2701,8 @@
    "yt": "s4QuUYG6kxI",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p263",
@@ -2711,8 +2712,8 @@
    "yt": "MJe2vGVEyfo",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p264",
@@ -2722,8 +2723,8 @@
    "yt": "DZ0U3qB5kLY",
    "start": 69,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p265",
@@ -2733,8 +2734,8 @@
    "yt": "3ojXHf293M8",
    "start": 114,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p266",
@@ -2744,8 +2745,8 @@
    "yt": "3L0ZeSsghFA",
    "start": 932,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p267",
@@ -2755,8 +2756,8 @@
    "yt": "BZdik09RGJI",
    "start": 76,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p268",
@@ -2766,8 +2767,8 @@
    "yt": "qJJvqyPUArA",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p269",
@@ -2777,8 +2778,8 @@
    "yt": "9mWU2U_ukUc",
    "start": 11622,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p270",
@@ -2788,8 +2789,8 @@
    "yt": "lsEuTYbDRwE",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p271",
@@ -2799,8 +2800,8 @@
    "yt": "zCoeh4zLHs0",
    "start": 462,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p272",
@@ -2810,8 +2811,8 @@
    "yt": "GeiXFtkGp2s",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p273",
@@ -2821,8 +2822,8 @@
    "yt": "FUcDGLHCOi4",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p274",
@@ -2832,8 +2833,8 @@
    "yt": "1wFreZVVuB8",
    "start": 6663,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p275",
@@ -2843,8 +2844,8 @@
    "yt": "5oukZ-fvohc",
    "start": 8,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p276",
@@ -2854,8 +2855,8 @@
    "yt": "1KYiYGVsP2w",
    "start": 116,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p277",
@@ -2865,8 +2866,8 @@
    "yt": "gGHQ6xpnahI",
    "start": 156,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p278",
@@ -2876,8 +2877,8 @@
    "yt": "Z6d-10pjcEE",
    "start": 298,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p279",
@@ -2887,8 +2888,8 @@
    "yt": "aiY9Mz8N5SQ",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p280",
@@ -2898,8 +2899,8 @@
    "yt": "Nlsm0RlC8zI",
    "start": 98,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p281",
@@ -2909,8 +2910,8 @@
    "yt": "5EaEQVKIDGU",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p282",
@@ -2920,8 +2921,8 @@
    "yt": "hIQ8RFv83bw",
    "start": 978,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p283",
@@ -2931,8 +2932,8 @@
    "yt": "9O34BnFu8Kk",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p284",
@@ -2942,8 +2943,8 @@
    "yt": "btsDjmnO3VE",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p285",
@@ -2953,8 +2954,8 @@
    "yt": "6kwo762iABQ",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p286",
@@ -2964,8 +2965,8 @@
    "yt": "kne4nXTBzWs",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p287",
@@ -2975,8 +2976,8 @@
    "yt": "tYpwjB0IzoU",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p288",
@@ -2986,8 +2987,8 @@
    "yt": "CiCa4sKM7-w",
    "start": 138,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p289",
@@ -2997,8 +2998,8 @@
    "yt": "x-IIZOEL2eI",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p290",
@@ -3008,8 +3009,8 @@
    "yt": "cL3vNXIsEPM",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p291",
@@ -3019,8 +3020,8 @@
    "yt": "N9zpDEsqrbs",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p292",
@@ -3030,8 +3031,8 @@
    "yt": "IUyOykaLTSc",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p293",
@@ -3041,8 +3042,8 @@
    "yt": "OlyBEJ60Duc",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p294",
@@ -3052,8 +3053,8 @@
    "yt": "pDvbTrE8VBo",
    "start": 26,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p295",
@@ -3063,8 +3064,8 @@
    "yt": "HSnZz0kBnqs",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p296",
@@ -3074,8 +3075,8 @@
    "yt": "J3iennlf-OA",
    "start": 70,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p297",
@@ -3085,8 +3086,8 @@
    "yt": "bZrWCzMeqmc",
    "start": 278,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p298",
@@ -3096,8 +3097,8 @@
    "yt": "I5ZQSHj1UKk",
    "start": 153,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p299",
@@ -3107,8 +3108,8 @@
    "yt": "f8YEiCAPAbg",
    "start": 1406,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p300",
@@ -3118,8 +3119,8 @@
    "yt": "Ax_U8HmlswA",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p301",
@@ -3129,8 +3130,8 @@
    "yt": "urbvFAAwM2M",
    "start": 36,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p302",
@@ -3140,8 +3141,8 @@
    "yt": "uMugT6TrI_c",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p303",
@@ -3151,8 +3152,8 @@
    "yt": "2TyNw_N3oXo",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p304",
@@ -3162,8 +3163,8 @@
    "yt": "Ny8__taCZqk",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p305",
@@ -3173,8 +3174,8 @@
    "yt": "dgQ1_6Mnt5I",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p306",
@@ -3184,8 +3185,8 @@
    "yt": "3pKsxtzfVbQ",
    "start": 398,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p307",
@@ -3195,8 +3196,8 @@
    "yt": "5VydCkK5o3c",
    "start": 38,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p308",
@@ -3206,8 +3207,8 @@
    "yt": "VcjzomL6GeM",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p309",
@@ -3217,8 +3218,8 @@
    "yt": "3mWHZKYFD9A",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p310",
@@ -3228,8 +3229,8 @@
    "yt": "is4q1L6JiSI",
    "start": 130,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p311",
@@ -3239,8 +3240,8 @@
    "yt": "9gx_CisURrA",
    "start": 417,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p312",
@@ -3251,7 +3252,7 @@
    "start": 0,
    "embed": false,
    "status": "embed_off",
-   "detail": "oEmbed 401"
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p313",
@@ -3261,8 +3262,8 @@
    "yt": "VkvTLOhm-TQ",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p314",
@@ -3272,8 +3273,8 @@
    "yt": "rctOtFOXco8",
    "start": 1405,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p315",
@@ -3283,8 +3284,8 @@
    "yt": "3nbjhpcZ9_g",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p316",
@@ -3294,8 +3295,8 @@
    "yt": "_w0GKLUNyoA",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p317",
@@ -3305,8 +3306,8 @@
    "yt": "PhI2we1Rqvw",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p318",
@@ -3316,8 +3317,8 @@
    "yt": "SWAj2jWUCc0",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p319",
@@ -3328,7 +3329,7 @@
    "start": 305,
    "embed": false,
    "status": "embed_off",
-   "detail": "oEmbed 401"
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p320",
@@ -3338,8 +3339,8 @@
    "yt": "GBMriA6maIU",
    "start": 23,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p321",
@@ -3349,8 +3350,8 @@
    "yt": "GiwqEz50ipY",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p322",
@@ -3360,8 +3361,8 @@
    "yt": "SB00wfyuQjY",
    "start": 331,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p323",
@@ -3371,8 +3372,8 @@
    "yt": "tKumrQB1wRA",
    "start": 66,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p324",
@@ -3382,8 +3383,8 @@
    "yt": "dfCfjT5BH9o",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p325",
@@ -3393,8 +3394,8 @@
    "yt": "Yy4UZbtxxkY",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p326",
@@ -3404,8 +3405,8 @@
    "yt": "b7eZmKWW9s4",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p327",
@@ -3415,8 +3416,8 @@
    "yt": "TyGO0RU7aVk",
    "start": 40089,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p328",
@@ -3426,8 +3427,8 @@
    "yt": "o5QlBHF6ib8",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p329",
@@ -3437,8 +3438,8 @@
    "yt": "l87aWWPojFs",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p330",
@@ -3449,7 +3450,7 @@
    "start": 169,
    "embed": false,
    "status": "embed_off",
-   "detail": "oEmbed 401"
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p331",
@@ -3459,8 +3460,8 @@
    "yt": "8Ju2p-UrBkc",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p332",
@@ -3470,8 +3471,8 @@
    "yt": "713xIUo5AfY",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p333",
@@ -3481,8 +3482,8 @@
    "yt": "rfaf5LYUzq4",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p334",
@@ -3492,8 +3493,8 @@
    "yt": "nt0jAa6alUc",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p335",
@@ -3503,8 +3504,8 @@
    "yt": "2GebYKAlUIQ",
    "start": 7,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p336",
@@ -3514,8 +3515,8 @@
    "yt": "T1vDF0hSfoA",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p337",
@@ -3525,8 +3526,8 @@
    "yt": "899ie2GB4wA",
    "start": 590,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p338",
@@ -3537,7 +3538,7 @@
    "start": 0,
    "embed": false,
    "status": "embed_off",
-   "detail": "oEmbed 401"
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p339",
@@ -3548,7 +3549,7 @@
    "start": 0,
    "embed": false,
    "status": "embed_off",
-   "detail": "oEmbed 401"
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p340",
@@ -3558,8 +3559,8 @@
    "yt": "rR3NhE8fBs8",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p341",
@@ -3569,8 +3570,8 @@
    "yt": "xLfhoD1kiuQ",
    "start": 60,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p342",
@@ -3580,8 +3581,8 @@
    "yt": "xOt9dmkydwM",
    "start": 499,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p343",
@@ -3591,8 +3592,8 @@
    "yt": "HhumwZ66vz4",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p344",
@@ -3602,8 +3603,8 @@
    "yt": "vFgeIfVFl58",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p345",
@@ -3613,8 +3614,8 @@
    "yt": "ftf_LKNRSyQ",
    "start": 79,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p346",
@@ -3624,8 +3625,8 @@
    "yt": "Pe3I8NkR5oQ",
    "start": 617,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p347",
@@ -3635,8 +3636,8 @@
    "yt": "bVTqySCtzVI",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p348",
@@ -3646,8 +3647,8 @@
    "yt": "3WJai4nrJ9c",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p349",
@@ -3658,7 +3659,7 @@
    "start": 0,
    "embed": false,
    "status": "embed_off",
-   "detail": "oEmbed 401"
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p350",
@@ -3668,8 +3669,8 @@
    "yt": "UYaMmU1effM",
    "start": 78,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p351",
@@ -3679,8 +3680,8 @@
    "yt": "FNPmChbMsZQ",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p352",
@@ -3690,8 +3691,8 @@
    "yt": "jZOhnmfWqn8",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p353",
@@ -3701,8 +3702,8 @@
    "yt": "jlIBRkr4Ar4",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p354",
@@ -3713,7 +3714,7 @@
    "start": 51,
    "embed": false,
    "status": "embed_off",
-   "detail": "oEmbed 401"
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p355",
@@ -3723,8 +3724,8 @@
    "yt": "tr6XsZVb-ZE",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p356",
@@ -3734,8 +3735,8 @@
    "yt": "hFZZasMfEMU",
    "start": 27,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p357",
@@ -3745,8 +3746,8 @@
    "yt": "S-h46vxck4g",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p358",
@@ -3756,8 +3757,8 @@
    "yt": "2PYyEDl1bJk",
    "start": 5,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p359",
@@ -3767,8 +3768,8 @@
    "yt": "HJyxzaLNlNw",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p360",
@@ -3778,8 +3779,8 @@
    "yt": "N06hP0LelFM",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p361",
@@ -3789,8 +3790,8 @@
    "yt": "vR7s2m5Z5GA",
    "start": 182,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p362",
@@ -3800,8 +3801,8 @@
    "yt": "Jhz8uZl8rKc",
    "start": 154,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p363",
@@ -3812,7 +3813,7 @@
    "start": 0,
    "embed": false,
    "status": "embed_off",
-   "detail": "oEmbed 401"
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p364",
@@ -3822,8 +3823,8 @@
    "yt": "MUxJXzKY4LE",
    "start": 570,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p365",
@@ -3834,7 +3835,7 @@
    "start": 2,
    "embed": false,
    "status": "embed_off",
-   "detail": "oEmbed 401"
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p366",
@@ -3844,8 +3845,8 @@
    "yt": "C4SVih8Rn5Y",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p367",
@@ -3855,8 +3856,8 @@
    "yt": "BqDZ5EwKenI",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p368",
@@ -3866,8 +3867,8 @@
    "yt": "1f20D9HRiDE",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p369",
@@ -3877,8 +3878,8 @@
    "yt": "1tVdCQaH0vs",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p370",
@@ -3888,8 +3889,8 @@
    "yt": "B8XsmIfQr6o",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p371",
@@ -3899,8 +3900,8 @@
    "yt": "aE4BdIP6bvc",
    "start": 305,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p372",
@@ -3910,8 +3911,8 @@
    "yt": "ffAYByv2pLc",
    "start": 88,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p373",
@@ -3921,8 +3922,8 @@
    "yt": "c_8tB8h_L68",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p374",
@@ -3932,8 +3933,8 @@
    "yt": "zYFNXHQaCBA",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p375",
@@ -3943,8 +3944,8 @@
    "yt": "d1AWMLgjyvk",
    "start": 12053,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p376",
@@ -3954,8 +3955,8 @@
    "yt": "zxbz3DDQzHU",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p377",
@@ -3965,8 +3966,8 @@
    "yt": "uQxp-A5uvkA",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p378",
@@ -3976,8 +3977,8 @@
    "yt": "zaRpzpGIzL4",
    "start": 921,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p379",
@@ -3987,8 +3988,8 @@
    "yt": "U7rPIg7ZNQ8",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p380",
@@ -3998,8 +3999,8 @@
    "yt": "YttPqhXeNhY",
    "start": 2504,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p381",
@@ -4009,8 +4010,8 @@
    "yt": "w0I4Z8priHQ",
    "start": 132,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p382",
@@ -4021,7 +4022,7 @@
    "start": 0,
    "embed": false,
    "status": "embed_off",
-   "detail": "oEmbed 401"
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p383",
@@ -4031,8 +4032,8 @@
    "yt": "9iDmyCZORRM",
    "start": 6077,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p384",
@@ -4042,8 +4043,8 @@
    "yt": "-UdsVO7HaJg",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p385",
@@ -4053,8 +4054,8 @@
    "yt": "z0BzPgi72DA",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p386",
@@ -4064,8 +4065,8 @@
    "yt": "T1hkrGU2pIg",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p387",
@@ -4076,7 +4077,7 @@
    "start": 0,
    "embed": false,
    "status": "embed_off",
-   "detail": "oEmbed 401"
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p388",
@@ -4086,8 +4087,8 @@
    "yt": "uC0VY3EeBnA",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p389",
@@ -4097,8 +4098,8 @@
    "yt": "L7FFJUz0tdo",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p390",
@@ -4108,8 +4109,8 @@
    "yt": "Rx2inwUj_F0",
    "start": 253,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p391",
@@ -4119,8 +4120,8 @@
    "yt": "7MHy3eS43FE",
    "start": 5,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p392",
@@ -4130,8 +4131,8 @@
    "yt": "dWjigSJP0RE",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p393",
@@ -4141,8 +4142,8 @@
    "yt": "Hgade7_mjHc",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p394",
@@ -4152,8 +4153,8 @@
    "yt": "SI9plHtH1eM",
    "start": 185,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p395",
@@ -4163,8 +4164,8 @@
    "yt": "nLN9mEP_T5A",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p396",
@@ -4174,8 +4175,8 @@
    "yt": "RW94mABPEpw",
    "start": 318,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p397",
@@ -4185,8 +4186,8 @@
    "yt": "UmIYanq5gH8",
    "start": 274,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p398",
@@ -4196,8 +4197,8 @@
    "yt": "mfbaOmb23DU",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p399",
@@ -4207,8 +4208,8 @@
    "yt": "-Jmjn_dJt_4",
    "start": 47,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p400",
@@ -4218,8 +4219,8 @@
    "yt": "i1Hwt23Hfjg",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p401",
@@ -4229,8 +4230,8 @@
    "yt": "HOp8w2PgHlM",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p402",
@@ -4240,8 +4241,8 @@
    "yt": "2IVRNumSofg",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p403",
@@ -4252,7 +4253,7 @@
    "start": 0,
    "embed": false,
    "status": "embed_off",
-   "detail": "oEmbed 401"
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p404",
@@ -4262,8 +4263,8 @@
    "yt": "016LXFHpFCk",
    "start": 1175,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p405",
@@ -4273,8 +4274,8 @@
    "yt": "u4WRaHHMu0E",
    "start": 901,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p406",
@@ -4284,8 +4285,8 @@
    "yt": "D-AQC8Bbvhs",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p407",
@@ -4295,8 +4296,8 @@
    "yt": "Libsoyj8Zjw",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p408",
@@ -4306,8 +4307,8 @@
    "yt": "zOCGNVj10XY",
    "start": 210,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p409",
@@ -4317,8 +4318,8 @@
    "yt": "dzRRi2QcSEM",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p410",
@@ -4328,8 +4329,8 @@
    "yt": "YDG3_ewrOWg",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p411",
@@ -4340,7 +4341,7 @@
    "start": 146,
    "embed": false,
    "status": "embed_off",
-   "detail": "oEmbed 401"
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p412",
@@ -4350,8 +4351,8 @@
    "yt": "UqMzAZzVVn8",
    "start": 89,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p413",
@@ -4361,8 +4362,8 @@
    "yt": "snISurWcFo8",
    "start": 3812,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p414",
@@ -4372,8 +4373,8 @@
    "yt": "MDa1u3RONXQ",
    "start": 454,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p415",
@@ -4383,8 +4384,8 @@
    "yt": "hZDbn9P6NqU",
    "start": 131,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p416",
@@ -4394,8 +4395,8 @@
    "yt": "6BSeFs40QOI",
    "start": 40,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p417",
@@ -4405,8 +4406,8 @@
    "yt": "do-tsZ3p9I0",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p418",
@@ -4416,8 +4417,8 @@
    "yt": "6jVdO1Q5xPE",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p419",
@@ -4427,8 +4428,8 @@
    "yt": "GrsEAvRerTg",
    "start": 82,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p420",
@@ -4438,8 +4439,8 @@
    "yt": "uiBrForlj-k",
    "start": 355,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p421",
@@ -4449,8 +4450,8 @@
    "yt": "7s6Fr8cDFrY",
    "start": 12772,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p422",
@@ -4460,8 +4461,8 @@
    "yt": "HttI-vMneRo",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p423",
@@ -4471,8 +4472,8 @@
    "yt": "AkMUXct0kEc",
    "start": 976,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p424",
@@ -4482,8 +4483,8 @@
    "yt": "gqOYkapAYeI",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p425",
@@ -4493,8 +4494,8 @@
    "yt": "xjvZHMod_3E",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p426",
@@ -4504,8 +4505,8 @@
    "yt": "TmVkAQmPqS4",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p427",
@@ -4515,8 +4516,8 @@
    "yt": "ldsAXXuVSSc",
    "start": 526,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p428",
@@ -4526,8 +4527,8 @@
    "yt": "n1knvHCGgUY",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p429",
@@ -4537,8 +4538,8 @@
    "yt": "tY5stQvwkBA",
    "start": 39,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p430",
@@ -4548,8 +4549,8 @@
    "yt": "75iExVNvrWw",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p431",
@@ -4559,8 +4560,8 @@
    "yt": "mnLdAeSXZv0",
    "start": 638,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p432",
@@ -4570,8 +4571,8 @@
    "yt": "Kwu1yIC-ssg",
    "start": 461,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p433",
@@ -4581,8 +4582,8 @@
    "yt": "YP4MR24s-8A",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p434",
@@ -4593,7 +4594,7 @@
    "start": 266,
    "embed": false,
    "status": "embed_off",
-   "detail": "oEmbed 401"
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p435",
@@ -4603,8 +4604,8 @@
    "yt": "vmVkbdSFCaU",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p436",
@@ -4614,8 +4615,8 @@
    "yt": "UVV80kTudSM",
    "start": 599,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p437",
@@ -4625,8 +4626,8 @@
    "yt": "dYZlrfarCIs",
    "start": 881,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p438",
@@ -4636,8 +4637,8 @@
    "yt": "OvL-L7vVo1Q",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p439",
@@ -4647,8 +4648,8 @@
    "yt": "1svb_rpmd8U",
    "start": 471,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p440",
@@ -4658,8 +4659,8 @@
    "yt": "dIRlvkO7aa0",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p441",
@@ -4669,8 +4670,8 @@
    "yt": "reuYu-xjhNg",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p442",
@@ -4680,8 +4681,8 @@
    "yt": "U4bqShvBI44",
    "start": 229,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p443",
@@ -4692,7 +4693,7 @@
    "start": 220,
    "embed": false,
    "status": "embed_off",
-   "detail": "oEmbed 401"
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p444",
@@ -4703,7 +4704,7 @@
    "start": 75,
    "embed": false,
    "status": "embed_off",
-   "detail": "oEmbed 401"
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p445",
@@ -4713,8 +4714,8 @@
    "yt": "MTe12fH2xtQ",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p446",
@@ -4724,8 +4725,8 @@
    "yt": "jOtIpLtwXFo",
    "start": 271,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p447",
@@ -4735,8 +4736,8 @@
    "yt": "LYP91oVyUuU",
    "start": 109,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p448",
@@ -4746,8 +4747,8 @@
    "yt": "L78kHwG770s",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p449",
@@ -4757,8 +4758,8 @@
    "yt": "Zl0X3xqOSqU",
    "start": 342,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p450",
@@ -4768,8 +4769,8 @@
    "yt": "jblL-wh4YmY",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p451",
@@ -4779,8 +4780,8 @@
    "yt": "spLV1gF0fkI",
    "start": 46,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p452",
@@ -4790,8 +4791,8 @@
    "yt": "yF5mHzhRBWE",
    "start": 318,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p453",
@@ -4801,8 +4802,8 @@
    "yt": "MCWJNOfJoSM",
    "start": 347,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p454",
@@ -4812,8 +4813,8 @@
    "yt": "1gxvFLZZWeM",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p455",
@@ -4823,8 +4824,8 @@
    "yt": "puXSnoKM0Eo",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p456",
@@ -4834,8 +4835,8 @@
    "yt": "Qfjqgg5B4U0",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p457",
@@ -4845,8 +4846,8 @@
    "yt": "64WsO9LKE-A",
    "start": 824,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p458",
@@ -4856,8 +4857,8 @@
    "yt": "pORjd5ZkTrs",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p459",
@@ -4867,8 +4868,8 @@
    "yt": "MFARaIVRkT8",
    "start": 582,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p460",
@@ -4878,8 +4879,8 @@
    "yt": "fViPGAIX254",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p461",
@@ -4889,8 +4890,8 @@
    "yt": "arUk2qurfNI",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p462",
@@ -4900,8 +4901,8 @@
    "yt": "A1uSe2l1ENg",
    "start": 15,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p463",
@@ -4911,8 +4912,8 @@
    "yt": "PyutzqfX13A",
    "start": 365,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p464",
@@ -4922,8 +4923,8 @@
    "yt": "0YTf1-DEqHU",
    "start": 131,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p465",
@@ -4933,8 +4934,8 @@
    "yt": "9muVsr3LXAk",
    "start": 494,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p466",
@@ -4945,7 +4946,7 @@
    "start": 0,
    "embed": false,
    "status": "embed_off",
-   "detail": "oEmbed 401"
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p467",
@@ -4956,7 +4957,7 @@
    "start": 25,
    "embed": false,
    "status": "embed_off",
-   "detail": "oEmbed 401"
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p468",
@@ -4966,8 +4967,8 @@
    "yt": "jL4ee1vS-ao",
    "start": 412,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p469",
@@ -4978,7 +4979,7 @@
    "start": 216,
    "embed": false,
    "status": "embed_off",
-   "detail": "oEmbed 401"
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p470",
@@ -4988,8 +4989,8 @@
    "yt": "-jYfC4YYXIw",
    "start": 181,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p471",
@@ -4999,8 +5000,8 @@
    "yt": "jrDacPNWBGA",
    "start": 56,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p472",
@@ -5010,8 +5011,8 @@
    "yt": "eRt-eMZWmm4",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p473",
@@ -5021,8 +5022,8 @@
    "yt": "Aja2KfuoqGA",
    "start": 110,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p474",
@@ -5032,8 +5033,8 @@
    "yt": "6bKoORH2sY4",
    "start": 2,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p475",
@@ -5043,8 +5044,8 @@
    "yt": "-WLMQ1dsIAg",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p476",
@@ -5054,8 +5055,8 @@
    "yt": "BKZ4p_bN_V4",
    "start": 304,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p477",
@@ -5065,8 +5066,8 @@
    "yt": "kpTM-q730Kk",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p478",
@@ -5076,8 +5077,8 @@
    "yt": "k2J9Vnw4M-E",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p479",
@@ -5087,8 +5088,8 @@
    "yt": "dJsBk5LSGsw",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p480",
@@ -5098,8 +5099,8 @@
    "yt": "6TnKvlQ2h7s",
    "start": 60,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p481",
@@ -5109,8 +5110,8 @@
    "yt": "lJKcC0EaUuk",
    "start": 143,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p482",
@@ -5120,8 +5121,8 @@
    "yt": "TrhFR62gf1c",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p483",
@@ -5131,8 +5132,8 @@
    "yt": "SyPrP3gj2Rw",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p484",
@@ -5142,8 +5143,8 @@
    "yt": "VyvavfpEwbI",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p485",
@@ -5153,8 +5154,8 @@
    "yt": "Xu0cy10ZjnA",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p486",
@@ -5164,8 +5165,8 @@
    "yt": "ezbCtS5-0V8",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p487",
@@ -5175,8 +5176,8 @@
    "yt": "V6PuOjVb3N4",
    "start": 443,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p488",
@@ -5186,8 +5187,8 @@
    "yt": "TA0ZVxHRxCM",
    "start": 13,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p489",
@@ -5197,8 +5198,8 @@
    "yt": "EpF-Pg8kN5k",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p490",
@@ -5208,8 +5209,8 @@
    "yt": "9017_xA5tn8",
    "start": 48,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p491",
@@ -5219,8 +5220,8 @@
    "yt": "PhVs14QmJdY",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p492",
@@ -5230,8 +5231,8 @@
    "yt": "Rnpmicc87zI",
    "start": 7,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p493",
@@ -5241,8 +5242,8 @@
    "yt": "fQSxEjF2iVE",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p494",
@@ -5252,8 +5253,8 @@
    "yt": "KRIFsDurWfk",
    "start": 205,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p495",
@@ -5263,8 +5264,8 @@
    "yt": "NlwUFA5Sric",
    "start": 44,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p496",
@@ -5274,8 +5275,8 @@
    "yt": "UuJ50Co7eUY",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p497",
@@ -5285,8 +5286,8 @@
    "yt": "Z7O563TE6aY",
    "start": 28,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p498",
@@ -5296,8 +5297,8 @@
    "yt": "ffJusl-xITY",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p499",
@@ -5307,8 +5308,8 @@
    "yt": "AFpmYE4XOO0",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p500",
@@ -5318,8 +5319,8 @@
    "yt": "5sFyHuYaV9A",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p501",
@@ -5329,8 +5330,8 @@
    "yt": "rdDS8ylet9c",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p502",
@@ -5340,8 +5341,8 @@
    "yt": "NMfBdEV03j8",
    "start": 149,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p503",
@@ -5351,8 +5352,8 @@
    "yt": "FaQB7TdTdPY",
    "start": 484,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p504",
@@ -5362,8 +5363,8 @@
    "yt": "YGqnsvrlmS0",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p505",
@@ -5373,8 +5374,8 @@
    "yt": "FcgNNKJfyU0",
    "start": 178,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p506",
@@ -5384,8 +5385,8 @@
    "yt": "NjGcCI9ByWw",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p507",
@@ -5395,8 +5396,8 @@
    "yt": "qQZPBFI5cc4",
    "start": 18,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p508",
@@ -5406,8 +5407,8 @@
    "yt": "leEE0LD3zPk",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p509",
@@ -5417,8 +5418,8 @@
    "yt": "IPJv9YzozoQ",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p510",
@@ -5428,8 +5429,8 @@
    "yt": "O7SVmwNta_s",
    "start": 129,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p511",
@@ -5439,8 +5440,8 @@
    "yt": "uiz87A3RpEw",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p512",
@@ -5450,8 +5451,8 @@
    "yt": "sOQKRjP3ZJk",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p513",
@@ -5461,8 +5462,8 @@
    "yt": "e6a6lppWZkQ",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p514",
@@ -5472,8 +5473,8 @@
    "yt": "yTY04Bon48U",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p515",
@@ -5483,8 +5484,8 @@
    "yt": "nBCS-Tc_dgQ",
    "start": 4496,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p516",
@@ -5494,8 +5495,8 @@
    "yt": "caIHp2WYn4c",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p517",
@@ -5505,8 +5506,8 @@
    "yt": "crG-q5w9EBA",
    "start": 164,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p518",
@@ -5516,8 +5517,8 @@
    "yt": "2JYx-_eXQa4",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p519",
@@ -5528,7 +5529,7 @@
    "start": 0,
    "embed": false,
    "status": "embed_off",
-   "detail": "oEmbed 401"
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p520",
@@ -5538,8 +5539,8 @@
    "yt": "-YSvHFNUUU8",
    "start": 6,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p521",
@@ -5549,8 +5550,8 @@
    "yt": "dqJ0E-4sfXM",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p522",
@@ -5560,8 +5561,8 @@
    "yt": "3rRerS2UawA",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p523",
@@ -5571,8 +5572,8 @@
    "yt": "aTyYNAuID7Q",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p524",
@@ -5582,8 +5583,8 @@
    "yt": "bV0YvPnmZsU",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p525",
@@ -5593,8 +5594,8 @@
    "yt": "RUM2p7M9tYs",
    "start": 51,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p526",
@@ -5604,8 +5605,8 @@
    "yt": "xkpnKA7qR18",
    "start": 10,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p527",
@@ -5615,8 +5616,8 @@
    "yt": "WpK7QUG3cbE",
    "start": 139,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p528",
@@ -5626,8 +5627,8 @@
    "yt": "tRnJRQmVMTg",
    "start": 802,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p529",
@@ -5637,8 +5638,8 @@
    "yt": "4rp2aLQl7vg",
    "start": 94,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p530",
@@ -5648,8 +5649,8 @@
    "yt": "8KbNmJQllmg",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p531",
@@ -5659,8 +5660,8 @@
    "yt": "sOaOxFbMljI",
    "start": 906,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p532",
@@ -5670,8 +5671,8 @@
    "yt": "FMiMzq0YTwc",
    "start": 62,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p533",
@@ -5681,8 +5682,8 @@
    "yt": "yjIrvVOlzOk",
    "start": 27,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p534",
@@ -5692,8 +5693,8 @@
    "yt": "n2Kii2xUHa0",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p535",
@@ -5703,8 +5704,8 @@
    "yt": "PLWYnTFz9PE",
    "start": 20,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p536",
@@ -5714,8 +5715,8 @@
    "yt": "oNEfN2R4oRc",
    "start": 4040,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p537",
@@ -5725,8 +5726,8 @@
    "yt": "pGzmZde6Pgc",
    "start": 63,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p538",
@@ -5736,8 +5737,8 @@
    "yt": "D5mRv3xGY80",
    "start": 175,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p539",
@@ -5747,8 +5748,8 @@
    "yt": "Lg2uQ1uoBJU",
    "start": 5,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p540",
@@ -5758,8 +5759,8 @@
    "yt": "ZtHqbo6J-p0",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p541",
@@ -5769,8 +5770,8 @@
    "yt": "9MiwQO-qhpc",
    "start": 613,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p542",
@@ -5780,8 +5781,8 @@
    "yt": "F2Nh8irpaFQ",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "age",
+   "detail": "player error 150: Sorry, this content is age-restricted"
   },
   {
    "id": "p543",
@@ -5791,8 +5792,8 @@
    "yt": "JDKRNlzUDCE",
    "start": 144,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p544",
@@ -5802,8 +5803,8 @@
    "yt": "7qrVQwjieac",
    "start": 26,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p545",
@@ -5813,8 +5814,8 @@
    "yt": "_IsdTgMfh1s",
    "start": 2085,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p546",
@@ -5824,8 +5825,8 @@
    "yt": "gTCAhLPpXjo",
    "start": 800,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p547",
@@ -5835,8 +5836,8 @@
    "yt": "mMnynoBGdo0",
    "start": 675,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p548",
@@ -5846,8 +5847,8 @@
    "yt": "ua4Rg7wjuyc",
    "start": 118,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p549",
@@ -5857,8 +5858,8 @@
    "yt": "Ci_ychn7ga0",
    "start": 159,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p550",
@@ -5868,8 +5869,8 @@
    "yt": "y3V6hfAUU9g",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p551",
@@ -5879,8 +5880,8 @@
    "yt": "DS_ZNHPsmaI",
    "start": 93,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p552",
@@ -5890,8 +5891,8 @@
    "yt": "h3iLEYHvex4",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p553",
@@ -5901,8 +5902,8 @@
    "yt": "HMm5NtXLVDY",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p554",
@@ -5912,8 +5913,8 @@
    "yt": "LhcyGIS12ns",
    "start": 3,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p555",
@@ -5923,8 +5924,8 @@
    "yt": "asziWjSFdfg",
    "start": 5219,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p556",
@@ -5934,8 +5935,8 @@
    "yt": "zNSPHx9S-wM",
    "start": 23,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p557",
@@ -5945,8 +5946,8 @@
    "yt": "dH0NURiktuA",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p558",
@@ -5956,8 +5957,8 @@
    "yt": "qZV9UWY5wwY",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p559",
@@ -5967,8 +5968,8 @@
    "yt": "RM_5tJncHww",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p560",
@@ -5979,7 +5980,7 @@
    "start": 0,
    "embed": false,
    "status": "embed_off",
-   "detail": "oEmbed 401"
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p561",
@@ -5989,8 +5990,8 @@
    "yt": "VfhFW18uhBE",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p562",
@@ -6000,8 +6001,8 @@
    "yt": "UlOSfRkOiv8",
    "start": 558,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p563",
@@ -6011,8 +6012,8 @@
    "yt": "xe-qakPqNCc",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p564",
@@ -6022,8 +6023,8 @@
    "yt": "-eBLz8ZsUTY",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p565",
@@ -6033,8 +6034,8 @@
    "yt": "oCu5rO2ETvs",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "age",
+   "detail": "player error 150: Sorry, this content is age-restricted"
   },
   {
    "id": "p566",
@@ -6044,8 +6045,8 @@
    "yt": "v31gYAWA7Vg",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p567",
@@ -6055,8 +6056,8 @@
    "yt": "eMbVFl1dxVM",
    "start": 628,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p568",
@@ -6066,8 +6067,8 @@
    "yt": "x7DTNEa2E7w",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p569",
@@ -6077,8 +6078,8 @@
    "yt": "BER_-PP1nbM",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p570",
@@ -6088,8 +6089,8 @@
    "yt": "jOOiMcMlnI8",
    "start": 1845,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p571",
@@ -6099,8 +6100,8 @@
    "yt": "8SiydPdJY0Q",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p572",
@@ -6110,8 +6111,8 @@
    "yt": "oO4e5a2FEtM",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p573",
@@ -6121,8 +6122,8 @@
    "yt": "mOk36_I2Pho",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p574",
@@ -6132,8 +6133,8 @@
    "yt": "iA3CqVZrFZs",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p575",
@@ -6143,8 +6144,8 @@
    "yt": "nWfmFK3lsag",
    "start": 42,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p576",
@@ -6154,8 +6155,8 @@
    "yt": "VrmJq8XFwkA",
    "start": 4,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p577",
@@ -6165,8 +6166,8 @@
    "yt": "86d54qn5_dc",
    "start": 413,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p578",
@@ -6176,8 +6177,8 @@
    "yt": "-z950ovP7N4",
    "start": 87,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p579",
@@ -6187,8 +6188,8 @@
    "yt": "fzWGnA4Ll-0",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p580",
@@ -6198,8 +6199,8 @@
    "yt": "rRdWHhWUbp4",
    "start": 19,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p581",
@@ -6209,8 +6210,8 @@
    "yt": "enkfX2-uhYE",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p582",
@@ -6220,8 +6221,8 @@
    "yt": "sJRXlCeAXPY",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p583",
@@ -6231,8 +6232,8 @@
    "yt": "hbr1hNp-nI4",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p584",
@@ -6242,8 +6243,8 @@
    "yt": "3ZjNDvuMxzc",
    "start": 130,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p585",
@@ -6253,8 +6254,8 @@
    "yt": "j7B7HA-1hu4",
    "start": 54,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p586",
@@ -6264,8 +6265,8 @@
    "yt": "wvwiC_-wIew",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p587",
@@ -6275,8 +6276,8 @@
    "yt": "VYJStJ9p_T0",
    "start": 4,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p588",
@@ -6286,8 +6287,8 @@
    "yt": "q24w0OaXfa0",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p589",
@@ -6297,8 +6298,8 @@
    "yt": "0zuQo8rCRiM",
    "start": 290,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p590",
@@ -6308,8 +6309,8 @@
    "yt": "mFfiPLazt1w",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p591",
@@ -6319,8 +6320,8 @@
    "yt": "RfWrClt7M2I",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p592",
@@ -6330,8 +6331,8 @@
    "yt": "eB9wi_zvMdM",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p593",
@@ -6341,8 +6342,8 @@
    "yt": "OQMOYb20yjk",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p594",
@@ -6352,8 +6353,8 @@
    "yt": "Lk3l_L-VJ3w",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p595",
@@ -6363,8 +6364,8 @@
    "yt": "9yeFak3D7MU",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p596",
@@ -6374,8 +6375,8 @@
    "yt": "7YVKjsbyH-s",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p597",
@@ -6385,8 +6386,8 @@
    "yt": "gEQgHW_3vOQ",
    "start": 23,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p598",
@@ -6396,8 +6397,8 @@
    "yt": "1Z0jaFnft50",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p599",
@@ -6407,8 +6408,8 @@
    "yt": "NS8QCoYfzW8",
    "start": 69,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p600",
@@ -6418,8 +6419,8 @@
    "yt": "OZcsEo2KOAk",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p601",
@@ -6429,8 +6430,8 @@
    "yt": "F8SBJzOEcyU",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p602",
@@ -6440,8 +6441,8 @@
    "yt": "kGtGQQUMDjs",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p603",
@@ -6451,8 +6452,8 @@
    "yt": "TmJkSiIY4kA",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p604",
@@ -6462,8 +6463,8 @@
    "yt": "ORmD_ahH2zE",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p605",
@@ -6473,8 +6474,8 @@
    "yt": "wvInU8m8k-U",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p606",
@@ -6484,8 +6485,8 @@
    "yt": "0K73sMKe_Lk",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p607",
@@ -6495,8 +6496,8 @@
    "yt": "Ih_ovjbwQGk",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p608",
@@ -6507,7 +6508,7 @@
    "start": 0,
    "embed": false,
    "status": "embed_off",
-   "detail": "oEmbed 401"
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p609",
@@ -6517,8 +6518,8 @@
    "yt": "O7f7cpoJz_s",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p610",
@@ -6528,8 +6529,8 @@
    "yt": "co1jpglyrWw",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p611",
@@ -6539,8 +6540,8 @@
    "yt": "ftLUlmZl3yc",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p612",
@@ -6550,8 +6551,8 @@
    "yt": "Kc7HztZS9R4",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p613",
@@ -6561,8 +6562,8 @@
    "yt": "luhIFZE7Y-E",
    "start": 50,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p614",
@@ -6572,8 +6573,8 @@
    "yt": "G6eMBvSiOq0",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p615",
@@ -6584,7 +6585,7 @@
    "start": 0,
    "embed": false,
    "status": "embed_off",
-   "detail": "oEmbed 401"
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p616",
@@ -6594,8 +6595,8 @@
    "yt": "mejFtEY5faU",
    "start": 8,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p617",
@@ -6605,8 +6606,8 @@
    "yt": "r0vVqStvh_8",
    "start": 0,
    "embed": true,
-   "status": "embed_off",
-   "detail": "oEmbed 401"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p618",
@@ -6616,8 +6617,8 @@
    "yt": "GCfDXStrXZs",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p619",
@@ -6627,8 +6628,8 @@
    "yt": "OlBsR1WIT0U",
    "start": 162,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p620",
@@ -6638,8 +6639,8 @@
    "yt": "In3yIwP0NgU",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p621",
@@ -6649,8 +6650,8 @@
    "yt": "MGrfP1UZnjk",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p622",
@@ -6660,8 +6661,8 @@
    "yt": "dtnLZd9unlw",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p623",
@@ -6671,8 +6672,8 @@
    "yt": "zeB5DRnoY64",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p624",
@@ -6682,8 +6683,8 @@
    "yt": "gvBue3otWvE",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p625",
@@ -6693,8 +6694,8 @@
    "yt": "i0ve4xwQIj8",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p626",
@@ -6704,8 +6705,8 @@
    "yt": "VMyXGZC_Bwc",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p627",
@@ -6716,7 +6717,7 @@
    "start": 684,
    "embed": false,
    "status": "embed_off",
-   "detail": "oEmbed 401"
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p628",
@@ -6727,7 +6728,7 @@
    "start": 31,
    "embed": false,
    "status": "embed_off",
-   "detail": "oEmbed 401"
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p629",
@@ -6737,8 +6738,8 @@
    "yt": "6hVcBKxXTXc",
    "start": 53,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p630",
@@ -6748,8 +6749,8 @@
    "yt": "5wreD7QKcrk",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p631",
@@ -6759,8 +6760,8 @@
    "yt": "OouZ1ScKHi8",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p632",
@@ -6770,8 +6771,8 @@
    "yt": "NbDmAPife-s",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p633",
@@ -6781,8 +6782,8 @@
    "yt": "bwQzsMXQ1HE",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p634",
@@ -6792,8 +6793,8 @@
    "yt": "l-AGOvmLvdo",
    "start": 42,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p635",
@@ -6803,8 +6804,8 @@
    "yt": "UXOI3jQDJ3U",
    "start": 19,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p636",
@@ -6814,8 +6815,8 @@
    "yt": "a4mhWyBb5Ow",
    "start": 6,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p637",
@@ -6825,8 +6826,8 @@
    "yt": "L2wpH09cOU4",
    "start": 4,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p638",
@@ -6836,8 +6837,8 @@
    "yt": "xSZxik7CUg8",
    "start": 7,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p639",
@@ -6847,8 +6848,8 @@
    "yt": "fqZi-1YUAEo",
    "start": 1,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p640",
@@ -6858,8 +6859,8 @@
    "yt": "LgMjNN88m5o",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p641",
@@ -6869,8 +6870,8 @@
    "yt": "wQZQADpna9Q",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p642",
@@ -6880,8 +6881,8 @@
    "yt": "DXB4MApF4Lo",
    "start": 12,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p643",
@@ -6891,8 +6892,8 @@
    "yt": "Y6dpZ_ynxhk",
    "start": 61,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p644",
@@ -6902,8 +6903,8 @@
    "yt": "2Bpip0p4k4c",
    "start": 275,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p645",
@@ -6913,8 +6914,8 @@
    "yt": "Vp5eshCqXkc",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p646",
@@ -6924,8 +6925,8 @@
    "yt": "GKRC_JfNFms",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p647",
@@ -6936,7 +6937,7 @@
    "start": 0,
    "embed": false,
    "status": "embed_off",
-   "detail": "oEmbed 401"
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p648",
@@ -6946,8 +6947,8 @@
    "yt": "o8iFSP_S5h8",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p649",
@@ -6957,8 +6958,8 @@
    "yt": "5dmqGg6Ccvw",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p650",
@@ -6968,8 +6969,8 @@
    "yt": "jp88zT0fMMw",
    "start": 47,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p651",
@@ -6979,8 +6980,8 @@
    "yt": "Fh0JVilYrwk",
    "start": 1098,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p652",
@@ -6990,8 +6991,8 @@
    "yt": "h2jjxHOLU0U",
    "start": 220,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p653",
@@ -7001,8 +7002,8 @@
    "yt": "gHPke43iqNg",
    "start": 89,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p654",
@@ -7012,8 +7013,8 @@
    "yt": "tvnkj8sbpVg",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p655",
@@ -7023,8 +7024,8 @@
    "yt": "rSsmuF2O8w0",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p656",
@@ -7034,8 +7035,8 @@
    "yt": "8zFZ5MtcHHw",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p657",
@@ -7045,8 +7046,8 @@
    "yt": "tv8jsRyyJr8",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p658",
@@ -7056,8 +7057,8 @@
    "yt": "YuO5ydSHENI",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p659",
@@ -7067,8 +7068,8 @@
    "yt": "PPnoAcpYU3U",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p660",
@@ -7078,8 +7079,8 @@
    "yt": "vPahIUdK8Xg",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p661",
@@ -7089,8 +7090,8 @@
    "yt": "WDdEwD-E69Y",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p662",
@@ -7100,8 +7101,8 @@
    "yt": "bcwBrnTCaPQ",
    "start": 334,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p663",
@@ -7111,8 +7112,8 @@
    "yt": "yJs9BmsL0GQ",
    "start": 64,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p664",
@@ -7122,8 +7123,8 @@
    "yt": "wmjxigWT1f0",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p665",
@@ -7133,8 +7134,8 @@
    "yt": "KHvXlbwHAXU",
    "start": 6,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p666",
@@ -7144,8 +7145,8 @@
    "yt": "H-zFYjB5Tos",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p667",
@@ -7155,8 +7156,8 @@
    "yt": "UeeE0OY2e-8",
    "start": 175,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p668",
@@ -7166,8 +7167,8 @@
    "yt": "-DFhHfLzuZM",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p669",
@@ -7177,8 +7178,8 @@
    "yt": "LBJPiDYHHU4",
    "start": 541,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p670",
@@ -7188,8 +7189,8 @@
    "yt": "Wi_L-2W-oiw",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p671",
@@ -7199,8 +7200,8 @@
    "yt": "vyHSOvej2W8",
    "start": 45,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p672",
@@ -7210,8 +7211,8 @@
    "yt": "wIYD42DV3Ro",
    "start": 102,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p673",
@@ -7221,8 +7222,8 @@
    "yt": "cjqiq4S9bqA",
    "start": 49,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p674",
@@ -7232,8 +7233,8 @@
    "yt": "DjYzMt5PFHg",
    "start": 5,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p675",
@@ -7243,8 +7244,8 @@
    "yt": "uHpYUS06G_I",
    "start": 47,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p676",
@@ -7254,8 +7255,8 @@
    "yt": "wHh9GJfJiIs",
    "start": 4947,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p677",
@@ -7265,8 +7266,8 @@
    "yt": "rJ9K0ggt_Uk",
    "start": 8295,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p678",
@@ -7276,8 +7277,8 @@
    "yt": "qikq5aVg0Nc",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p679",
@@ -7287,8 +7288,8 @@
    "yt": "fHS7YdY3GDU",
    "start": 1026,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p680",
@@ -7298,8 +7299,8 @@
    "yt": "gjVipGX6ihg",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p681",
@@ -7309,8 +7310,8 @@
    "yt": "2i_Vp0I4L9k",
    "start": 0,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p682",
@@ -7320,8 +7321,8 @@
    "yt": "ITeozxHXzVE",
    "start": 3,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p683",
@@ -7331,8 +7332,8 @@
    "yt": "Yb6QxLx2adk",
    "start": 775,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p684",
@@ -7342,8 +7343,8 @@
    "yt": "1wsYnxEGceU",
    "start": 5118,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p685",
@@ -7353,8 +7354,8 @@
    "yt": "HAfLnP-5oK8",
    "start": 122,
    "embed": true,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "ok",
+   "detail": ""
   },
   {
    "id": "p686",
@@ -7364,8 +7365,8 @@
    "yt": "ED8bh4cYEXM",
    "start": 0,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p687",
@@ -7375,8 +7376,8 @@
    "yt": "uHqddcD8P2I",
    "start": 124,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   },
   {
    "id": "p688",
@@ -7386,8 +7387,8 @@
    "yt": "u1lgLXsO2Ag",
    "start": 1023,
    "embed": false,
-   "status": "unverified",
-   "detail": "This video is unavailable"
+   "status": "embed_off",
+   "detail": "player error 150: Video unavailable"
   }
  ]
 }
