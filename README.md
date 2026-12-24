@@ -68,8 +68,10 @@ title on purpose: `python build/check_deck.py --accept p123`.
 
 The check loads each clip in a real YouTube player in a browser
 (`build/player_check.js`), the way the game does, so "plays on the page" means it
-did. Clips YouTube gives no clear answer for show as *unverified*. If that's more
-than half of them, the run fails and the old report is kept. NFL clips are most of
+did. YouTube often wants a sign-in from GitHub's servers. It still names blocked
+clips there, but the rest show as *unverified*; run the check on your own computer
+to confirm those. If the answers can't be trusted, the run fails and the old report
+is kept. NFL clips are most of
 the problem: 75 of 95 don't play here.
 
 Locally (needs node and `npm install --no-save playwright && npx playwright install chromium`):
