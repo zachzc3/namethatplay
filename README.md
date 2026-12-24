@@ -78,6 +78,14 @@ Locally (needs node and `npm install --no-save playwright && npx playwright inst
 `python build/check_videos.py`, `python build/suggest_swaps.py` (needs
 `pip install yt-dlp`), `python build/apply_swaps.py`.
 
+## Fair play (live page)
+
+- **Swaps:** each player can swap a play for another twice a game (`SWAPS` in
+  index.html). A clip that won't play on the page is swapped for free.
+- **Starting plays** come from the middle half of the picked deck by year.
+- **Equal turns:** the winner is decided when the round ends. Players level at the
+  top play tiebreaker rounds until one is ahead.
+
 ## Live page
 
 Since Dec 11, 2026 the redesign is the live page (`index.html`). The old page

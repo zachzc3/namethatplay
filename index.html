@@ -277,9 +277,10 @@
   // goes among the plays already on it. Right: it joins the timeline and scores a point.
   // Wrong: it's thrown out.
   var MODES = [
-    { key:"timeline", name:"Timeline", icon:"📅", desc:"Watch the play, then place it on your timeline. First to the target wins." }
+    { key:"timeline", name:"Timeline", icon:"📅", desc:"Watch the play, then place it on your timeline. Reach the target to win. Everyone gets the same number of turns." }
   ];
   var MAX_PLAYERS = 8;
+  var SWAPS = 2;   // how many plays each player can swap for another in a game
   var DAYS = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
   var MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
   var DEAD_CODES = { 2:1, 100:1, 101:1, 150:1 };
@@ -532,25 +533,42 @@
     var players = draft.players.map(function(p, i){
       var old = keep ? game.players.filter(function(g){ return g.id === p.id; })[0] : null;
       return { id:p.id, name:(p.name || "").trim() || ("Player " + (i + 1)), color:p.color, icon:p.icon,
-               points:old ? old.points : 0, chips:old ? old.chips : 0, turns:old ? old.turns : 0, tl:old && old.tl ? old.tl : [] };
+               points:old ? old.points : 0, chips:old ? old.chips : 0, turns:old ? old.turns : 0, swaps:old ? old.swaps || 0 : 0, tl:old && old.tl ? old.tl : [] };
     });
     if(keep){   // changed settings mid-game: same scores, same used plays
       var upId = game.players[game.turn].id;   // whose turn it is, even if someone before them was removed
       players.forEach(function(p, i){ if(p.id === upId) game.turn = i; });
       game.players = players; game.target = draft.target; game.sel = draft.sel; game.playable = draft.playable;
-      game.turn = Math.min(game.turn, players.length - 1);
+      if(game.tie){
+        game.tie = game.tie.filter(function(id){ return players.some(function(p){ return p.id === id && p.points >= game.target; }); });
+        if(game.tie.length < 2) game.tie = null;
+      }
+      // the player who was up is gone: on to the next one, or the next round
+      if(game.live && !players.some(function(p){ return p.id === game.live.player; })) game.live = null;
+      game.turn = seatFrom(game.turn, game.tie);
+      if(game.turn < 0){ game.turn = seatFrom(0, game.tie); game.round += 1; }
     }else{
       game = { started:Date.now(), mode:draft.mode, target:draft.target, sel:draft.sel, playable:draft.playable,
-               players:players, turn:0, round:1, over:false, winner:null, used:[], log:[], live:null };
+               players:players, turn:0, round:1, over:false, winner:null, used:[], log:[], live:null, tie:null };
     }
     dealStarters();
-    saveGame(); backToGame();
+    saveGame(); settle(); backToGame();
   }
   // a timeline is play ids, oldest first
   function yearOf(id){ var p = DATA.plays[id]; return p ? p.year : 0; }
   function sortTl(tl){ return tl.sort(function(a, b){ return yearOf(a) - yearOf(b) || String(DATA.plays[a].date).localeCompare(String(DATA.plays[b].date)); }); }
-  function pickFresh(){
+  // the middle half of the deck by year, so a starting play has plenty on both sides of it
+  function middleOf(ids){
+    var ys = ids.map(yearOf).sort(function(a, b){ return a - b; }), n = ys.length;
+    var lo = ys[Math.floor((n - 1) * .25)], hi = ys[Math.ceil((n - 1) * .75)];
+    return ids.filter(function(id){ var y = yearOf(id); return y >= lo && y <= hi; });
+  }
+  function pickFresh(starter){
     var pool = matching(game.sel, game.playable);
+    if(starter){
+      var mid = middleOf(pool).filter(function(id){ return game.used.indexOf(id) < 0; });
+      if(mid.length) return mid[Math.floor(Math.random() * mid.length)];
+    }
     var fresh = pool.filter(function(id){ return game.used.indexOf(id) < 0 && (!cur || id !== cur.id); });
     if(!fresh.length){ game.used = []; fresh = pool.filter(function(id){ return !cur || id !== cur.id; }); }
     if(!fresh.length) fresh = pool;
@@ -560,7 +578,7 @@
   function dealStarters(){
     game.players.forEach(function(p){
       if(p.tl && p.tl.length) return;
-      var id = pickFresh(); if(!id) return;
+      var id = pickFresh(true); if(!id) return;
       game.used.push(id); p.tl = [id];
     });
   }
@@ -599,25 +617,55 @@
     game.live = { id:id, player:currentPlayer().id, slot:null, right:null }; saveGame();
     setCard(id); note = n; render();
   }
+  function swapsLeft(p){ return Math.max(0, SWAPS - (p.swaps || 0)); }
+  // a different play costs one of the player's swaps; a clip that won't play is swapped for free
+  function swapPlay(free){
+    var p = currentPlayer();
+    if(!p || !cur || revealed) return;
+    if(!free){ if(!swapsLeft(p)) return; p.swaps = (p.swaps || 0) + 1; }
+    drawForGame();
+  }
   function bump(p, field, d){ p[field] = Math.max(0, (p[field] || 0) + d); }
   function endTurn(){
     var p = currentPlayer();
     p.turns += 1; game.live = null;
     clearCard();
-    var best = winnerIfAny();
-    if(best){ game.over = true; game.winner = best.id; saveGame(); render(); return; }
-    game.turn = (game.turn + 1) % game.players.length;
-    if(game.turn === 0) game.round += 1;
+    var n = nextUp();
+    if(n.over){ finish(n.winner); render(); return; }
+    game.turn = n.turn; game.tie = n.tie;
+    if(n.newRound) game.round += 1;
     saveGame(); render();
   }
-  function winnerIfAny(){
-    var best = null;
-    game.players.forEach(function(p){ if(p.points >= game.target && (!best || p.points > best.points)) best = p; });
-    return best;
+  function finish(id){ game.over = true; game.winner = id; saveGame(); }
+  // The game is only decided between rounds, so everyone gets the same number of turns.
+  // Level at the top: those players go another round, until one is ahead (game.tie = their ids).
+  function standings(){
+    var top = Math.max.apply(null, game.players.map(function(p){ return p.points; }));
+    if(top < game.target) return { winner:null, tie:null };
+    var lead = game.players.filter(function(p){ return p.points === top; }).map(function(p){ return p.id; });
+    return lead.length === 1 ? { winner:lead[0], tie:null } : { winner:null, tie:lead };
+  }
+  function seatFrom(i, tie){   // the first seat from i on that's still playing, or -1 at the end of the round
+    for(; i < game.players.length; i++) if(!tie || tie.indexOf(game.players[i].id) >= 0) return i;
+    return -1;
+  }
+  // what comes after the current player's turn
+  function nextUp(){
+    var i = seatFrom(game.turn + 1, game.tie);
+    if(i >= 0) return { turn:i, tie:game.tie || null };
+    var st = standings();
+    return st.winner ? { over:true, winner:st.winner } : { turn:seatFrom(0, st.tie), tie:st.tie, newRound:true };
+  }
+  // points, players or the target were changed by hand: if a round is just starting, see if that decides it
+  function settle(){
+    if(game.over || game.live || game.round < 2 || game.turn !== seatFrom(0, game.tie)) return;
+    var st = standings();
+    if(st.winner){ game.round -= 1; finish(st.winner); return; }
+    game.tie = st.tie; game.turn = seatFrom(0, st.tie); saveGame();
   }
   function rematch(){
-    game.players.forEach(function(p){ p.points = 0; p.chips = 0; p.turns = 0; p.tl = []; });
-    game.turn = 0; game.round = 1; game.over = false; game.winner = null; game.log = []; game.used = []; game.live = null; game.started = Date.now();
+    game.players.forEach(function(p){ p.points = 0; p.chips = 0; p.turns = 0; p.swaps = 0; p.tl = []; });
+    game.turn = 0; game.round = 1; game.over = false; game.winner = null; game.log = []; game.used = []; game.live = null; game.tie = null; game.started = Date.now();
     dealStarters();
     saveGame(); view = "game"; clearCard(); render();
   }
@@ -743,15 +791,22 @@
              '<span><b>' + esc(p.name) + '</b><br><span class="sc">' + p.points + ' pt</span></span></button>';
     }).join("") + '</div>';
   }
+  // the line under "X's turn": says when it's the last round or a tiebreaker
+  function turnLine(){
+    if(game.tie) return "Tiebreaker: the tied players go until one is ahead";
+    var there = game.players.filter(function(p){ return p.points >= game.target; });
+    if(there.length) return "Last round: " + there.map(function(p){ return p.name; }).join(" and ") + (there.length > 1 ? " have" : " has") + " reached " + game.target;
+    return "Watch the play, then place it on your timeline";
+  }
   function renderGame(){
     var p = currentPlayer();
-    $("moderow").innerHTML = '<div class="pill">Round ' + game.round + ' · first to ' + game.target + '</div>' +
+    $("moderow").innerHTML = '<div class="pill">' + (game.tie ? "Tiebreaker · round " : "Round ") + game.round + ' · first to ' + game.target + '</div>' +
       '<button class="newgame" data-a="menu">Menu</button>';
     var stage = $("stage"), btns = $("btns");
     if(!cur){
       stage.innerHTML = '<div class="turnbanner" style="background:' + p.color + ';width:100%"><div class="ticon">' + p.icon + '</div>' +
         '<div class="tname">' + esc(p.name) + "'s turn</div>" +
-        '<div class="tsub">Watch the play, then place it on your timeline</div></div>';
+        '<div class="tsub">' + esc(turnLine()) + '</div></div>';
       btns.innerHTML = '<button class="primary" data-a="draw">&#127922; Draw a play</button>' + timelineHtml(p) + boardHtml() +
         '<button class="linkbtn" data-a="skipturn">Skip ' + esc(p.name) + "'s turn</button>";
       return;
@@ -763,7 +818,7 @@
       h.push(timelineHtml(p));
       h.push('<button class="primary" data-a="lockin"' + (judge && judge.slot !== null ? "" : " disabled") + '>' +
              (judge && judge.slot !== null ? "Lock it in and flip" : "Pick a spot on the timeline") + '</button>');
-      h.push('<div class="row3"><button data-a="replay">Replay</button><button data-a="draw">Different play</button>' +
+      h.push('<div class="row3"><button data-a="replay">Replay</button><button data-a="swap"' + (swapsLeft(p) ? "" : " disabled") + ' aria-label="Swap for a different play, ' + swapsLeft(p) + ' left this game">Swap (' + swapsLeft(p) + ' left)</button>' +
              '<a class="btn" href="' + ytUrl(cur) + '" target="_blank" rel="noopener">YouTube &#8599;</a></div>');
     }else{
       h.push(judgeHtml(p));
@@ -775,9 +830,11 @@
     btns.innerHTML = h.join("");
   }
   function nextLabel(){
-    if(winnerIfAny()) return "See the final scores →";
+    var up = nextUp();
+    if(up.over) return "See the final scores →";
     if(game.players.length === 1) return "Next play →";
-    var n = game.players[(game.turn + 1) % game.players.length];
+    var n = game.players[up.turn];
+    if(up.tie && !game.tie) return "It's a tie! " + esc(n.name) + "'s turn →";
     return "Next: " + esc(n.name) + "'s turn →";
   }
   // the player's timeline. Before the flip: slots to pick. After: where it landed.
@@ -815,7 +872,7 @@
     $("moderow").innerHTML = '<div class="titlewrap">' + logoHtml("mid") + '<div class="pill">Game over</div></div>';
     var sorted = game.players.slice().sort(function(a, b){ return b.points - a.points; });
     $("stage").innerHTML = '<div class="turnbanner" style="background:' + w.color + ';width:100%"><div class="ticon">🏆</div>' +
-      '<div class="winner">' + esc(w.name) + ' wins!</div><div class="tsub">' + w.points + ' points in ' + game.round + ' rounds</div></div>' +
+      '<div class="winner">' + esc(w.name) + ' wins!</div><div class="tsub">' + w.points + ' points in ' + game.round + (game.round === 1 ? ' round' : ' rounds') + (game.tie ? ', after a tiebreaker' : '') + '</div></div>' +
       sorted.map(function(p, i){
         return '<div class="minibar">' + (i + 1) + '. <span class="dot" style="background:' + p.color + '">' + p.icon + '</span>' + esc(p.name) + ' · ' + p.points + ' pt</div>';
       }).join("");
@@ -881,8 +938,7 @@
       if(b){ bump(p, b.dataset.sc, +b.dataset.d); saveGame(); draw(); return; }
       if(e.target.dataset.a === "closesheet" || e.target.closest("button[data-a=closesheet]")){
         closeSheet();
-        var w = winnerIfAny();
-        if(w && !cur){ game.over = true; game.winner = w.id; saveGame(); }
+        settle();
         render();
       }
     };
@@ -968,13 +1024,14 @@
         if(cur){ delete dead[cur.id]; store("dead", dead); note = ""; loadClip(cur, true); updateShield(); }
         break;
       case "diffplay":
-        if(view === "game") drawForGame(); else go(1);
+        if(view === "game") swapPlay(true); else go(1);
         break;
       case "resetdead":
         dead = {}; store("dead", dead); buildDeck(true); render();
         break;
       case "kick": hideHelp(); try{ player.playVideo(); }catch(e){} break;
-      case "draw": drawForGame(); break;
+      case "draw": if(!cur) drawForGame(); break;
+      case "swap": swapPlay(false); break;
       case "next": go(1); break;
       case "prev": go(-1); break;
       case "clearsel": sel = blankSel(); freeFiltersChanged(); break;
