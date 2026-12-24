@@ -27,7 +27,7 @@ import sys
 import time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from videocheck import check_video, classify_play, play_all, REASONS  # noqa: E402
+from videocheck import check_video, classify_play, play_all, REASONS, WALL  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REPORT_JSON = os.path.join(ROOT, "build", "video-report.json")
@@ -56,7 +56,7 @@ def write_md(report):
         f"Checked {report['checked']} from {report['country']}: {report['total']} plays.",
         "",
         f"- Plays on the page: **{c.get('ok', 0)}**",
-        f"- Public, but not confirmed to play: **{c.get('unverified', 0)}**",
+        f"- Not reported blocked, but not confirmed to play: **{c.get('unverified', 0)}**",
     ]
     for k in ORDER:
         if c.get(k):
@@ -65,8 +65,8 @@ def write_md(report):
     lines.append(f"- Marked \"embed: false\" in plays.json (the page sends them to YouTube): **{len(off)}**")
     lines.append("")
     if c.get("unverified"):
-        lines += ["*Unverified* clips are public, but YouTube's player gave no clear answer, "
-                  "so they may or may not play on the page.", ""]
+        lines += ["*Not confirmed* usually means YouTube wanted a sign-in from GitHub's servers. It still names "
+                  "blocked clips there. To confirm the rest, run build/check_videos.py on your own computer.", ""]
 
     bad = [r for r in res if r["status"] in BLOCKED or r["status"] == "unknown"]
     for k in ORDER:
@@ -156,8 +156,13 @@ def main():
     write_md(report)
     print(f"\nChecked {len(results)} clips in {time.time() - t0:.0f}s: " +
           ", ".join(f"{k} {v}" for k, v in sorted(counts.items())))
-    unclear = counts.get("unknown", 0) + counts.get("unverified", 0)
-    if results and unclear > 0.5 * len(results):
+    wall = sum(r["detail"] == WALL for r in results)
+    unclear = counts.get("unknown", 0) + counts.get("unverified", 0) - wall
+    # a sign-in wall is fine while YouTube still names blocked clips; if it names none of
+    # the ones we know are off, the wall is hiding them and the report can't be trusted
+    off = [r for r in results if not r["embed"]]
+    hidden = sum(r["detail"] == WALL for r in off) > 0.5 * len(off) if off else False
+    if results and (unclear > 0.5 * len(results) or hidden):
         print("::error::Most clips got no clear answer from YouTube, so this report isn't reliable and wasn't saved.")
         sys.exit(2)
 

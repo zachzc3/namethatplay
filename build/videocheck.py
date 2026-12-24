@@ -9,8 +9,7 @@ check_video(video_id) returns (status, detail):
     "age"        age-restricted (YouTube won't play these embedded)
     "region"     not available in the country we check from (US by default)
     "unplayable" won't play embedded, and YouTube didn't say why
-    "unverified" public (oEmbed), but no player gave a usable answer, so it isn't
-                 confirmed to play
+    "unverified" not reported blocked, but not confirmed to play either
     "unknown"    YouTube didn't give a clear answer (busy, asked for a sign-in, network)
 
 The trusted signal is a real embedded player in a browser (build/player_check.js,
@@ -56,7 +55,7 @@ REASONS = {
     "age": "age-restricted",
     "region": "blocked in this country",
     "unplayable": "won't play on the page (YouTube gave no clearer reason)",
-    "unverified": "public, but not confirmed to play on the page",
+    "unverified": "not reported blocked, but not confirmed to play",
     "unknown": "YouTube gave no clear answer (try again later)",
 }
 
@@ -159,6 +158,10 @@ def classify(oembed_status, player, country="US"):
     return "unknown", detail or "no status"
 
 
+# YouTube often shows GitHub's servers a sign-in wall. It still names blocked clips
+# there, so the wall means "not blocked as far as we can tell", never "plays".
+WALL = "not reported blocked; YouTube wanted a sign-in before playing it"
+
 PLAYER_JS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "player_check.js")
 
 
@@ -189,7 +192,9 @@ def classify_play(answer):
         return ("ok", "") if ps.get("status") == "OK" else None
     words = _text(ps)
     detail = f"player error {err}" + (f": {ps['reason']}" if ps.get("reason") else "")
-    if "not a bot" in words or ps.get("status") == "OK":
+    if "not a bot" in words:
+        return "unverified", WALL
+    if ps.get("status") == "OK":
         return None
     if err == 100:
         return "removed", detail
@@ -212,8 +217,8 @@ def check_video(video_id, country="US", tries=3, played=None):
         played = play_all([video_id]).get(video_id)
     clear = classify_play(played)
     if clear:
-        if clear[0] == "embed_off" and _oembed(video_id) in (400, 404):
-            return "removed", clear[1]
+        if clear[0] in ("embed_off", "unverified") and _oembed(video_id) in (400, 404):
+            return "removed", clear[1] if clear[0] == "embed_off" else "oEmbed says it's gone"
         return clear
     result = ("unknown", "")
     for attempt in range(tries):

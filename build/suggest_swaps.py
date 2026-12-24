@@ -165,7 +165,7 @@ def main():
     played = play_all([r["new_yt"] for r in waiting])
     for r in waiting:
         clear = classify_play(played.get(r["new_yt"]))
-        if clear and clear[0] != "ok":
+        if clear and clear[0] in BLOCKED:
             print(f"  {r['id']}: proposed video {r['new_yt']} doesn't play on the page ({clear[1]}), dropped")
             r.update(new_yt="", new_video_title="", new_channel="", new_length="", new_start="", apply="")
 
