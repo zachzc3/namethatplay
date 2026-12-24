@@ -27,7 +27,7 @@ import sys
 import time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from videocheck import check_video, play_all, REASONS  # noqa: E402
+from videocheck import check_video, classify_play, play_all, REASONS  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REPORT_JSON = os.path.join(ROOT, "build", "video-report.json")
@@ -111,6 +111,14 @@ def main():
     t0 = time.time()
     played = play_all([p.get("yt") for _, p in items])
     print(f"The browser player answered for {len(played)} of {len(items)} clips.")
+    unusable = {}
+    for a in played.values():
+        if classify_play(a) is None:
+            ps = a.get("playability") or {}
+            k = f"error {a.get('error')}, {ps.get('status')}: {ps.get('reason') or ps.get('errorCode') or 'no reason'}"
+            unusable[k] = unusable.get(k, 0) + 1
+    for k, n in sorted(unusable.items(), key=lambda x: -x[1]):
+        print(f"  no clear answer for {n}: {k}")
 
     def one(item):
         pid, p = item
