@@ -269,14 +269,15 @@
   // goes among the plays already on it. Right: it joins the timeline and scores a point.
   // Wrong: it's thrown out.
   var MODES = [
-    { key:"timeline", name:"Timeline", icon:"📅", desc:"Watch the play, then place it on your timeline. First to the target wins." }
+    { key:"timeline", name:"Timeline", icon:"📅", desc:"Watch the play, then place it on your timeline. First to the target wins." },
+    { key:"stadium", name:"Biggest Stadium", icon:"🏟️", desc:"Watch the play, then rank it by stadium seating capacity. Smallest at the top." }
   ];
   var MAX_PLAYERS = 8;
   var DAYS = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
   var MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
   var DEAD_CODES = { 2:1, 100:1, 101:1, 150:1 };
 
-  var DATA = null, player = null, apiReady = false, pending = null, watchdog = null, lastState = null, lastErr = null;
+  var DATA = null, VENUES = {}, player = null, apiReady = false, pending = null, watchdog = null, lastState = null, lastErr = null;
   var apiTimer = setTimeout(function(){ if(!apiReady && cur) showHelp("api"); }, 8000);
   var view = "home";                 // home | setup | game | free
   var game = recall("game", null);   // the game in progress, if any
@@ -421,15 +422,25 @@
     if(s.fame.length && s.fame.indexOf(p.fame) < 0) return false;
     return true;
   }
-  function matching(s, onlyPlayable){
+  function matching(s, onlyPlayable, mode){
+    var stad = isStadium(mode);
     return Object.keys(DATA.plays).filter(function(id){
+      if(stad && !VENUES[id]) return false;
       return inFilter(DATA.plays[id], s) && (!onlyPlayable || playable(id));
     });
   }
+  function isStadium(mode){ return (mode !== undefined ? mode : (view === "setup" && draft ? draft.mode : (game ? game.mode : "timeline"))) === "stadium"; }
+  function venueOf(id){ return VENUES[id] || null; }
+  function capOf(id){ var v = VENUES[id]; return v ? v.capacity : 0; }
+  function fmtCap(n){ return Number(n || 0).toLocaleString(); }
+  function rankVal(id, mode){ return isStadium(mode) ? capOf(id) : yearOf(id); }
+  function rankLbl(id, mode){ return isStadium(mode) ? fmtCap(capOf(id)) : String(yearOf(id)); }
   function deckHtml(s, onlyPlayable, prefix){
     var cs = {}, cd = {}, cf = {};
+    var stad = isStadium(view === "setup" && draft ? draft.mode : undefined);
     Object.keys(DATA.plays).forEach(function(id){
       var p = DATA.plays[id];
+      if(stad && !VENUES[id]) return;
       if(onlyPlayable && !playable(id)) return;
       cs[p.sport] = (cs[p.sport]||0) + 1; cd[decadeOf(p)] = (cd[decadeOf(p)]||0) + 1; cf[p.fame] = (cf[p.fame]||0) + 1;
     });
@@ -518,7 +529,7 @@
   }
   function startGame(){
     readDraftNames();
-    if(!matching(draft.sel, draft.playable).length){ alert("No plays match that deck. Clear a filter or two."); return; }
+    if(!matching(draft.sel, draft.playable, draft.mode).length){ alert("No plays match that deck. Clear a filter or two."); return; }
     var keep = game && !game.over && draft.players.every(function(d){ return game.players.some(function(g){ return g.id === d.id; }); });
     var players = draft.players.map(function(p, i){
       var old = keep ? game.players.filter(function(g){ return g.id === p.id; })[0] : null;
@@ -539,7 +550,7 @@
   function yearOf(id){ var p = DATA.plays[id]; return p ? p.year : 0; }
   function sortTl(tl){ return tl.sort(function(a, b){ return yearOf(a) - yearOf(b) || String(DATA.plays[a].date).localeCompare(String(DATA.plays[b].date)); }); }
   function pickFresh(){
-    var pool = matching(game.sel, game.playable);
+    var pool = matching(game.sel, game.playable, game.mode);
     var fresh = pool.filter(function(id){ return game.used.indexOf(id) < 0 && (!cur || id !== cur.id); });
     if(!fresh.length){ game.used = []; fresh = pool.filter(function(id){ return !cur || id !== cur.id; }); }
     if(!fresh.length) fresh = pool;
@@ -553,8 +564,8 @@
       game.used.push(id); p.tl = [id];
     });
   }
-  function slotRight(tl, k, y){
-    return (k === 0 || yearOf(tl[k - 1]) <= y) && (k === tl.length || y <= yearOf(tl[k]));
+  function slotRight(tl, k, val, mode){
+    return (k === 0 || rankVal(tl[k - 1], mode) <= val) && (k === tl.length || val <= rankVal(tl[k], mode));
   }
   function drawForGame(){
     var before = game.used.length;
@@ -622,11 +633,24 @@
   function cardFront(p){
     var h = [];
     if(note) h.push('<div class="note">' + esc(note) + '</div>');
-    h.push('<div class="q">?</div><div class="sub">When did this happen?</div>');
+    var q = (view === "game" && isStadium()) ? "How big is the stadium?" : "When did this happen?";
+    h.push('<div class="q">?</div><div class="sub">' + q + '</div>');
     if(opt.hint) h.push('<span class="badge">' + sportIcon(p.sport) + ' ' + esc(p.sport) + '</span>');
     return h.join("");
   }
   function cardBack(p){
+    var stad = view === "game" && isStadium(), v = stad ? venueOf(p.id) : null;
+    if(stad && v){
+      return '<div class="flipin" style="display:flex;flex-direction:column;align-items:center;gap:8px">' +
+        (note ? '<div class="note">' + esc(note) + '</div>' : '') +
+        '<span class="badge">' + sportIcon(p.sport) + ' ' + esc(p.sport) + '</span>' +
+        '<div class="big">' + fmtCap(v.capacity) + '</div>' +
+        '<div class="date">' + esc(v.venue) + (v.city ? ' · ' + esc(v.city) : '') + '</div>' +
+        '<div class="answer">' + esc(p.title) + '</div>' +
+        '<div class="small">' + p.year + (v.note ? ' · ' + esc(v.note) : '') + '</div>' +
+        '<div class="stars" title="how well known">' + stars(p.fame) + '</div>' +
+        '<div class="small">' + p.id + '</div></div>';
+    }
     return '<div class="flipin" style="display:flex;flex-direction:column;align-items:center;gap:8px">' +
       (note ? '<div class="note">' + esc(note) + '</div>' : '') +
       '<span class="badge">' + sportIcon(p.sport) + ' ' + esc(p.sport) + '</span>' +
@@ -664,8 +688,9 @@
     }).join("") + '</div>';
   }
   function renderSetup(){
-    $("moderow").innerHTML = '<div class="titlewrap">' + logoHtml("mid") + '<div class="pill">New game</div></div>';
-    var d = draft, h = [], n = matching(d.sel, d.playable).length;
+    var modeObj = MODES.filter(function(m){ return m.key === draft.mode; })[0] || MODES[0];
+    $("moderow").innerHTML = '<div class="titlewrap">' + logoHtml("mid") + '<div class="pill">' + esc(modeObj.name) + '</div></div>';
+    var d = draft, h = [], n = matching(d.sel, d.playable, d.mode).length;
     h.push('<div class="fld"><label>Points to win</label>' + seg("target", [5,8,10,15,20].map(function(x){ return { v:x, t:"" + x }; }), d.target) + '</div>');
     h.push('<details class="deck" open><summary><span>Sports and deck</span>' + deckWarn(n) + '</summary><div class="inner">' +
       deckHtml(d.sel, d.playable, "g") +
@@ -736,21 +761,32 @@
     var n = game.players[(game.turn + 1) % game.players.length];
     return "Score it · " + esc(n.name) + "'s turn next →";
   }
-  // the player's timeline. Before the flip: slots to pick. After: where it landed.
+  // the player's timeline / stadium ladder. Before the flip: slots to pick. After: where it landed.
   function timelineHtml(p){
-    var tl = p.tl || [], j = judge, h = [];
-    h.push('<div class="ptl"><div class="head">' + esc(p.name) + "'s timeline<span>" + (cur && !revealed ? "Where does this play go?" : "oldest at the top") + '</span></div>');
-    function item(id, cls){ var q = DATA.plays[id]; return q ? '<div class="item' + (cls || "") + '">' + sportIconHtml(q.sport) + '<b>' + q.year + '</b><span class="t">' + esc(q.title) + '</span></div>' : ""; }
+    var tl = p.tl || [], j = judge, h = [], stad = isStadium();
+    var headTitle = stad ? esc(p.name) + "'s stadiums" : esc(p.name) + "'s timeline";
+    var headSub = cur && !revealed ? (stad ? "Where does this stadium go?" : "Where does this play go?") : (stad ? "smallest at the top" : "oldest at the top");
+    h.push('<div class="ptl"><div class="head">' + headTitle + '<span>' + headSub + '</span></div>');
+    function item(id, cls){
+      var q = DATA.plays[id]; if(!q) return "";
+      if(stad){
+        var v = venueOf(id);
+        return '<div class="item' + (cls || "") + '">' + sportIconHtml(q.sport) + '<b style="min-width:4.4em">' + (v ? fmtCap(v.capacity) : "?") + '</b><span class="t">' + esc(v ? v.venue + " — " + q.title : q.title) + '</span></div>';
+      }
+      return '<div class="item' + (cls || "") + '">' + sportIconHtml(q.sport) + '<b>' + q.year + '</b><span class="t">' + esc(q.title) + '</span></div>';
+    }
     function slot(k){
-      var lbl = !tl.length ? "Place it here" : k === 0 ? "Before " + yearOf(tl[0]) : k === tl.length ? "After " + yearOf(tl[k - 1]) :
-                "Between " + yearOf(tl[k - 1]) + " and " + yearOf(tl[k]);
+      var lbl = !tl.length ? "Place it here"
+        : k === 0 ? (stad ? "Smaller than " : "Before ") + rankLbl(tl[0])
+        : k === tl.length ? (stad ? "Bigger than " : "After ") + rankLbl(tl[k - 1])
+        : "Between " + rankLbl(tl[k - 1]) + " and " + rankLbl(tl[k]);
       return '<button class="slot' + (j && j.slot === k ? " on" : "") + '" data-slot="' + k + '">' + (j && j.slot === k ? "✓ " : "") + esc(lbl) + '</button>';
     }
     var placing = cur && !revealed && j;
     var landed = cur && revealed && j && j.right !== null;
     // after the flip, show the new play where it really belongs
-    var truePos = -1;
-    if(landed){ truePos = 0; while(truePos < tl.length && yearOf(tl[truePos]) <= cur.year) truePos++; if(j.right) truePos = j.slot; }
+    var truePos = -1, curVal = cur ? rankVal(cur.id) : 0;
+    if(landed){ truePos = 0; while(truePos < tl.length && rankVal(tl[truePos]) <= curVal) truePos++; if(j.right) truePos = j.slot; }
     for(var k = 0; k <= tl.length; k++){
       if(placing) h.push(slot(k));
       if(landed && k === truePos) h.push(item(cur.id, j.right ? " new" : " new miss"));
@@ -760,9 +796,9 @@
     return h.join("");
   }
   function judgeHtml(p){
-    var j = judge, h = ['<div class="judge">'];
-    h.push(j.right ? '<div class="verdict ok">Right! It joins ' + esc(p.name) + "'s timeline · +1 point</div>"
-                   : '<div class="verdict no">Not quite. It was ' + cur.year + ', so it\'s thrown out.</div>');
+    var j = judge, h = ['<div class="judge">'], stad = isStadium(), v = stad ? venueOf(cur.id) : null;
+    h.push(j.right ? '<div class="verdict ok">Right! It joins ' + esc(p.name) + (stad ? "'s stadiums" : "'s timeline") + ' · +1 point</div>'
+                   : '<div class="verdict no">' + (stad && v ? 'Not quite. ' + esc(v.venue) + ' holds ' + fmtCap(v.capacity) + ', so it\'s thrown out.' : 'Not quite. It was ' + cur.year + ', so it\'s thrown out.') + '</div>');
     h.push('</div>');
     return h.join("");
   }
@@ -949,7 +985,7 @@
       case "lockin":
         if(view === "game" && cur && judge && judge.slot !== null){
           var me = currentPlayer();
-          judge.right = slotRight(me.tl || [], judge.slot, cur.year);
+          judge.right = slotRight(me.tl || [], judge.slot, rankVal(cur.id, game.mode), game.mode);
           revealed = true; note = ""; render();
         }
         break;
@@ -981,7 +1017,11 @@
     .then(function(r){ return r.ok ? r.json() : null; })
     .then(function(j){ ((j && j.results) || []).forEach(function(x){ if(BLOCKED[x.status]) BROKEN[x.id] = x.yt; }); })
     .catch(function(){});
-  Promise.all([fetch("./plays.json", { cache:"no-cache" }), report])
+  var venuesReq = fetch("./venues.json", { cache:"no-cache" })
+    .then(function(r){ return r.ok ? r.json() : null; })
+    .then(function(j){ VENUES = (j && j.venues) || {}; })
+    .catch(function(){});
+  Promise.all([fetch("./plays.json", { cache:"no-cache" }), report, venuesReq])
     .then(function(a){ var r = a[0]; if(!r.ok) throw new Error(r.status); return r.json(); })
     .then(function(j){
       DATA = j;
