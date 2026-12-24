@@ -1,12 +1,14 @@
 # Play clips that won't play on the page
 
-Checked 2026-12-24 17:18 UTC from US: 671 plays.
+Checked 2026-12-24 20:03 UTC from US: 671 plays.
 
-- Plays on the page: **543**
-- Public, but not confirmed to play: **0**
+- Plays on the page: **0**
+- Not reported blocked, but not confirmed to play: **543**
 - Owner turned off playing on other sites: **123**
 - Age-restricted: **5**
 - Marked "embed: false" in plays.json (the page sends them to YouTube): **128**
+
+*Not confirmed* usually means YouTube wanted a sign-in from GitHub's servers. It still names blocked clips there. To confirm the rest, run build/check_videos.py on your own computer.
 
 
 ## Owner turned off playing on other sites (123)
